@@ -35,8 +35,8 @@ công khai và không mở cổng vào**: Cloudflare lo HTTPS, `cloudflared` ch�
 ## 2. Lấy code và tạo file env
 
 ```bash
-git clone https://github.com/Edoca-vn/somethink.git
-cd somethink
+git clone https://github.com/Edoca-vn/somethink-archive.git
+cd somethink-archive
 cp .env.production.example .env.production
 openssl rand -hex 32    # chạy 2 lần: một chuỗi cho JWT_SECRET, một chuỗi cho POSTGRES_PASSWORD
 ```
