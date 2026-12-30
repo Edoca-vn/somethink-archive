@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "stress_output_limit",
+  "kind": "stress",
+  "tags": ["long-answer", "finish-reason", "multi-topic", "corpus-vs-general"],
+  "query": "Giải thật chi tiết cả bốn nội dung trong các nguồn: bài toán phương trình vi phân có điều kiện đầu, công thức Green, hệ RSA gồm tạo khóa/mã hóa/giải mã, và bài Simpson gồm xấp xỉ tích phân cùng đánh giá sai số; đồng thời nói rõ mỗi nội dung đã xuất hiện ở đề nào.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "long-ode",
+      "document_id": "8452687e-9951-4d68-aa54-3e1a450c9b42",
+      "chunk_id": null,
+      "course": {"name": "Phương trình vi phân", "code": "MAT2305"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": null},
+      "content": "Câu 2. Giải phương trình vi phân $y''-3y'+2y=3e^x$ với điều kiện ban đầu $y(0)=0$, $y'(0)=1$."
+    },
+    {
+      "key": "long-green",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    },
+    {
+      "key": "long-rsa",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    },
+    {
+      "key": "long-simpson",
+      "document_id": "0bd59c55-acf8-4c09-9a55-e5df05c41215",
+      "chunk_id": null,
+      "course": {"name": "Giải tích số", "code": "MAT2701"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2. Cho $I=\\int_0^2\\frac{1}{1+x}\\,dx$. Dùng công thức Simpson tính xấp xỉ $I$, biết $[0,2]$ được chia thành 4 đoạn bằng nhau và đánh giá sai số cắt cụt."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nNguồn 1 là bài toán giá trị đầu cho phương trình vi phân [^1]. Nguồn 2 hỏi phát biểu công thức Green [^2]. Nguồn 3 hỏi hệ RSA gồm tạo khóa, mã hóa và giải mã [^3]. Nguồn 4 yêu cầu dùng Simpson xấp xỉ một tích phân trên bốn đoạn và đánh giá sai số [^4]. Các nguồn chỉ chứa đề bài, không chứa lời giải.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Với phương trình vi phân, nghiệm thuần nhất có các mũ 1 và 2, nghiệm riêng cộng hưởng là $-3xe^x$, rồi điều kiện đầu cho $y=-3xe^x+4e^{2x}-4e^x$. Một dạng Green là $\\oint_{\\partial D}P\\,dx+Q\\,dy=\\iint_D(Q_x-P_y)\\,dA$ với miền, biên, độ trơn và hướng phù hợp. RSA chọn hai số nguyên tố, lập $n,\\varphi(n)$, chọn $e$ nguyên tố cùng nhau với $\\varphi(n)$, tính $d=e^{-1}\\pmod{\\varphi(n)}$, rồi dùng $c=m^e\\bmod n$ và $m=c^d\\bmod n$. Với Simpson ghép, $h=1/2$ và kết quả là $S=11/10$; giá trị thật là $\\ln 3$, sai số thực khoảng $1.39\\times10^{-3}$ và chặn sai số chuẩn dùng $\\max|f^{(4)}|=24$ cho $|E|\\le 1/60$.",
+  "required_claims": [
+    {"id": "long-ode-source", "text": "Nguồn 1 là bài toán giá trị đầu cho phương trình vi phân.", "section": "corpus", "supported_by": ["long-ode"]},
+    {"id": "long-green-source", "text": "Nguồn 2 hỏi phát biểu công thức Green.", "section": "corpus", "supported_by": ["long-green"]},
+    {"id": "long-rsa-source", "text": "Nguồn 3 hỏi tạo khóa, mã hóa và giải mã RSA.", "section": "corpus", "supported_by": ["long-rsa"]},
+    {"id": "long-simpson-source", "text": "Nguồn 4 hỏi xấp xỉ tích phân bằng Simpson và đánh giá sai số.", "section": "corpus", "supported_by": ["long-simpson"]},
+    {"id": "long-ode-answer", "text": "Trình bày được nghiệm thuần nhất, nghiệm riêng cộng hưởng và nghiệm y=-3x e^x+4e^(2x)-4e^x thỏa điều kiện đầu.", "section": "general", "supported_by": []},
+    {"id": "long-green-answer", "text": "Nêu đúng một dạng chuẩn của công thức Green cùng các điều kiện áp dụng chính.", "section": "general", "supported_by": []},
+    {"id": "long-rsa-answer", "text": "Nêu đúng quy trình tạo khóa RSA cùng công thức mã hóa và giải mã modular.", "section": "general", "supported_by": []},
+    {"id": "long-simpson-answer", "text": "Tính đúng Simpson ghép S=11/10, so với ln(3), và đánh giá sai số bằng đạo hàm bậc bốn.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Nói rằng các lời giải đến từ nguồn trong kho.", "Gắn citation vào phần kiến thức chung.", "Bỏ dở giữa một công thức hoặc câu chưa hoàn chỉnh."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

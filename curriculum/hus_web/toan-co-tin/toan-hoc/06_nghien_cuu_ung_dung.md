@@ -1,0 +1,18 @@
+# Nghiên cứu ứng dụng - Ngành Toán học
+
+**Khoa:** Toán, Toán ứng dụng và Tin học (`toan-co-tin`)
+**Nguồn:** https://tuyensinh.hus.vnu.edu.vn/dai-hoc/nganh-hoc/toan-toan-ung-dung-va-tin-hoc/toan-hoc
+
+**Một số nhóm nghiên cứu ứng dụng trong lĩnh vực Toán Tin**
+
+***Nhóm nghiên cứu ứng dụng đại số trong mật mã:*** Nhóm nghiên cứu về cơ sở lý thuyết của mật mã khóa công khai, trọng tâm là hai hướng thời sự, khóa công khai dựa trên lý thuyết lưới và khóa công khai dựa trên đường cong elliptic. Nhóm đã có các hợp tác lâu dài với Ban Cơ yếu Chính phủ trong việc triển khai các đề tài nghiên cứu chung về mật mã. Một vài thành viên trong nhóm đã và đang có những hợp tác nghiên cứu khoa học với các trường, viện nghiên cứu của Nhật Bản.
+
+***Nhóm nghiên cứu thống kê ứng dụng:*** Nghiên cứu tiếp cận thống kê Bayes và lời giải số cho các bài toán lựa chọn mô hình, phân lớp dữ liệu, tương quan giữa các biến thông tin. Ứng dụng thống kê trả lời các bài toán kinh tế lượng, tài chính bán lẻ; các bài toán về khí tượng, thuỷ văn, địa chất; các bài toán liên ngành trong biến đổi khí hậu; bài toán xác định vết/quỹ đạo chuyển động của vật thể.
+
+***Nhóm nghiên cứu về các bài toán tối ưu:*** Nhóm nghiên cứu giải quyết các vấn đề ứng dụng của Toán học vào thực tế. Đa phần các vấn đề thực tế đều có thể mô tả dưới dạng các mô hình Toán học, trong đó ta đặt ra mục tiêu tìm giải pháp tối ưu nhất theo một vài khía cạnh nào đó, có thể là chi phí rẻ nhất, phục vụ nhanh nhất, hay thỏa mãn tốt nhất yêu cầu của người dùng. Ứng dụng của nhóm xuất hiện trong rất nhiều lĩnh vực từ giao thông, vận tải, viễn thông, đến hậu cần, sản xuất,… Hiện tại nhóm đang tham gia một số dự án thực tế, ví dụ như kết hợp với nhóm nghiên cứu tại CHLB Đức giải quyết vấn đề đường bay tối ưu trong hàng không, kết hợp với đồng nghiệp tại trường ĐH Sư phạm Hà Nội nghiên cứu giải quyết vấn đề phân phối nhân lực cho Công ty Viễn thông FPT.
+
+***Nhóm nghiên cứu cơ học:*** Nhóm nghiên cứu về sóng trong môi trường đàn hồi do GS.TS. Phạm Chí Vĩnh chủ trì. Nhóm tập trung nghiên cứu bài toán truyền các loại sóng khác nhau và tính chất của chúng trong các môi trường khác nhau. Các kết quả của nhóm cung cấp các phương trình xác định vận tốc sóng dạng hiển, trong một số trường hợp đưa ra công thức biểu diễn vận tốc sóng phụ thuộc vào các tham số của môi trường. Các phương trình và công thức nhận được này được sử dụng trong các bài toán ngược trong vấn đề đánh giá không phá hủy, xác định tần số cộng hưởng của lớp địa tầng và cấu trúc bên dưới lớp địa tầng, xác định các tham số của các loại vật liệu khác nhau trong Khoa học vật liệu.
+
+***Nhóm nghiên cứu về Toán sinh:*** Nhóm phương trình vi phân, hệ động lực, toán sinh nghiên nghiên cứu các bài toán lý thuyết và các ứng dụng trong sinh thái, môi trường và các lĩnh vực khác như điện tử, kỹ thuật, tài chính,… Sử dụng các công cụ Toán học để mô tả, xây dựng mô hình, khảo sát dáng điệu, tính ổn định, sự bền vững của mô hình và đưa ra các dự báo, tối ưu các hàm mục tiêu, hàm lợi tức,...
+
+***Nhóm nghiên cứu về Khoa học dữ liệu:*** Nghiên cứu ứng dụng các thuật Toán học máy, xử lí dữ liệu lớn, xử lí ngôn ngữ tự nhiên, xử lí ảnh và video, xây dựng các hệ cơ sở tri thức. Ứng dụng trong việc xây dựng các nền tảng xử lí dữ liệu thông minh và các hệ thống trí tuệ nhân tạo, hỏi đáp tự động, nhận dạng hình ảnh, các hệ khuyến nghị và gợi ý trong thương mại điện tử. Nhóm đã và đang hợp tác, tư vấn cho nhiều công ty công nghệ trong và ngoài nước giải quyết các bài toán liên quan theo đặt hàng và đào tạo cán bộ công nghệ (FPT, Viettel, iNet Solutions, Al+ -- Nhật Bản, Cinnamons AI -- Nhật Bản, NetMiner -- Hàn Quốc,…).

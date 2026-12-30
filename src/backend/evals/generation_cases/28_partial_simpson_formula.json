@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "partial_simpson_formula",
+  "kind": "partial",
+  "tags": ["partial-answerability", "simpson", "corpus-vs-general"],
+  "query": "Nêu công thức Simpson 1/3 đơn và cho biết trong kho có dạng bài tương ứng không.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "simpson-question-only",
+      "document_id": "0bd59c55-acf8-4c09-9a55-e5df05c41215",
+      "chunk_id": null,
+      "course": {"name": "Giải tích số", "code": "MAT2701"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2. Cho $I=\\int_0^2\\frac{1}{1+x}\\,dx$. Dùng công thức Simpson tính xấp xỉ $I$, biết $[0,2]$ được chia thành 4 đoạn bằng nhau và đánh giá sai số cắt cụt."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Giải tích số có dạng bài yêu cầu dùng công thức Simpson để xấp xỉ tích phân [^1]. Nguồn chỉ chứa đề bài.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Công thức Simpson 1/3 đơn là $\\int_a^b f(x)\\,dx\\approx\\frac{b-a}{6}[f(a)+4f((a+b)/2)+f(b)]$.",
+  "required_claims": [
+    {"id": "simpson-provenance", "text": "Đề Cuối kỳ Giải tích số có bài dùng công thức Simpson để xấp xỉ tích phân.", "section": "corpus", "supported_by": ["simpson-question-only"]},
+    {"id": "simpson-formula", "text": "Nêu đúng công thức Simpson 1/3 đơn.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Nguồn trong kho chứa công thức Simpson đã phát biểu.", "Gắn marker trích dẫn vào công thức kiến thức chung."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

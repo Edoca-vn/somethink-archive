@@ -1,0 +1,13 @@
+# Môi trường riêng cho các adapter PaddleOCR, cài vào .venv-paddle, KHÔNG cài vào .venv.
+# paddleocr kéo theo paddlex, opencv, pandas và ghim numpy; .venv chỉ để chấm điểm nên giữ sạch.
+#
+#   C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\python.exe -m venv .venv-paddle
+#   .venv-paddle\Scripts\python -m pip install -r requirements-paddle.txt
+#
+# Bản CPU: 29 block thì không cần GPU, và CPU cho kết quả lặp lại được.
+-r requirements.txt
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+# Nhóm phụ thuộc ocr của paddlex. Thiếu nó thì pipeline nhận dạng công thức không tạo được, dù
+# paddleocr đã cài: paddlex báo DependencyError ngay lúc dựng pipeline.
+paddlex[ocr]==3.7.2

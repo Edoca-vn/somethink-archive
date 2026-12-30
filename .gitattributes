@@ -1,0 +1,10 @@
+# Force LF regardless of local core.autocrlf. Without this, a fresh checkout on a machine with
+# autocrlf=true (common Windows default) rewrites entrypoint.sh to CRLF, which then fails inside the
+# Linux container at build time (`set: Illegal option -`) — hit while building the somethink-feed
+# worktree on 21/08/2026. Applies to any future *.sh too, not just this one file.
+*.sh text eol=lf
+
+# The vi-ocr experiment records a sha256 of gold/ and results/ inside build_info.json and
+# score.json. A fresh checkout on a machine with autocrlf=true would rewrite those files to CRLF,
+# so every recorded hash would stop matching. Pin the whole experiment to LF instead.
+vi-ocr/** text eol=lf

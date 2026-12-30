@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soát tập test</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<aside id="side">
+  <h1>Soát tập test</h1>
+  <div id="total"></div>
+  <ol id="docs"></ol>
+  <p class="hint">Chốt: Ctrl+Enter · Trước/sau: Alt+← / Alt+→</p>
+</aside>
+<main>
+  <header id="head">
+    <div id="where"></div>
+    <div id="meta"></div>
+  </header>
+
+  <section id="cropbox">
+    <div id="cropwrap"><img id="crop" alt="Ảnh cắt của block"></div>
+    <div id="cropinfo" class="small"></div>
+  </section>
+
+  <section id="work">
+    <div id="left">
+      <div id="claude" class="small"></div>
+      <textarea id="text" spellcheck="false" lang="vi" rows="3" aria-label="Nhãn"></textarea>
+      <input id="note" type="text" aria-label="Ghi chú"
+             placeholder="Ghi chú: bắt buộc khi loại vì lý do khác; khi cần xem lại, ghi câu hỏi cho Claude">
+      <div class="row">
+        <button id="confirm" class="primary" title="Ctrl+Enter">Chốt</button>
+        <button id="flag" title="Chưa chắc: lưu bản đang sửa, xem lại sau">Cần xem lại</button>
+        <span class="group"><select id="reason" aria-label="Lý do loại"></select><button id="exclude">Loại</button></span>
+      </div>
+      <div class="row">
+        <button id="to-proposal">Về đề xuất</button>
+        <button id="to-old">Dùng nhãn cũ</button>
+        <button id="prev" title="Alt+←">← Trước</button>
+        <button id="next" title="Alt+→">Sau →</button>
+        <button id="next-pending">Tới block chưa làm</button>
+      </div>
+      <div id="status" role="status"></div>
+      <details id="old">
+        <summary id="oldhead">Nhãn cũ</summary>
+        <pre id="oldlabel" class="textview"></pre>
+        <div id="mineru"></div>
+      </details>
+    </div>
+    <div id="right">
+      <h2 id="diffhead">So với nhãn cũ</h2>
+      <div id="diff" class="textview"></div>
+      <h2>Âm tiết sai và chữ lạ</h2>
+      <div id="marks" class="textview"></div>
+      <h2 id="mathhead">Xem trước công thức</h2>
+      <div id="math" class="textview"></div>
+    </div>
+  </section>
+
+  <section id="context">
+    <div class="row">
+      <button id="view">Cả trang</button>
+      <span class="boxfields">
+        <label>x0 <input id="bx0" type="number" min="0" max="1000"></label>
+        <label>y0 <input id="by0" type="number" min="0" max="1000"></label>
+        <label>x1 <input id="bx1" type="number" min="0" max="1000"></label>
+        <label>y1 <input id="by1" type="number" min="0" max="1000"></label>
+      </span>
+      <button id="reset-box">Khung MinerU</button>
+      <span id="boxinfo" class="small"></span>
+    </div>
+    <canvas id="page" aria-label="Trang đề: kéo cạnh khung để sửa"></canvas>
+  </section>
+</main>
+</body>
+</html>

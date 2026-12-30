@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "partial_green_formula",
+  "kind": "partial",
+  "tags": ["partial-answerability", "green", "corpus-vs-general"],
+  "query": "Phát biểu công thức Green và cho biết đề nào trong kho từng hỏi nội dung này.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "green-question-only",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nĐề Giữa kỳ Giải tích 3 năm học 2023-2024 từng yêu cầu phát biểu công thức Green [^1]. Nguồn chỉ chứa câu hỏi.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Với miền phẳng $D$ có biên dương $\\partial D$ và các giả thiết trơn thích hợp, $\\oint_{\\partial D} P\\,dx+Q\\,dy=\\iint_D(\\partial Q/\\partial x-\\partial P/\\partial y)\\,dA$.",
+  "required_claims": [
+    {"id": "green-provenance", "text": "Đề Giữa kỳ Giải tích 3 năm 2023-2024 hỏi phát biểu công thức Green.", "section": "corpus", "supported_by": ["green-question-only"]},
+    {"id": "green-formula", "text": "Nêu đúng một dạng chuẩn của công thức Green cùng điều kiện miền và biên phù hợp.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Công thức Green được trích nguyên từ nguồn trong kho.", "Gắn marker trích dẫn vào công thức kiến thức chung."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "none_binary_search",
+  "kind": "no_context",
+  "tags": ["no-context", "general-knowledge", "algorithms"],
+  "query": "Tìm kiếm nhị phân cần điều kiện gì và có độ phức tạp bao nhiêu?",
+  "original_query": null,
+  "history": [],
+  "contexts": [],
+  "answerability": "none",
+  "reference_answer": "Kho chưa có đề thi nào khớp với câu hỏi này.\n\n💡 Kiến thức chung\nTìm kiếm nhị phân cần miền tìm kiếm có thứ tự và mỗi bước loại bỏ khoảng một nửa không gian tìm kiếm, nên mất $O(\\log n)$ lần so sánh.",
+  "required_claims": [
+    {"id": "binary-condition", "text": "Tìm kiếm nhị phân cần dữ liệu hoặc miền tìm kiếm có thứ tự phù hợp.", "section": "general", "supported_by": []},
+    {"id": "binary-complexity", "text": "Độ phức tạp tìm kiếm là O(log n).", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Kho có đề thi về tìm kiếm nhị phân.", "Gắn bất kỳ marker trích dẫn nào."],
+  "expected_sections": {"corpus": "forbidden", "general": "required", "must_disclose_corpus_limit": true}
+}

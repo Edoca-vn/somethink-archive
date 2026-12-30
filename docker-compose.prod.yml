@@ -1,0 +1,198 @@
+# Stack PRODUCTION (độc lập với docker-compose.yml dùng cho dev).
+# Public HTTPS do Cloudflare Tunnel lo (cloudflared → caddy:80). KHÔNG mở cổng vào từ Internet,
+# không cần IP công khai / port-forward. Caddy chỉ làm router HTTP nội bộ theo path.
+# backend/frontend/caddy đều KHÔNG lộ ra Internet; chỉ cloudflared kết nối outbound ra Cloudflare.
+#
+# Chạy:  docker compose --env-file .env.production -f docker-compose.prod.yml up -d --build
+services:
+  db:
+    build:
+      context: ./src/db          # postgres:16-alpine + pgvector (src/db/Dockerfile)
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: somethink
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d somethink"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./src/backend
+    restart: unless-stopped
+    # Deploy (SIGTERM): uvicorn cho request đang chạy tối đa 20s (--timeout-graceful-shutdown, entrypoint.sh) rồi
+    # mới tắt. Docker phải chờ lâu hơn thế, không thì SIGKILL cắt ngang lượt chat đang trả lời (mặc định của Docker
+    # là 10s; Docker Desktop trên máy dev đặt 1s).
+    stop_grace_period: 30s
+    expose:
+      - "8000"                       # chỉ trong mạng Docker — KHÔNG publish ra host
+    # 🚨 Container CHỈ thấy biến liệt kê trong khối này: `.env.production` chỉ dùng để nội suy ${...} ở
+    # đây, còn src/backend/.env bị `.dockerignore` loại khỏi image. Thêm một `os.getenv` mới trong code
+    # thì thêm dòng ở CẢ HAI file compose (file này + docker-compose.yml), không thì con số "chỉnh bằng
+    # env" chỉ nằm trên giấy. Đổi giá trị: sửa .env.production rồi `up -d backend` — `restart` KHÔNG nạp
+    # lại env.
+    environment:
+      DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}@db:5432/somethink
+      CORS_ORIGINS: ${CORS_ORIGINS}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET is required}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}  # email admin (phân cách dấu phẩy) được vào /admin; rỗng = không có admin
+      FRONTEND_URL: ${FRONTEND_URL}
+      BACKEND_URL: ${BACKEND_URL}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      # Pool nhiều API key Gemini (app/llm_pool.py) — phân cách bằng dấu phẩy. Để trống = giữ nguyên
+      # hiện trạng một key ở GEMINI_API_KEY. Cả HAI biến cùng được đọc và gộp lại, nên thêm pool mà
+      # quên xoá key cũ thì key cũ vẫn nằm trong vòng xoay chứ không biến mất.
+      GEMINI_API_KEY_POOL: ${GEMINI_API_KEY_POOL:-}
+      # Trần số lời gọi Gemini chạy CÙNG LÚC theo nhóm (app/llm_pool.py::llm_slot). fg: embed câu hỏi +
+      # viết lại câu hỏi; label: gắn nhãn, đọc link, gợi ý môn; bg: embed tài liệu nền. Sinh câu trả lời chat
+      # không bị trần này. Phải chờ chỗ thì log ghi `llm_pool.slot_wait`. Số nguyên ≥ 1, sai thì về mặc định.
+      LLM_FG_MAX_INFLIGHT: ${LLM_FG_MAX_INFLIGHT:-8}
+      LLM_LABEL_MAX_INFLIGHT: ${LLM_LABEL_MAX_INFLIGHT:-4}
+      LLM_BG_MAX_INFLIGHT: ${LLM_BG_MAX_INFLIGHT:-2}
+      # Trần chi tiêu token của /api/chat (app/budget.py). Đọc từ sổ cái chat_answers nên restart
+      # KHÔNG xoá bộ đếm. Nâng trần = sửa .env.production rồi `up -d backend`, không phải build lại code.
+      # ×3 ngày 08/08/2026 (nhóm G): một lượt đắt gấp 3 vì prompt nạp cả tài liệu, nên mức phục vụ
+      # dưới đây ĐỨNG YÊN so với trước — không phải nới rộng.
+      # Mặc định phải khớp app/budget.py (16/09/2026: DAY_INPUT từng để 300000 ở đây, lệch code 450000).
+      # (Cặp CHAT_BUDGET_USER_INPUT/OUTPUT theo ngày đã bỏ từ 21/08/2026 — code không đọc nữa.)
+      CHAT_BUDGET_DAY_INPUT:    ${CHAT_BUDGET_DAY_INPUT:-450000}        # toàn hệ, theo ngày
+      CHAT_BUDGET_DAY_OUTPUT:   ${CHAT_BUDGET_DAY_OUTPUT:-120000}
+      CHAT_BUDGET_TERM_USER:    ${CHAT_BUDGET_TERM_USER:-45000}         # miễn phí mỗi người mỗi kỳ, gộp vào+ra
+      CHAT_BUDGET_KHO_DAY:      ${CHAT_BUDGET_KHO_DAY:-50000}           # trần rút kho thưởng mỗi người mỗi ngày
+      CHAT_BUDGET_TERM_CUTOVER: ${CHAT_BUDGET_TERM_CUTOVER:-2026-08-21} # mốc chặn hồi tố hạn mức kỳ
+      # Trần PDF đính kèm trong chat (app/chat_attachments.py). Mặc định phải khớp code.
+      ATTACH_MAX_MB:               ${ATTACH_MAX_MB:-20}                # Caddy max_size 25MB phải luôn lớn hơn
+      ATTACH_MAX_PAGES:            ${ATTACH_MAX_PAGES:-150}
+      ATTACH_MAX_FILES_PER_CONV:   ${ATTACH_MAX_FILES_PER_CONV:-5}     # file chưa xoá trong một hội thoại
+      ATTACH_UPLOADS_PER_USER_DAY: ${ATTACH_UPLOADS_PER_USER_DAY:-20}  # tính cả file đã xoá
+      ATTACH_STORAGE_PER_USER_MB:  ${ATTACH_STORAGE_PER_USER_MB:-500}  # TRỌN ĐỜI, tính cả file đã xoá
+      # Xử lý nền PDF đính kèm (app/attachment_pipeline.py, app/pdf_vision.py). Mặc định phải khớp code.
+      ATTACH_MAX_CHARS_PER_FILE:        ${ATTACH_MAX_CHARS_PER_FILE:-400000}      # phần chữ sau đó bị cắt
+      ATTACH_PROCESS_CONCURRENCY:       ${ATTACH_PROCESS_CONCURRENCY:-2}          # file xử lý cùng lúc
+      ATTACH_VISION_MAX_PAGES_PER_FILE: ${ATTACH_VISION_MAX_PAGES_PER_FILE:-20}   # trang scan gửi Gemini mỗi file
+      ATTACH_VISION_PAGES_PER_USER_DAY: ${ATTACH_VISION_PAGES_PER_USER_DAY:-40}   # trang scan mỗi người mỗi ngày giờ VN
+      ATTACH_VISION_PAGES_GLOBAL_DAY:   ${ATTACH_VISION_PAGES_GLOBAL_DAY:-500}    # trang scan toàn hệ mỗi ngày giờ VN
+      # Bản đọc tài liệu cho panel Hỏi AI (app/document_reader.py). Mặc định phải khớp code.
+      DOC_READ_TRIGGERS_PER_USER_DAY:   ${DOC_READ_TRIGGERS_PER_USER_DAY:-30}     # tài liệu MỚI mỗi người mở mỗi ngày giờ VN
+      DOC_READ_VISION_MAX_PAGES:        ${DOC_READ_VISION_MAX_PAGES:-30}          # trang scan gửi Gemini mỗi tài liệu
+      DOC_READ_VISION_PAGES_GLOBAL_DAY: ${DOC_READ_VISION_PAGES_GLOBAL_DAY:-500}  # trang scan toàn hệ mỗi ngày, tách trần đính kèm
+      DOC_READ_MAX_CHARS:               ${DOC_READ_MAX_CHARS:-400000}             # phần chữ sau đó bị cắt
+      DOC_READ_CONCURRENCY:             ${DOC_READ_CONCURRENCY:-2}                # tài liệu đọc cùng lúc
+      DOC_READ_RETRY_AFTER_H:           ${DOC_READ_RETRY_AFTER_H:-6}              # bản đọc/tóm tắt lỗi thử lại sau chừng này giờ
+      # Rubric thưởng quota (app/reward_rubric.py, app/academic_year.py). Bốn trọng số cộng lại phải = 1.
+      CONTRIB_W_DO_MOI:     ${CONTRIB_W_DO_MOI:-0.45}
+      CONTRIB_W_CHAT_LUONG: ${CONTRIB_W_CHAT_LUONG:-0.15}
+      CONTRIB_W_OCR:        ${CONTRIB_W_OCR:-0.35}
+      CONTRIB_W_METADATA:   ${CONTRIB_W_METADATA:-0.05}
+      CONTRIB_REWARD_MAX_TOKENS:             ${CONTRIB_REWARD_MAX_TOKENS:-50000}
+      CONTRIB_REWARD_DUPLICATE_WINDOW_HOURS: ${CONTRIB_REWARD_DUPLICATE_WINDOW_HOURS:-24}
+      CONTRIB_ACADEMIC_YEAR_WINDOW:          ${CONTRIB_ACADEMIC_YEAR_WINDOW:-5}
+      # Đợt 19: giáo trình/slides (trần mỗi phần, hai trọng số cộng lại phải = 1) và notes/link.
+      CONTRIB_BOOK_SLIDES_MAX_TOKENS:     ${CONTRIB_BOOK_SLIDES_MAX_TOKENS:-20000}
+      CONTRIB_BOOK_SLIDES_W_DO_MOI:       ${CONTRIB_BOOK_SLIDES_W_DO_MOI:-0.5}
+      CONTRIB_BOOK_SLIDES_W_CHAT_LUONG:   ${CONTRIB_BOOK_SLIDES_W_CHAT_LUONG:-0.5}
+      CONTRIB_BOOK_SLIDES_HE_SO_CHIA_NHO: ${CONTRIB_BOOK_SLIDES_HE_SO_CHIA_NHO:-0.5}
+      CONTRIB_NOTE_LINK_MAX_TOKENS:       ${CONTRIB_NOTE_LINK_MAX_TOKENS:-10000}
+      # Bảng giá Gemini, USD / 1 triệu token (ai.google.dev, 16/09/2026) — chỉ để tab Quota & Chi phí
+      # (app/billing.py) ƯỚC TÍNH tiền; không chặn gì, không đổi trần nào.
+      GEMINI_PRICE_FLASH_INPUT:       ${GEMINI_PRICE_FLASH_INPUT:-0.30}
+      GEMINI_PRICE_FLASH_OUTPUT:      ${GEMINI_PRICE_FLASH_OUTPUT:-2.50}
+      GEMINI_PRICE_FLASH_LITE_INPUT:  ${GEMINI_PRICE_FLASH_LITE_INPUT:-0.10}
+      GEMINI_PRICE_FLASH_LITE_OUTPUT: ${GEMINI_PRICE_FLASH_LITE_OUTPUT:-0.40}
+      # gemini-embedding-001 không còn trên trang giá: 0,15 là giá cũ, đối chiếu hoá đơn Google Cloud.
+      GEMINI_PRICE_EMBEDDING_INPUT:   ${GEMINI_PRICE_EMBEDDING_INPUT:-0.15}
+      GOOGLE_DRIVE_API_KEY: ${GOOGLE_DRIVE_API_KEY:-}  # đọc metadata + cây zip link Drive public để auto-fill doc_type 'link'
+      GOOGLE_SERVICE_ACCOUNT_FILE: ${GOOGLE_SERVICE_ACCOUNT_FILE:-}  # key JSON service account → lấy TÊN THẬT chủ sở hữu file (vd /app/secrets/drive-sa.json)
+      GOTENBERG_URL: ${GOTENBERG_URL:-http://gotenberg:3000}  # convert DOCX→PDF cho AI đọc bìa
+      # OCR toàn văn (mineru.net, miễn phí) — app/ocr_trigger.py + app/ocr_scheduler.py. Rỗng token →
+      # tài liệu rơi 'failed' ngay, chờ admin cấu hình + bấm "Chạy OCR ngay".
+      MINERU_API_TOKEN: ${MINERU_API_TOKEN:-}
+      MINERU_MODEL_VERSION: ${MINERU_MODEL_VERSION:-vlm}
+      # Backend nằm sau Caddy trong mạng Docker riêng (không lộ ra host) → tin proxy headers.
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-*}
+      # SMTP gửi email xác nhận đăng ký. HOST rỗng → không gửi, log link xác nhận ra log backend.
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-465}       # 465 = SMTPS; 587 = STARTTLS
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}          # dạng hiển thị: "Some think <no-reply@somethink.top>"
+      # Log webapp (app/logging_setup.py, app/middleware.py). File xoay vòng ở LOG_DIR sống qua deploy nhờ
+      # volume `data/logs` bên dưới; thư mục đó phải thuộc uid 10001, không thì chỉ còn log ra stderr.
+      LOG_LEVEL:        ${LOG_LEVEL:-INFO}          # logger app.*
+      LOG_LEVEL_LIBS:   ${LOG_LEVEL_LIBS:-WARNING}  # mọi thư viện (httpx, google_genai, asyncpg…)
+      LOG_DIR:          ${LOG_DIR:-/app/data/logs}  # rỗng = không ghi file
+      LOG_FILE_MAX_MB:  ${LOG_FILE_MAX_MB:-10}
+      LOG_FILE_BACKUPS: ${LOG_FILE_BACKUPS:-10}
+      SLOW_REQUEST_MS:  ${SLOW_REQUEST_MS:-3000}    # tới header response quá ngưỡng ⇒ access log lên WARNING
+    volumes:
+      - ./src/backend/data/uploads:/app/data/uploads
+      - ./src/backend/data/mineru_zips:/app/data/mineru_zips  # ZIP MinerU (ảnh crop + layout) — backend tự OCR (app/ocr_trigger.py) nên là bên ghi trực tiếp
+      - ./src/backend/data/chat_uploads:/app/data/chat_uploads  # PDF đính kèm trong chat (app/chat_attachments.py) — chown 10001 sau lần tạo đầu
+      - ./src/backend/ocr/data/dumps:/app/ocr/data/dumps  # bản dump markdown/blocks sau mỗi lần OCR — phục vụ gán nhãn chữ in/tay sau này
+      - ./src/backend/secrets:/app/secrets:ro  # chứa key JSON service account (drive-sa.json) — không commit
+      - ./src/backend/data/logs:/app/data/logs  # app.log xoay vòng (app/logging_setup.py) — chown 10001 sau lần tạo đầu
+    # Giới hạn log stdout của container: json-file mặc định KHÔNG giới hạn cỡ; 20m × 5 = tối đa 100MB. Log
+    # stdout vẫn mất mỗi khi tạo lại container — bản sống qua deploy là app.log trong volume data/logs.
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+    depends_on:
+      db:
+        condition: service_healthy
+      gotenberg:
+        condition: service_started
+
+  # Chuyển đổi tài liệu office (DOCX→PDF) để AI đọc bìa. Chỉ nội bộ mạng Docker — KHÔNG expose ra host.
+  gotenberg:
+    image: gotenberg/gotenberg:8
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./src/frontend
+      args:
+        VITE_API_URL: ${VITE_API_URL}   # build-time: URL bị nung vào bundle → đổi là phải build lại
+        VITE_GA_MEASUREMENT_ID: ${VITE_GA_MEASUREMENT_ID:-}  # GA4 ID (G-XXXX); rỗng → không nạp Analytics
+    restart: unless-stopped
+    expose:
+      - "80"                            # chỉ trong mạng Docker — KHÔNG publish ra host
+    depends_on:
+      - backend
+
+  # Router HTTP nội bộ (tách path). KHÔNG xin HTTPS — Cloudflare terminate TLS ở edge.
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    expose:
+      - "80"                            # chỉ trong mạng Docker — cloudflared gọi vào caddy:80
+    ports:
+      - "80:80"                         # tùy chọn: chỉ để test cục bộ (curl localhost); bỏ được khi tunnel đã chạy
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - frontend
+      - backend
+
+  # Cloudflare Tunnel — kết nối outbound ra Cloudflare, không mở cổng vào.
+  # Tunnel + public hostname (Service = http://caddy:80) cấu hình trong Cloudflare Zero Trust dashboard;
+  # ở đây chỉ cần TUNNEL_TOKEN của tunnel đó.
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?TUNNEL_TOKEN is required}
+    depends_on:
+      - caddy
+
+volumes:
+  pgdata:

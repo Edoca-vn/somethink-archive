@@ -1,0 +1,25 @@
+-- Migration 063: dấu "tài liệu này TỪNG ĐƯỢC XUẤT BẢN rồi bị rút xuống".
+-- Xem app/dedup.py::find_best_duplicate (nơi duy nhất đọc cột này) và app/routes/admin.py::
+-- unapprove_document (nơi duy nhất ghi).
+--
+-- VÌ SAO CẦN CỘT RIÊNG, không suy ra từ những thứ đã có:
+--
+--   · KHÔNG dùng `approval_status = 'rejected'`: reject_document (pending → rejected) ghi ĐÚNG bộ cột
+--     đó — approval_status + approval_reviewed_at + deleted_at — nên nhìn vào chúng không phân biệt
+--     được "đã duyệt rồi bị hạ" với "bị từ chối lúc còn chờ duyệt". Mà ca thứ hai chính là ca lành cần
+--     bảo vệ: admin bảo "ảnh mờ quá, chụp lại đi", người đăng chụp lại — không được coi là bản trùng.
+--
+--   · KHÔNG suy ra từ contribution_reward_grants: grant chỉ tồn tại khi qua _GATE_SQL
+--     (school_match='hus' VÀ uploaded_by IS NOT NULL) — hai điều kiện không liên quan gì tới trùng lặp.
+--     Đo lúc thêm cột: 117 exam, 116 approved, nhưng CHỈ 1 row grant (99 đề seed uploaded_by NULL,
+--     18 đề school_match='unclear'). Buộc trí nhớ chống gian lận vào cổng thưởng thì 115/116 đề đã
+--     duyệt sẽ không được nhớ nếu bị gỡ. Thêm nữa, grant mang ON DELETE CASCADE theo users(id): ngày
+--     nào thêm chức năng "xoá tài khoản" là trí nhớ đó biến mất im lặng, mở lại đúng lỗ vừa vá. Cột
+--     nằm trên chính documents thì không có gì ngoài hard-delete xoá được.
+--
+-- KHÔNG hồi tố: tài liệu bị hạ TRƯỚC migration này không có dấu. Lưới đỡ là nhánh grant trong
+-- app/dedup.py (`g2.id IS NOT NULL`) — cố ý giữ lại đúng để phủ khoảng trống đó.
+--
+-- Không index: nhánh đọc cột này đã bị doc_type='exam' + content_ocr_status='done' +
+-- deleted_at IS NOT NULL lọc xuống rất ít dòng, và EXPLAIN xác nhận course_id vẫn là vị từ lái.
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS unapproved_at TIMESTAMPTZ;

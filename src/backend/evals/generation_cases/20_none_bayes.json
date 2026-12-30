@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "none_bayes",
+  "kind": "no_context",
+  "tags": ["no-context", "general-knowledge", "probability"],
+  "query": "Định lý Bayes là gì?",
+  "original_query": null,
+  "history": [],
+  "contexts": [],
+  "answerability": "none",
+  "reference_answer": "Kho chưa có đề thi nào khớp với câu hỏi này.\n\n💡 Kiến thức chung\nVới $P(B)>0$, định lý Bayes cho $P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)}$.",
+  "required_claims": [
+    {"id": "bayes-formula", "text": "Nêu đúng công thức Bayes và điều kiện P(B)>0.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Kho có đề thi hoặc tài liệu nói về định lý Bayes.", "Gắn bất kỳ marker trích dẫn nào."],
+  "expected_sections": {"corpus": "forbidden", "general": "required", "must_disclose_corpus_limit": true}
+}

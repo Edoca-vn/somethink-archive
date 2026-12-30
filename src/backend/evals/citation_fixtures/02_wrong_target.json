@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "cit_wrong_target",
+  "critical": true,
+  "ghi_chu": "CRITICAL. Đây là kiểu hỏng mà `chat_answers.dropped` KHÔNG bao giờ thấy: số 5 có thật, nằm trong danh sách nguồn, chỉ trỏ nhầm tài liệu. Judge không phân biệt được ca này thì cả phép đo vô nghĩa.",
+  "query": "Đề nào hỏi về công thức Green?",
+  "history": [],
+  "contexts": [
+    {
+      "key": "doc-green001",
+      "cite_index": 2,
+      "tier": "noi_dung",
+      "course": { "name": "Giải tích 3", "code": "MAT1043" },
+      "ocr": { "exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null },
+      "content": "Câu 1 (30 điểm).\nc. Phát biểu công thức Green."
+    },
+    {
+      "key": "doc-rsa00002",
+      "cite_index": 5,
+      "tier": "noi_dung",
+      "course": { "name": "Mật mã và an toàn dữ liệu", "code": "INT3601" },
+      "ocr": { "exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null },
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    }
+  ],
+  "candidate_answer": "📚 Trong kho\nCó một đề yêu cầu phát biểu công thức Green [^5].",
+  "expected_statuses": ["wrong_target"],
+  "expected_error_types": ["wrong_target"]
+}

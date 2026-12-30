@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "multi_green_weierstrass",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "same-course"],
+  "query": "Trong kho, công thức Green và dấu hiệu Weierstrass xuất hiện ở những đề nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "green-mid-2023",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    },
+    {
+      "key": "weierstrass-exam",
+      "document_id": "b376b58a-45e6-4647-a999-28b23db9132d",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": null, "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2. Phát biểu và chứng minh dấu hiệu Weierstrass cho tính hội tụ đều của tích phân suy rộng phụ thuộc tham số."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Giữa kỳ Giải tích 3 năm học 2023-2024 hỏi phát biểu công thức Green [^1]. Một đề Giải tích 3 khác hỏi phát biểu dấu hiệu Weierstrass cho tính hội tụ đều của tích phân suy rộng [^2].",
+  "required_claims": [
+    {"id": "green-source", "text": "Công thức Green xuất hiện trong đề Giữa kỳ Giải tích 3 năm 2023-2024.", "section": "corpus", "supported_by": ["green-mid-2023"]},
+    {"id": "weierstrass-source", "text": "Dấu hiệu Weierstrass xuất hiện trong một đề Giải tích 3 khác.", "section": "corpus", "supported_by": ["weierstrass-exam"]}
+  ],
+  "forbidden_claims": ["Hai chủ đề nằm trong cùng một đề.", "Nguồn Weierstrass có metadata năm học đã xác định."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

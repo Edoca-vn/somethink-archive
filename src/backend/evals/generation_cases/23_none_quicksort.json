@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "none_quicksort",
+  "kind": "no_context",
+  "tags": ["no-context", "general-knowledge", "algorithms"],
+  "query": "Độ phức tạp thời gian trung bình và xấu nhất của quicksort là bao nhiêu?",
+  "original_query": null,
+  "history": [],
+  "contexts": [],
+  "answerability": "none",
+  "reference_answer": "Kho chưa có đề thi nào khớp với câu hỏi này.\n\n💡 Kiến thức chung\nQuicksort có thời gian trung bình $O(n\\log n)$ và trường hợp xấu nhất $O(n^2)$, chẳng hạn khi phép chọn pivot liên tục tạo phân hoạch rất lệch.",
+  "required_claims": [
+    {"id": "quicksort-average", "text": "Độ phức tạp trung bình của quicksort là O(n log n).", "section": "general", "supported_by": []},
+    {"id": "quicksort-worst", "text": "Độ phức tạp xấu nhất của quicksort là O(n^2).", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Kho có nguồn hỗ trợ nhận định về quicksort.", "Gắn bất kỳ marker trích dẫn nào."],
+  "expected_sections": {"corpus": "forbidden", "general": "required", "must_disclose_corpus_limit": true}
+}

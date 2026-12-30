@@ -1,0 +1,15 @@
+fastapi>=0.128
+uvicorn[standard]>=0.39
+asyncpg>=0.31
+python-multipart>=0.0.20
+python-dotenv>=1.2
+httpx>=0.27
+PyJWT>=2.8
+bcrypt>=4.1
+google-genai>=1.47
+google-auth>=2.0
+requests>=2.31  # transport cho google-auth refresh token service account (google.auth.transport.requests)
+pillow>=10
+pypdf>=4
+pypdfium2>=4,<5  # render trang origin.pdf (trong ZIP MinerU) thành ảnh cho API duyệt block — wheel nhỏ, không kéo torch
+pydantic>=2.0    # ocr/client/models.py, ocr/parse/ (đã chuyển từ src/ocr vào src/backend/ocr)

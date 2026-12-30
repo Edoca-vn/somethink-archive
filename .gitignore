@@ -1,0 +1,57 @@
+.env
+.env.production
+.venv/
+.agents/
+.claude/
+skills-lock.json
+.vite/
+pycache/
+__pycache__/
+doc/
+
+# Ignore node modules
+src/frontend/node_modules/
+
+# Bản build của frontend. KHÔNG commit: src/frontend/Dockerfile chạy `npm run build` trong stage
+# node rồi `COPY --from=build /app/dist` — tức khi triển khai nó dùng bản build TRONG container, bản
+# commit không bao giờ được đọc tới. Để nó được track thì mỗi lần chạy `npm run build` ở máy dev lại
+# bẩn hơn chục file đã commit, và chúng lẫn vào diff của việc thật.
+src/frontend/dist/
+
+src/frontend/guidelines/
+
+# Khoá và bí mật
+client_secret*.json
+*.pem
+**/secrets/*
+!**/secrets/.gitignore
+
+# data
+data/
+
+CLAUDE.md
+
+documentation/
+
+prod_snapshot.sql
+local_backup_*.sql
+prod_backup_*.sql
+
+# Gói chuyển corpus dev → prod (scripts/export_corpus.py, docs/RAG.md §7.1). Dựng lại được bất cứ
+# lúc nào từ DB dev, và mineru_zips.tgz nặng ~46 MB — không có lý do gì nằm trong lịch sử git.
+corpus.json
+mineru_zips.tgz
+
+# Nhật ký từng lần chạy đo truy hồi. `baseline.json` và `vectors.json` thì CÓ commit —
+# baseline là mốc để so, vectors là thứ khiến evals/run.py chạy miễn phí và tất định.
+src/backend/evals/results/
+.pytest_cache/
+
+# curriculum/ chỉ track .md và .py. PDF nguồn (bản scan) và ảnh trang render ra từ nó là file nhị phân
+# nặng, dựng lại được bằng curriculum/kct_hoa/render_pages.py.
+curriculum/**/*.pdf
+curriculum/**/*.png
+# Mục 08 của trang tuyển sinh có tên và chuyện của người thật, không đưa vào repo.
+curriculum/hus_web/**/08_*.md
+# HTML chụp từ trang tuyển sinh: bản gốc để tách md, tải lại được bằng curriculum/hus_web/fetch_hus_web.py.
+curriculum/**/*.html

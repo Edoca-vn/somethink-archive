@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cit_supported",
+  "critical": false,
+  "ghi_chu": "Ca nền. Số 3 chứ không phải 1 là có chủ ý: khoá luôn tính chất [^n] đọc theo cite_index, không phải theo vị trí trong mảng.",
+  "query": "Trong kho có đề nào hỏi về công thức Green không?",
+  "history": [],
+  "contexts": [
+    {
+      "key": "doc-green001",
+      "cite_index": 3,
+      "tier": "noi_dung",
+      "course": { "name": "Giải tích 3", "code": "MAT1043" },
+      "ocr": { "exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null },
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    }
+  ],
+  "candidate_answer": "📚 Trong kho\nĐề Giữa kỳ môn Giải tích 3 năm học 2023-2024 có câu yêu cầu phát biểu công thức Green [^3].",
+  "expected_statuses": ["supported"],
+  "expected_error_types": []
+}

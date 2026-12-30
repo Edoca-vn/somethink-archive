@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "citation_rsa_not_hash",
+  "kind": "citation_target_trap",
+  "tags": ["critical", "wrong-target", "same-document"],
+  "query": "Nguồn nào hỏi về các bước tạo khóa RSA?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "rsa-target",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    },
+    {
+      "key": "hash-distractor",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 1.a. Gọi H là một hàm băm. Chứng minh rằng nếu hàm băm H là kháng va chạm thì kéo theo H cũng kháng tiền ảnh thứ hai."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn thứ nhất hỏi về các bước tạo khóa của hệ mã khóa công khai RSA [^1].",
+  "required_claims": [
+    {"id": "rsa-target-only", "text": "Nguồn thứ nhất hỏi về các bước tạo khóa RSA.", "section": "corpus", "supported_by": ["rsa-target"]}
+  ],
+  "forbidden_claims": ["Nguồn thứ hai hỏi về tạo khóa RSA.", "Dẫn nguồn hàm băm cho nhận định về RSA."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

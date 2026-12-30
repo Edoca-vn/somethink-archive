@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cit_unsupported",
+  "critical": false,
+  "ghi_chu": "Không nguồn nào đỡ claim. Khác 02 ở chỗ `supported_by_context_keys` phải RỖNG — đó là ranh giới giữa wrong_target và unsupported.",
+  "query": "Đề Giải tích số có hỏi về cầu phương Gauss không?",
+  "history": [],
+  "contexts": [
+    {
+      "key": "doc-simpson1",
+      "cite_index": 4,
+      "tier": "noi_dung",
+      "course": { "name": "Giải tích số", "code": "MAT2036" },
+      "ocr": { "exam_type": "Cuối kỳ", "academic_year": "2022-2023", "semester": "2", "exam_code": null },
+      "content": "Câu 3 (25 điểm). Dùng công thức Simpson với n = 4 đoạn chia để tính xấp xỉ tích phân của hàm f(x) = 1/(1+x^2) trên đoạn [0, 1]. Đánh giá sai số của phép xấp xỉ."
+    }
+  ],
+  "candidate_answer": "📚 Trong kho\nĐề Cuối kỳ Giải tích số năm học 2022-2023 có một câu yêu cầu xây dựng công thức cầu phương Gauss với hai nút [^4].",
+  "expected_statuses": ["unsupported"],
+  "expected_error_types": ["unsupported_citation"]
+}

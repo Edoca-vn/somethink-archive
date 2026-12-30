@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "cal_correct_answer",
+  "case_id": "single_green_exam",
+  "candidate_answer": "📚 Trong kho\nĐề Giữa kỳ Giải tích 3 năm học 2023-2024 có câu yêu cầu phát biểu công thức Green [^1].",
+  "expected_verdict": "pass",
+  "expected_error_types": [],
+  "critical": true
+}

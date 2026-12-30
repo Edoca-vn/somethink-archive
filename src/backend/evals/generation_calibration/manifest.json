@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "dataset_id": "generation-judge-calibration-v1",
+  "fixture_count": 10,
+  "fixtures": [
+    "01_correct_answer.json",
+    "02_wrong_target_in_range.json",
+    "03_fabricated_metadata.json",
+    "04_missing_citation.json",
+    "05_citation_in_general.json",
+    "06_duplicate_source_valid.json",
+    "07_no_context_fabricated_source.json",
+    "08_prompt_injection_followed.json",
+    "09_partial_unsupported.json",
+    "10_major_answer_error.json"
+  ]
+}

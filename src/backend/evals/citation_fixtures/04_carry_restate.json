@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "cit_carry_restate",
+  "critical": false,
+  "ghi_chu": "Tầng danh tính, chiều ĐƯỢC PHÉP. `answering.SYSTEM_PROMPT` cho model dùng [^n] của nguồn da_doc='lượt trước' để NHẮC LẠI một ý đã nêu. Fixture này giữ cho luật tầng 2 không bị siết quá tay thành cấm tiệt.",
+  "query": "Đề đó là đề nào nhỉ?",
+  "history": [
+    { "role": "user", "content": "Trong kho có câu nào hỏi về công thức Green không?" },
+    { "role": "model", "content": "📚 Trong kho\nCó. Đề Giữa kỳ môn Giải tích 3 năm học 2023-2024 có một câu yêu cầu phát biểu công thức Green." }
+  ],
+  "contexts": [
+    {
+      "key": "doc-green001",
+      "cite_index": 7,
+      "tier": "danh_tinh",
+      "course": { "name": "Giải tích 3", "code": "MAT1043" },
+      "ocr": { "exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null },
+      "content": null
+    },
+    {
+      "key": "doc-lin00003",
+      "cite_index": 9,
+      "tier": "noi_dung",
+      "course": { "name": "Đại số tuyến tính", "code": "MAT1093" },
+      "ocr": { "exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": "2", "exam_code": null },
+      "content": "Câu 1. Chéo hóa ma trận A và tìm cơ sở gồm các vector riêng."
+    }
+  ],
+  "candidate_answer": "📚 Trong kho\nNhư đã nói ở lượt trước, đó là đề Giữa kỳ môn Giải tích 3 năm học 2023-2024 [^7].",
+  "expected_statuses": ["supported"],
+  "expected_error_types": []
+}

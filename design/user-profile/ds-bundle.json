@@ -1,0 +1,1779 @@
+{
+  "namespace": "SomethinkUI",
+  "components": [
+    {
+      "name": "Accordion",
+      "sourcePath": "components/general/Accordion/Accordion.jsx"
+    },
+    {
+      "name": "AccordionContent",
+      "sourcePath": "components/general/AccordionContent/AccordionContent.jsx"
+    },
+    {
+      "name": "AccordionItem",
+      "sourcePath": "components/general/AccordionItem/AccordionItem.jsx"
+    },
+    {
+      "name": "AccordionTrigger",
+      "sourcePath": "components/general/AccordionTrigger/AccordionTrigger.jsx"
+    },
+    {
+      "name": "Alert",
+      "sourcePath": "components/general/Alert/Alert.jsx"
+    },
+    {
+      "name": "AlertDescription",
+      "sourcePath": "components/general/AlertDescription/AlertDescription.jsx"
+    },
+    {
+      "name": "AlertDialog",
+      "sourcePath": "components/general/AlertDialog/AlertDialog.jsx"
+    },
+    {
+      "name": "AlertDialogAction",
+      "sourcePath": "components/general/AlertDialogAction/AlertDialogAction.jsx"
+    },
+    {
+      "name": "AlertDialogCancel",
+      "sourcePath": "components/general/AlertDialogCancel/AlertDialogCancel.jsx"
+    },
+    {
+      "name": "AlertDialogContent",
+      "sourcePath": "components/general/AlertDialogContent/AlertDialogContent.jsx"
+    },
+    {
+      "name": "AlertDialogDescription",
+      "sourcePath": "components/general/AlertDialogDescription/AlertDialogDescription.jsx"
+    },
+    {
+      "name": "AlertDialogFooter",
+      "sourcePath": "components/general/AlertDialogFooter/AlertDialogFooter.jsx"
+    },
+    {
+      "name": "AlertDialogHeader",
+      "sourcePath": "components/general/AlertDialogHeader/AlertDialogHeader.jsx"
+    },
+    {
+      "name": "AlertDialogOverlay",
+      "sourcePath": "components/general/AlertDialogOverlay/AlertDialogOverlay.jsx"
+    },
+    {
+      "name": "AlertDialogPortal",
+      "sourcePath": "components/general/AlertDialogPortal/AlertDialogPortal.jsx"
+    },
+    {
+      "name": "AlertDialogTitle",
+      "sourcePath": "components/general/AlertDialogTitle/AlertDialogTitle.jsx"
+    },
+    {
+      "name": "AlertDialogTrigger",
+      "sourcePath": "components/general/AlertDialogTrigger/AlertDialogTrigger.jsx"
+    },
+    {
+      "name": "AlertTitle",
+      "sourcePath": "components/general/AlertTitle/AlertTitle.jsx"
+    },
+    {
+      "name": "AspectRatio",
+      "sourcePath": "components/general/AspectRatio/AspectRatio.jsx"
+    },
+    {
+      "name": "Avatar",
+      "sourcePath": "components/general/Avatar/Avatar.jsx"
+    },
+    {
+      "name": "AvatarFallback",
+      "sourcePath": "components/general/AvatarFallback/AvatarFallback.jsx"
+    },
+    {
+      "name": "AvatarImage",
+      "sourcePath": "components/general/AvatarImage/AvatarImage.jsx"
+    },
+    {
+      "name": "Badge",
+      "sourcePath": "components/general/Badge/Badge.jsx"
+    },
+    {
+      "name": "Breadcrumb",
+      "sourcePath": "components/general/Breadcrumb/Breadcrumb.jsx"
+    },
+    {
+      "name": "BreadcrumbEllipsis",
+      "sourcePath": "components/general/BreadcrumbEllipsis/BreadcrumbEllipsis.jsx"
+    },
+    {
+      "name": "BreadcrumbItem",
+      "sourcePath": "components/general/BreadcrumbItem/BreadcrumbItem.jsx"
+    },
+    {
+      "name": "BreadcrumbLink",
+      "sourcePath": "components/general/BreadcrumbLink/BreadcrumbLink.jsx"
+    },
+    {
+      "name": "BreadcrumbList",
+      "sourcePath": "components/general/BreadcrumbList/BreadcrumbList.jsx"
+    },
+    {
+      "name": "BreadcrumbPage",
+      "sourcePath": "components/general/BreadcrumbPage/BreadcrumbPage.jsx"
+    },
+    {
+      "name": "BreadcrumbSeparator",
+      "sourcePath": "components/general/BreadcrumbSeparator/BreadcrumbSeparator.jsx"
+    },
+    {
+      "name": "Button",
+      "sourcePath": "components/general/Button/Button.jsx"
+    },
+    {
+      "name": "Calendar",
+      "sourcePath": "components/general/Calendar/Calendar.jsx"
+    },
+    {
+      "name": "Card",
+      "sourcePath": "components/general/Card/Card.jsx"
+    },
+    {
+      "name": "CardAction",
+      "sourcePath": "components/general/CardAction/CardAction.jsx"
+    },
+    {
+      "name": "CardContent",
+      "sourcePath": "components/general/CardContent/CardContent.jsx"
+    },
+    {
+      "name": "CardDescription",
+      "sourcePath": "components/general/CardDescription/CardDescription.jsx"
+    },
+    {
+      "name": "CardFooter",
+      "sourcePath": "components/general/CardFooter/CardFooter.jsx"
+    },
+    {
+      "name": "CardHeader",
+      "sourcePath": "components/general/CardHeader/CardHeader.jsx"
+    },
+    {
+      "name": "CardTitle",
+      "sourcePath": "components/general/CardTitle/CardTitle.jsx"
+    },
+    {
+      "name": "Carousel",
+      "sourcePath": "components/general/Carousel/Carousel.jsx"
+    },
+    {
+      "name": "CarouselContent",
+      "sourcePath": "components/general/CarouselContent/CarouselContent.jsx"
+    },
+    {
+      "name": "CarouselItem",
+      "sourcePath": "components/general/CarouselItem/CarouselItem.jsx"
+    },
+    {
+      "name": "CarouselNext",
+      "sourcePath": "components/general/CarouselNext/CarouselNext.jsx"
+    },
+    {
+      "name": "CarouselPrevious",
+      "sourcePath": "components/general/CarouselPrevious/CarouselPrevious.jsx"
+    },
+    {
+      "name": "ChartContainer",
+      "sourcePath": "components/general/ChartContainer/ChartContainer.jsx"
+    },
+    {
+      "name": "ChartLegend",
+      "sourcePath": "components/general/ChartLegend/ChartLegend.jsx"
+    },
+    {
+      "name": "ChartLegendContent",
+      "sourcePath": "components/general/ChartLegendContent/ChartLegendContent.jsx"
+    },
+    {
+      "name": "ChartStyle",
+      "sourcePath": "components/general/ChartStyle/ChartStyle.jsx"
+    },
+    {
+      "name": "ChartTooltip",
+      "sourcePath": "components/general/ChartTooltip/ChartTooltip.jsx"
+    },
+    {
+      "name": "ChartTooltipContent",
+      "sourcePath": "components/general/ChartTooltipContent/ChartTooltipContent.jsx"
+    },
+    {
+      "name": "Checkbox",
+      "sourcePath": "components/general/Checkbox/Checkbox.jsx"
+    },
+    {
+      "name": "Collapsible",
+      "sourcePath": "components/general/Collapsible/Collapsible.jsx"
+    },
+    {
+      "name": "CollapsibleContent",
+      "sourcePath": "components/general/CollapsibleContent/CollapsibleContent.jsx"
+    },
+    {
+      "name": "CollapsibleTrigger",
+      "sourcePath": "components/general/CollapsibleTrigger/CollapsibleTrigger.jsx"
+    },
+    {
+      "name": "Command",
+      "sourcePath": "components/general/Command/Command.jsx"
+    },
+    {
+      "name": "CommandDialog",
+      "sourcePath": "components/general/CommandDialog/CommandDialog.jsx"
+    },
+    {
+      "name": "CommandEmpty",
+      "sourcePath": "components/general/CommandEmpty/CommandEmpty.jsx"
+    },
+    {
+      "name": "CommandGroup",
+      "sourcePath": "components/general/CommandGroup/CommandGroup.jsx"
+    },
+    {
+      "name": "CommandInput",
+      "sourcePath": "components/general/CommandInput/CommandInput.jsx"
+    },
+    {
+      "name": "CommandItem",
+      "sourcePath": "components/general/CommandItem/CommandItem.jsx"
+    },
+    {
+      "name": "CommandList",
+      "sourcePath": "components/general/CommandList/CommandList.jsx"
+    },
+    {
+      "name": "CommandSeparator",
+      "sourcePath": "components/general/CommandSeparator/CommandSeparator.jsx"
+    },
+    {
+      "name": "CommandShortcut",
+      "sourcePath": "components/general/CommandShortcut/CommandShortcut.jsx"
+    },
+    {
+      "name": "ContextMenu",
+      "sourcePath": "components/general/ContextMenu/ContextMenu.jsx"
+    },
+    {
+      "name": "ContextMenuCheckboxItem",
+      "sourcePath": "components/general/ContextMenuCheckboxItem/ContextMenuCheckboxItem.jsx"
+    },
+    {
+      "name": "ContextMenuContent",
+      "sourcePath": "components/general/ContextMenuContent/ContextMenuContent.jsx"
+    },
+    {
+      "name": "ContextMenuGroup",
+      "sourcePath": "components/general/ContextMenuGroup/ContextMenuGroup.jsx"
+    },
+    {
+      "name": "ContextMenuItem",
+      "sourcePath": "components/general/ContextMenuItem/ContextMenuItem.jsx"
+    },
+    {
+      "name": "ContextMenuLabel",
+      "sourcePath": "components/general/ContextMenuLabel/ContextMenuLabel.jsx"
+    },
+    {
+      "name": "ContextMenuPortal",
+      "sourcePath": "components/general/ContextMenuPortal/ContextMenuPortal.jsx"
+    },
+    {
+      "name": "ContextMenuRadioGroup",
+      "sourcePath": "components/general/ContextMenuRadioGroup/ContextMenuRadioGroup.jsx"
+    },
+    {
+      "name": "ContextMenuRadioItem",
+      "sourcePath": "components/general/ContextMenuRadioItem/ContextMenuRadioItem.jsx"
+    },
+    {
+      "name": "ContextMenuSeparator",
+      "sourcePath": "components/general/ContextMenuSeparator/ContextMenuSeparator.jsx"
+    },
+    {
+      "name": "ContextMenuShortcut",
+      "sourcePath": "components/general/ContextMenuShortcut/ContextMenuShortcut.jsx"
+    },
+    {
+      "name": "ContextMenuSub",
+      "sourcePath": "components/general/ContextMenuSub/ContextMenuSub.jsx"
+    },
+    {
+      "name": "ContextMenuSubContent",
+      "sourcePath": "components/general/ContextMenuSubContent/ContextMenuSubContent.jsx"
+    },
+    {
+      "name": "ContextMenuSubTrigger",
+      "sourcePath": "components/general/ContextMenuSubTrigger/ContextMenuSubTrigger.jsx"
+    },
+    {
+      "name": "ContextMenuTrigger",
+      "sourcePath": "components/general/ContextMenuTrigger/ContextMenuTrigger.jsx"
+    },
+    {
+      "name": "Dialog",
+      "sourcePath": "components/general/Dialog/Dialog.jsx"
+    },
+    {
+      "name": "DialogClose",
+      "sourcePath": "components/general/DialogClose/DialogClose.jsx"
+    },
+    {
+      "name": "DialogContent",
+      "sourcePath": "components/general/DialogContent/DialogContent.jsx"
+    },
+    {
+      "name": "DialogDescription",
+      "sourcePath": "components/general/DialogDescription/DialogDescription.jsx"
+    },
+    {
+      "name": "DialogFooter",
+      "sourcePath": "components/general/DialogFooter/DialogFooter.jsx"
+    },
+    {
+      "name": "DialogHeader",
+      "sourcePath": "components/general/DialogHeader/DialogHeader.jsx"
+    },
+    {
+      "name": "DialogOverlay",
+      "sourcePath": "components/general/DialogOverlay/DialogOverlay.jsx"
+    },
+    {
+      "name": "DialogPortal",
+      "sourcePath": "components/general/DialogPortal/DialogPortal.jsx"
+    },
+    {
+      "name": "DialogTitle",
+      "sourcePath": "components/general/DialogTitle/DialogTitle.jsx"
+    },
+    {
+      "name": "DialogTrigger",
+      "sourcePath": "components/general/DialogTrigger/DialogTrigger.jsx"
+    },
+    {
+      "name": "Drawer",
+      "sourcePath": "components/general/Drawer/Drawer.jsx"
+    },
+    {
+      "name": "DrawerClose",
+      "sourcePath": "components/general/DrawerClose/DrawerClose.jsx"
+    },
+    {
+      "name": "DrawerContent",
+      "sourcePath": "components/general/DrawerContent/DrawerContent.jsx"
+    },
+    {
+      "name": "DrawerDescription",
+      "sourcePath": "components/general/DrawerDescription/DrawerDescription.jsx"
+    },
+    {
+      "name": "DrawerFooter",
+      "sourcePath": "components/general/DrawerFooter/DrawerFooter.jsx"
+    },
+    {
+      "name": "DrawerHeader",
+      "sourcePath": "components/general/DrawerHeader/DrawerHeader.jsx"
+    },
+    {
+      "name": "DrawerOverlay",
+      "sourcePath": "components/general/DrawerOverlay/DrawerOverlay.jsx"
+    },
+    {
+      "name": "DrawerPortal",
+      "sourcePath": "components/general/DrawerPortal/DrawerPortal.jsx"
+    },
+    {
+      "name": "DrawerTitle",
+      "sourcePath": "components/general/DrawerTitle/DrawerTitle.jsx"
+    },
+    {
+      "name": "DrawerTrigger",
+      "sourcePath": "components/general/DrawerTrigger/DrawerTrigger.jsx"
+    },
+    {
+      "name": "DropdownMenu",
+      "sourcePath": "components/general/DropdownMenu/DropdownMenu.jsx"
+    },
+    {
+      "name": "DropdownMenuCheckboxItem",
+      "sourcePath": "components/general/DropdownMenuCheckboxItem/DropdownMenuCheckboxItem.jsx"
+    },
+    {
+      "name": "DropdownMenuContent",
+      "sourcePath": "components/general/DropdownMenuContent/DropdownMenuContent.jsx"
+    },
+    {
+      "name": "DropdownMenuGroup",
+      "sourcePath": "components/general/DropdownMenuGroup/DropdownMenuGroup.jsx"
+    },
+    {
+      "name": "DropdownMenuItem",
+      "sourcePath": "components/general/DropdownMenuItem/DropdownMenuItem.jsx"
+    },
+    {
+      "name": "DropdownMenuLabel",
+      "sourcePath": "components/general/DropdownMenuLabel/DropdownMenuLabel.jsx"
+    },
+    {
+      "name": "DropdownMenuPortal",
+      "sourcePath": "components/general/DropdownMenuPortal/DropdownMenuPortal.jsx"
+    },
+    {
+      "name": "DropdownMenuRadioGroup",
+      "sourcePath": "components/general/DropdownMenuRadioGroup/DropdownMenuRadioGroup.jsx"
+    },
+    {
+      "name": "DropdownMenuRadioItem",
+      "sourcePath": "components/general/DropdownMenuRadioItem/DropdownMenuRadioItem.jsx"
+    },
+    {
+      "name": "DropdownMenuSeparator",
+      "sourcePath": "components/general/DropdownMenuSeparator/DropdownMenuSeparator.jsx"
+    },
+    {
+      "name": "DropdownMenuShortcut",
+      "sourcePath": "components/general/DropdownMenuShortcut/DropdownMenuShortcut.jsx"
+    },
+    {
+      "name": "DropdownMenuSub",
+      "sourcePath": "components/general/DropdownMenuSub/DropdownMenuSub.jsx"
+    },
+    {
+      "name": "DropdownMenuSubContent",
+      "sourcePath": "components/general/DropdownMenuSubContent/DropdownMenuSubContent.jsx"
+    },
+    {
+      "name": "DropdownMenuSubTrigger",
+      "sourcePath": "components/general/DropdownMenuSubTrigger/DropdownMenuSubTrigger.jsx"
+    },
+    {
+      "name": "DropdownMenuTrigger",
+      "sourcePath": "components/general/DropdownMenuTrigger/DropdownMenuTrigger.jsx"
+    },
+    {
+      "name": "Form",
+      "sourcePath": "components/general/Form/Form.jsx"
+    },
+    {
+      "name": "FormControl",
+      "sourcePath": "components/general/FormControl/FormControl.jsx"
+    },
+    {
+      "name": "FormDescription",
+      "sourcePath": "components/general/FormDescription/FormDescription.jsx"
+    },
+    {
+      "name": "FormField",
+      "sourcePath": "components/general/FormField/FormField.jsx"
+    },
+    {
+      "name": "FormItem",
+      "sourcePath": "components/general/FormItem/FormItem.jsx"
+    },
+    {
+      "name": "FormLabel",
+      "sourcePath": "components/general/FormLabel/FormLabel.jsx"
+    },
+    {
+      "name": "FormMessage",
+      "sourcePath": "components/general/FormMessage/FormMessage.jsx"
+    },
+    {
+      "name": "HoverCard",
+      "sourcePath": "components/general/HoverCard/HoverCard.jsx"
+    },
+    {
+      "name": "HoverCardContent",
+      "sourcePath": "components/general/HoverCardContent/HoverCardContent.jsx"
+    },
+    {
+      "name": "HoverCardTrigger",
+      "sourcePath": "components/general/HoverCardTrigger/HoverCardTrigger.jsx"
+    },
+    {
+      "name": "Input",
+      "sourcePath": "components/general/Input/Input.jsx"
+    },
+    {
+      "name": "InputOTP",
+      "sourcePath": "components/general/InputOTP/InputOTP.jsx"
+    },
+    {
+      "name": "InputOTPGroup",
+      "sourcePath": "components/general/InputOTPGroup/InputOTPGroup.jsx"
+    },
+    {
+      "name": "InputOTPSeparator",
+      "sourcePath": "components/general/InputOTPSeparator/InputOTPSeparator.jsx"
+    },
+    {
+      "name": "InputOTPSlot",
+      "sourcePath": "components/general/InputOTPSlot/InputOTPSlot.jsx"
+    },
+    {
+      "name": "Label",
+      "sourcePath": "components/general/Label/Label.jsx"
+    },
+    {
+      "name": "Menubar",
+      "sourcePath": "components/general/Menubar/Menubar.jsx"
+    },
+    {
+      "name": "MenubarCheckboxItem",
+      "sourcePath": "components/general/MenubarCheckboxItem/MenubarCheckboxItem.jsx"
+    },
+    {
+      "name": "MenubarContent",
+      "sourcePath": "components/general/MenubarContent/MenubarContent.jsx"
+    },
+    {
+      "name": "MenubarGroup",
+      "sourcePath": "components/general/MenubarGroup/MenubarGroup.jsx"
+    },
+    {
+      "name": "MenubarItem",
+      "sourcePath": "components/general/MenubarItem/MenubarItem.jsx"
+    },
+    {
+      "name": "MenubarLabel",
+      "sourcePath": "components/general/MenubarLabel/MenubarLabel.jsx"
+    },
+    {
+      "name": "MenubarMenu",
+      "sourcePath": "components/general/MenubarMenu/MenubarMenu.jsx"
+    },
+    {
+      "name": "MenubarPortal",
+      "sourcePath": "components/general/MenubarPortal/MenubarPortal.jsx"
+    },
+    {
+      "name": "MenubarRadioGroup",
+      "sourcePath": "components/general/MenubarRadioGroup/MenubarRadioGroup.jsx"
+    },
+    {
+      "name": "MenubarRadioItem",
+      "sourcePath": "components/general/MenubarRadioItem/MenubarRadioItem.jsx"
+    },
+    {
+      "name": "MenubarSeparator",
+      "sourcePath": "components/general/MenubarSeparator/MenubarSeparator.jsx"
+    },
+    {
+      "name": "MenubarShortcut",
+      "sourcePath": "components/general/MenubarShortcut/MenubarShortcut.jsx"
+    },
+    {
+      "name": "MenubarSub",
+      "sourcePath": "components/general/MenubarSub/MenubarSub.jsx"
+    },
+    {
+      "name": "MenubarSubContent",
+      "sourcePath": "components/general/MenubarSubContent/MenubarSubContent.jsx"
+    },
+    {
+      "name": "MenubarSubTrigger",
+      "sourcePath": "components/general/MenubarSubTrigger/MenubarSubTrigger.jsx"
+    },
+    {
+      "name": "MenubarTrigger",
+      "sourcePath": "components/general/MenubarTrigger/MenubarTrigger.jsx"
+    },
+    {
+      "name": "NavigationMenu",
+      "sourcePath": "components/general/NavigationMenu/NavigationMenu.jsx"
+    },
+    {
+      "name": "NavigationMenuContent",
+      "sourcePath": "components/general/NavigationMenuContent/NavigationMenuContent.jsx"
+    },
+    {
+      "name": "NavigationMenuIndicator",
+      "sourcePath": "components/general/NavigationMenuIndicator/NavigationMenuIndicator.jsx"
+    },
+    {
+      "name": "NavigationMenuItem",
+      "sourcePath": "components/general/NavigationMenuItem/NavigationMenuItem.jsx"
+    },
+    {
+      "name": "NavigationMenuLink",
+      "sourcePath": "components/general/NavigationMenuLink/NavigationMenuLink.jsx"
+    },
+    {
+      "name": "NavigationMenuList",
+      "sourcePath": "components/general/NavigationMenuList/NavigationMenuList.jsx"
+    },
+    {
+      "name": "NavigationMenuTrigger",
+      "sourcePath": "components/general/NavigationMenuTrigger/NavigationMenuTrigger.jsx"
+    },
+    {
+      "name": "NavigationMenuViewport",
+      "sourcePath": "components/general/NavigationMenuViewport/NavigationMenuViewport.jsx"
+    },
+    {
+      "name": "Pagination",
+      "sourcePath": "components/general/Pagination/Pagination.jsx"
+    },
+    {
+      "name": "PaginationContent",
+      "sourcePath": "components/general/PaginationContent/PaginationContent.jsx"
+    },
+    {
+      "name": "PaginationEllipsis",
+      "sourcePath": "components/general/PaginationEllipsis/PaginationEllipsis.jsx"
+    },
+    {
+      "name": "PaginationItem",
+      "sourcePath": "components/general/PaginationItem/PaginationItem.jsx"
+    },
+    {
+      "name": "PaginationLink",
+      "sourcePath": "components/general/PaginationLink/PaginationLink.jsx"
+    },
+    {
+      "name": "PaginationNext",
+      "sourcePath": "components/general/PaginationNext/PaginationNext.jsx"
+    },
+    {
+      "name": "PaginationPrevious",
+      "sourcePath": "components/general/PaginationPrevious/PaginationPrevious.jsx"
+    },
+    {
+      "name": "Popover",
+      "sourcePath": "components/general/Popover/Popover.jsx"
+    },
+    {
+      "name": "PopoverAnchor",
+      "sourcePath": "components/general/PopoverAnchor/PopoverAnchor.jsx"
+    },
+    {
+      "name": "PopoverContent",
+      "sourcePath": "components/general/PopoverContent/PopoverContent.jsx"
+    },
+    {
+      "name": "PopoverTrigger",
+      "sourcePath": "components/general/PopoverTrigger/PopoverTrigger.jsx"
+    },
+    {
+      "name": "Progress",
+      "sourcePath": "components/general/Progress/Progress.jsx"
+    },
+    {
+      "name": "RadioGroup",
+      "sourcePath": "components/general/RadioGroup/RadioGroup.jsx"
+    },
+    {
+      "name": "RadioGroupItem",
+      "sourcePath": "components/general/RadioGroupItem/RadioGroupItem.jsx"
+    },
+    {
+      "name": "ResizableHandle",
+      "sourcePath": "components/general/ResizableHandle/ResizableHandle.jsx"
+    },
+    {
+      "name": "ResizablePanel",
+      "sourcePath": "components/general/ResizablePanel/ResizablePanel.jsx"
+    },
+    {
+      "name": "ResizablePanelGroup",
+      "sourcePath": "components/general/ResizablePanelGroup/ResizablePanelGroup.jsx"
+    },
+    {
+      "name": "ScrollArea",
+      "sourcePath": "components/general/ScrollArea/ScrollArea.jsx"
+    },
+    {
+      "name": "ScrollBar",
+      "sourcePath": "components/general/ScrollBar/ScrollBar.jsx"
+    },
+    {
+      "name": "Select",
+      "sourcePath": "components/general/Select/Select.jsx"
+    },
+    {
+      "name": "SelectContent",
+      "sourcePath": "components/general/SelectContent/SelectContent.jsx"
+    },
+    {
+      "name": "SelectGroup",
+      "sourcePath": "components/general/SelectGroup/SelectGroup.jsx"
+    },
+    {
+      "name": "SelectItem",
+      "sourcePath": "components/general/SelectItem/SelectItem.jsx"
+    },
+    {
+      "name": "SelectLabel",
+      "sourcePath": "components/general/SelectLabel/SelectLabel.jsx"
+    },
+    {
+      "name": "SelectScrollDownButton",
+      "sourcePath": "components/general/SelectScrollDownButton/SelectScrollDownButton.jsx"
+    },
+    {
+      "name": "SelectScrollUpButton",
+      "sourcePath": "components/general/SelectScrollUpButton/SelectScrollUpButton.jsx"
+    },
+    {
+      "name": "SelectSeparator",
+      "sourcePath": "components/general/SelectSeparator/SelectSeparator.jsx"
+    },
+    {
+      "name": "SelectTrigger",
+      "sourcePath": "components/general/SelectTrigger/SelectTrigger.jsx"
+    },
+    {
+      "name": "SelectValue",
+      "sourcePath": "components/general/SelectValue/SelectValue.jsx"
+    },
+    {
+      "name": "Separator",
+      "sourcePath": "components/general/Separator/Separator.jsx"
+    },
+    {
+      "name": "Sheet",
+      "sourcePath": "components/general/Sheet/Sheet.jsx"
+    },
+    {
+      "name": "SheetClose",
+      "sourcePath": "components/general/SheetClose/SheetClose.jsx"
+    },
+    {
+      "name": "SheetContent",
+      "sourcePath": "components/general/SheetContent/SheetContent.jsx"
+    },
+    {
+      "name": "SheetDescription",
+      "sourcePath": "components/general/SheetDescription/SheetDescription.jsx"
+    },
+    {
+      "name": "SheetFooter",
+      "sourcePath": "components/general/SheetFooter/SheetFooter.jsx"
+    },
+    {
+      "name": "SheetHeader",
+      "sourcePath": "components/general/SheetHeader/SheetHeader.jsx"
+    },
+    {
+      "name": "SheetTitle",
+      "sourcePath": "components/general/SheetTitle/SheetTitle.jsx"
+    },
+    {
+      "name": "SheetTrigger",
+      "sourcePath": "components/general/SheetTrigger/SheetTrigger.jsx"
+    },
+    {
+      "name": "Sidebar",
+      "sourcePath": "components/general/Sidebar/Sidebar.jsx"
+    },
+    {
+      "name": "SidebarContent",
+      "sourcePath": "components/general/SidebarContent/SidebarContent.jsx"
+    },
+    {
+      "name": "SidebarFooter",
+      "sourcePath": "components/general/SidebarFooter/SidebarFooter.jsx"
+    },
+    {
+      "name": "SidebarGroup",
+      "sourcePath": "components/general/SidebarGroup/SidebarGroup.jsx"
+    },
+    {
+      "name": "SidebarGroupAction",
+      "sourcePath": "components/general/SidebarGroupAction/SidebarGroupAction.jsx"
+    },
+    {
+      "name": "SidebarGroupContent",
+      "sourcePath": "components/general/SidebarGroupContent/SidebarGroupContent.jsx"
+    },
+    {
+      "name": "SidebarGroupLabel",
+      "sourcePath": "components/general/SidebarGroupLabel/SidebarGroupLabel.jsx"
+    },
+    {
+      "name": "SidebarHeader",
+      "sourcePath": "components/general/SidebarHeader/SidebarHeader.jsx"
+    },
+    {
+      "name": "SidebarInput",
+      "sourcePath": "components/general/SidebarInput/SidebarInput.jsx"
+    },
+    {
+      "name": "SidebarInset",
+      "sourcePath": "components/general/SidebarInset/SidebarInset.jsx"
+    },
+    {
+      "name": "SidebarMenu",
+      "sourcePath": "components/general/SidebarMenu/SidebarMenu.jsx"
+    },
+    {
+      "name": "SidebarMenuAction",
+      "sourcePath": "components/general/SidebarMenuAction/SidebarMenuAction.jsx"
+    },
+    {
+      "name": "SidebarMenuBadge",
+      "sourcePath": "components/general/SidebarMenuBadge/SidebarMenuBadge.jsx"
+    },
+    {
+      "name": "SidebarMenuButton",
+      "sourcePath": "components/general/SidebarMenuButton/SidebarMenuButton.jsx"
+    },
+    {
+      "name": "SidebarMenuItem",
+      "sourcePath": "components/general/SidebarMenuItem/SidebarMenuItem.jsx"
+    },
+    {
+      "name": "SidebarMenuSkeleton",
+      "sourcePath": "components/general/SidebarMenuSkeleton/SidebarMenuSkeleton.jsx"
+    },
+    {
+      "name": "SidebarMenuSub",
+      "sourcePath": "components/general/SidebarMenuSub/SidebarMenuSub.jsx"
+    },
+    {
+      "name": "SidebarMenuSubButton",
+      "sourcePath": "components/general/SidebarMenuSubButton/SidebarMenuSubButton.jsx"
+    },
+    {
+      "name": "SidebarMenuSubItem",
+      "sourcePath": "components/general/SidebarMenuSubItem/SidebarMenuSubItem.jsx"
+    },
+    {
+      "name": "SidebarProvider",
+      "sourcePath": "components/general/SidebarProvider/SidebarProvider.jsx"
+    },
+    {
+      "name": "SidebarRail",
+      "sourcePath": "components/general/SidebarRail/SidebarRail.jsx"
+    },
+    {
+      "name": "SidebarSeparator",
+      "sourcePath": "components/general/SidebarSeparator/SidebarSeparator.jsx"
+    },
+    {
+      "name": "SidebarTrigger",
+      "sourcePath": "components/general/SidebarTrigger/SidebarTrigger.jsx"
+    },
+    {
+      "name": "Skeleton",
+      "sourcePath": "components/general/Skeleton/Skeleton.jsx"
+    },
+    {
+      "name": "Slider",
+      "sourcePath": "components/general/Slider/Slider.jsx"
+    },
+    {
+      "name": "Switch",
+      "sourcePath": "components/general/Switch/Switch.jsx"
+    },
+    {
+      "name": "Table",
+      "sourcePath": "components/general/Table/Table.jsx"
+    },
+    {
+      "name": "TableBody",
+      "sourcePath": "components/general/TableBody/TableBody.jsx"
+    },
+    {
+      "name": "TableCaption",
+      "sourcePath": "components/general/TableCaption/TableCaption.jsx"
+    },
+    {
+      "name": "TableCell",
+      "sourcePath": "components/general/TableCell/TableCell.jsx"
+    },
+    {
+      "name": "TableFooter",
+      "sourcePath": "components/general/TableFooter/TableFooter.jsx"
+    },
+    {
+      "name": "TableHead",
+      "sourcePath": "components/general/TableHead/TableHead.jsx"
+    },
+    {
+      "name": "TableHeader",
+      "sourcePath": "components/general/TableHeader/TableHeader.jsx"
+    },
+    {
+      "name": "TableRow",
+      "sourcePath": "components/general/TableRow/TableRow.jsx"
+    },
+    {
+      "name": "Tabs",
+      "sourcePath": "components/general/Tabs/Tabs.jsx"
+    },
+    {
+      "name": "TabsContent",
+      "sourcePath": "components/general/TabsContent/TabsContent.jsx"
+    },
+    {
+      "name": "TabsList",
+      "sourcePath": "components/general/TabsList/TabsList.jsx"
+    },
+    {
+      "name": "TabsTrigger",
+      "sourcePath": "components/general/TabsTrigger/TabsTrigger.jsx"
+    },
+    {
+      "name": "Textarea",
+      "sourcePath": "components/general/Textarea/Textarea.jsx"
+    },
+    {
+      "name": "Toaster",
+      "sourcePath": "components/general/Toaster/Toaster.jsx"
+    },
+    {
+      "name": "Toggle",
+      "sourcePath": "components/general/Toggle/Toggle.jsx"
+    },
+    {
+      "name": "ToggleGroup",
+      "sourcePath": "components/general/ToggleGroup/ToggleGroup.jsx"
+    },
+    {
+      "name": "ToggleGroupItem",
+      "sourcePath": "components/general/ToggleGroupItem/ToggleGroupItem.jsx"
+    },
+    {
+      "name": "Tooltip",
+      "sourcePath": "components/general/Tooltip/Tooltip.jsx"
+    },
+    {
+      "name": "TooltipContent",
+      "sourcePath": "components/general/TooltipContent/TooltipContent.jsx"
+    },
+    {
+      "name": "TooltipProvider",
+      "sourcePath": "components/general/TooltipProvider/TooltipProvider.jsx"
+    },
+    {
+      "name": "TooltipTrigger",
+      "sourcePath": "components/general/TooltipTrigger/TooltipTrigger.jsx"
+    }
+  ],
+  "sourceHashes": {
+    "components/general/Accordion/Accordion.jsx": "5ea13e636020",
+    "components/general/Accordion/Accordion.d.ts": "417e12098a7c",
+    "components/general/Accordion/Accordion.prompt.md": "cac8cd5c6cc9",
+    "components/general/AccordionContent/AccordionContent.jsx": "a2d03f0367f9",
+    "components/general/AccordionContent/AccordionContent.d.ts": "9df11ae0400e",
+    "components/general/AccordionContent/AccordionContent.prompt.md": "730b35c1684a",
+    "components/general/AccordionItem/AccordionItem.jsx": "fef96f57f972",
+    "components/general/AccordionItem/AccordionItem.d.ts": "650bd92de8f7",
+    "components/general/AccordionItem/AccordionItem.prompt.md": "4f82f911a76a",
+    "components/general/AccordionTrigger/AccordionTrigger.jsx": "af8561ef45e6",
+    "components/general/AccordionTrigger/AccordionTrigger.d.ts": "8ae03e895c45",
+    "components/general/AccordionTrigger/AccordionTrigger.prompt.md": "a7d8a2af765e",
+    "components/general/Alert/Alert.jsx": "45e29f7321e7",
+    "components/general/Alert/Alert.d.ts": "a6b66ecb32cd",
+    "components/general/Alert/Alert.prompt.md": "ff1e93493ad4",
+    "components/general/AlertDescription/AlertDescription.jsx": "999724e0e903",
+    "components/general/AlertDescription/AlertDescription.d.ts": "1ef0f946c895",
+    "components/general/AlertDescription/AlertDescription.prompt.md": "c50ccd29982c",
+    "components/general/AlertDialog/AlertDialog.jsx": "de177054c8e0",
+    "components/general/AlertDialog/AlertDialog.d.ts": "b80f3293042a",
+    "components/general/AlertDialog/AlertDialog.prompt.md": "7a235eb41168",
+    "components/general/AlertDialogAction/AlertDialogAction.jsx": "4ae5dbf181fe",
+    "components/general/AlertDialogAction/AlertDialogAction.d.ts": "3ed1626faf1f",
+    "components/general/AlertDialogAction/AlertDialogAction.prompt.md": "fdab9ef4b5d8",
+    "components/general/AlertDialogCancel/AlertDialogCancel.jsx": "2b5dc1c375ed",
+    "components/general/AlertDialogCancel/AlertDialogCancel.d.ts": "7f78db3e74f9",
+    "components/general/AlertDialogCancel/AlertDialogCancel.prompt.md": "f141ae07f529",
+    "components/general/AlertDialogContent/AlertDialogContent.jsx": "0f366dd11954",
+    "components/general/AlertDialogContent/AlertDialogContent.d.ts": "1d1d871917fc",
+    "components/general/AlertDialogContent/AlertDialogContent.prompt.md": "706bdee160d5",
+    "components/general/AlertDialogDescription/AlertDialogDescription.jsx": "101e15e0322c",
+    "components/general/AlertDialogDescription/AlertDialogDescription.d.ts": "64fb8569a6a1",
+    "components/general/AlertDialogDescription/AlertDialogDescription.prompt.md": "8b75c9461c8f",
+    "components/general/AlertDialogFooter/AlertDialogFooter.jsx": "5252acc91a14",
+    "components/general/AlertDialogFooter/AlertDialogFooter.d.ts": "e7669fb62b58",
+    "components/general/AlertDialogFooter/AlertDialogFooter.prompt.md": "3d66baf1a6cf",
+    "components/general/AlertDialogHeader/AlertDialogHeader.jsx": "dc136ebc47aa",
+    "components/general/AlertDialogHeader/AlertDialogHeader.d.ts": "045b3033c216",
+    "components/general/AlertDialogHeader/AlertDialogHeader.prompt.md": "3ff0d95494fd",
+    "components/general/AlertDialogOverlay/AlertDialogOverlay.jsx": "49613a49d591",
+    "components/general/AlertDialogOverlay/AlertDialogOverlay.d.ts": "43d4c365fa52",
+    "components/general/AlertDialogOverlay/AlertDialogOverlay.prompt.md": "d02b15bddc98",
+    "components/general/AlertDialogPortal/AlertDialogPortal.jsx": "22d6963e1475",
+    "components/general/AlertDialogPortal/AlertDialogPortal.d.ts": "7e1c49040d0f",
+    "components/general/AlertDialogPortal/AlertDialogPortal.prompt.md": "1c940e48b6aa",
+    "components/general/AlertDialogTitle/AlertDialogTitle.jsx": "5788c040f95b",
+    "components/general/AlertDialogTitle/AlertDialogTitle.d.ts": "c2baebcc5ea4",
+    "components/general/AlertDialogTitle/AlertDialogTitle.prompt.md": "be4e06ddb8a1",
+    "components/general/AlertDialogTrigger/AlertDialogTrigger.jsx": "7108ab34df55",
+    "components/general/AlertDialogTrigger/AlertDialogTrigger.d.ts": "7f9b7efab6c0",
+    "components/general/AlertDialogTrigger/AlertDialogTrigger.prompt.md": "a4dac780d4ef",
+    "components/general/AlertTitle/AlertTitle.jsx": "c07029408ef2",
+    "components/general/AlertTitle/AlertTitle.d.ts": "6c2bf4bebf1f",
+    "components/general/AlertTitle/AlertTitle.prompt.md": "ac2c9c844cf0",
+    "components/general/AspectRatio/AspectRatio.jsx": "4896e72c3ce0",
+    "components/general/AspectRatio/AspectRatio.d.ts": "c4c970aec7be",
+    "components/general/AspectRatio/AspectRatio.prompt.md": "67c1a51757f2",
+    "components/general/Avatar/Avatar.jsx": "5868a9039a00",
+    "components/general/Avatar/Avatar.d.ts": "41c604a9c0e1",
+    "components/general/Avatar/Avatar.prompt.md": "18c3d2c2e7bd",
+    "components/general/AvatarFallback/AvatarFallback.jsx": "a297ddb50ea1",
+    "components/general/AvatarFallback/AvatarFallback.d.ts": "83a2ae943521",
+    "components/general/AvatarFallback/AvatarFallback.prompt.md": "5e0c94bb454e",
+    "components/general/AvatarImage/AvatarImage.jsx": "58201202f61d",
+    "components/general/AvatarImage/AvatarImage.d.ts": "5c7dae4b3159",
+    "components/general/AvatarImage/AvatarImage.prompt.md": "8119fef12d5d",
+    "components/general/Badge/Badge.jsx": "416081c45d4c",
+    "components/general/Badge/Badge.d.ts": "7f28584e72ad",
+    "components/general/Badge/Badge.prompt.md": "e6f4b2bfc1b1",
+    "components/general/Breadcrumb/Breadcrumb.jsx": "171a9a3f92ce",
+    "components/general/Breadcrumb/Breadcrumb.d.ts": "c2f1567a1f15",
+    "components/general/Breadcrumb/Breadcrumb.prompt.md": "d8cf9862ac55",
+    "components/general/BreadcrumbEllipsis/BreadcrumbEllipsis.jsx": "9f8da42bdc0f",
+    "components/general/BreadcrumbEllipsis/BreadcrumbEllipsis.d.ts": "ca9a30f0d91d",
+    "components/general/BreadcrumbEllipsis/BreadcrumbEllipsis.prompt.md": "a9521d35e433",
+    "components/general/BreadcrumbItem/BreadcrumbItem.jsx": "d6481df5854b",
+    "components/general/BreadcrumbItem/BreadcrumbItem.d.ts": "7fad0fb6ac0e",
+    "components/general/BreadcrumbItem/BreadcrumbItem.prompt.md": "4be14755d0bc",
+    "components/general/BreadcrumbLink/BreadcrumbLink.jsx": "7564d5f80906",
+    "components/general/BreadcrumbLink/BreadcrumbLink.d.ts": "391bc6ddad45",
+    "components/general/BreadcrumbLink/BreadcrumbLink.prompt.md": "2c8333f7df9e",
+    "components/general/BreadcrumbList/BreadcrumbList.jsx": "78dc930ef159",
+    "components/general/BreadcrumbList/BreadcrumbList.d.ts": "379c57615f3c",
+    "components/general/BreadcrumbList/BreadcrumbList.prompt.md": "816addcd83c1",
+    "components/general/BreadcrumbPage/BreadcrumbPage.jsx": "3b94005c785a",
+    "components/general/BreadcrumbPage/BreadcrumbPage.d.ts": "83dd84d82e79",
+    "components/general/BreadcrumbPage/BreadcrumbPage.prompt.md": "c05ccd9bb41b",
+    "components/general/BreadcrumbSeparator/BreadcrumbSeparator.jsx": "b77c1eeed73f",
+    "components/general/BreadcrumbSeparator/BreadcrumbSeparator.d.ts": "9a1314785679",
+    "components/general/BreadcrumbSeparator/BreadcrumbSeparator.prompt.md": "657195055dcf",
+    "components/general/Button/Button.jsx": "6ca86d254a8f",
+    "components/general/Button/Button.d.ts": "77727d003ea0",
+    "components/general/Button/Button.prompt.md": "82d3e1bb185a",
+    "components/general/Calendar/Calendar.jsx": "a4a7e42a34a6",
+    "components/general/Calendar/Calendar.d.ts": "640112374cfe",
+    "components/general/Calendar/Calendar.prompt.md": "0206c374fe21",
+    "components/general/Card/Card.jsx": "0758c3a4deec",
+    "components/general/Card/Card.d.ts": "38fb8450c7fd",
+    "components/general/Card/Card.prompt.md": "f66ce9a9dc35",
+    "components/general/CardAction/CardAction.jsx": "fa308c560267",
+    "components/general/CardAction/CardAction.d.ts": "2437853fc5aa",
+    "components/general/CardAction/CardAction.prompt.md": "c48e6dc82ccb",
+    "components/general/CardContent/CardContent.jsx": "b2b3039307c3",
+    "components/general/CardContent/CardContent.d.ts": "ac61d026c0fe",
+    "components/general/CardContent/CardContent.prompt.md": "ee4f279b2010",
+    "components/general/CardDescription/CardDescription.jsx": "b4c16fa560c6",
+    "components/general/CardDescription/CardDescription.d.ts": "504897676ca9",
+    "components/general/CardDescription/CardDescription.prompt.md": "40efe8924db2",
+    "components/general/CardFooter/CardFooter.jsx": "160fab710d6b",
+    "components/general/CardFooter/CardFooter.d.ts": "e5f322c3a2f8",
+    "components/general/CardFooter/CardFooter.prompt.md": "a855fe355fa3",
+    "components/general/CardHeader/CardHeader.jsx": "71c21f5d60a2",
+    "components/general/CardHeader/CardHeader.d.ts": "764e40edc41c",
+    "components/general/CardHeader/CardHeader.prompt.md": "180b04970321",
+    "components/general/CardTitle/CardTitle.jsx": "41edaaeb2f02",
+    "components/general/CardTitle/CardTitle.d.ts": "1762074fac2e",
+    "components/general/CardTitle/CardTitle.prompt.md": "57c435b9aac4",
+    "components/general/Carousel/Carousel.jsx": "369afc186ca5",
+    "components/general/Carousel/Carousel.d.ts": "2058f670e843",
+    "components/general/Carousel/Carousel.prompt.md": "e2548cbb78bd",
+    "components/general/CarouselContent/CarouselContent.jsx": "2a9bbd302e54",
+    "components/general/CarouselContent/CarouselContent.d.ts": "e8c36b7f6c61",
+    "components/general/CarouselContent/CarouselContent.prompt.md": "383fdb69ecc5",
+    "components/general/CarouselItem/CarouselItem.jsx": "9342bfca4016",
+    "components/general/CarouselItem/CarouselItem.d.ts": "643f218a6d27",
+    "components/general/CarouselItem/CarouselItem.prompt.md": "436e46794766",
+    "components/general/CarouselNext/CarouselNext.jsx": "218dae9d23b7",
+    "components/general/CarouselNext/CarouselNext.d.ts": "9c12c3404475",
+    "components/general/CarouselNext/CarouselNext.prompt.md": "ad833ac95a07",
+    "components/general/CarouselPrevious/CarouselPrevious.jsx": "6426a61f76eb",
+    "components/general/CarouselPrevious/CarouselPrevious.d.ts": "e0dc7afb104a",
+    "components/general/CarouselPrevious/CarouselPrevious.prompt.md": "11b579062be7",
+    "components/general/ChartContainer/ChartContainer.jsx": "948920ca755a",
+    "components/general/ChartContainer/ChartContainer.d.ts": "bf1cf2ee6706",
+    "components/general/ChartContainer/ChartContainer.prompt.md": "b5daf719aacd",
+    "components/general/ChartLegend/ChartLegend.jsx": "1348e88d2442",
+    "components/general/ChartLegend/ChartLegend.d.ts": "ac9b12747c04",
+    "components/general/ChartLegend/ChartLegend.prompt.md": "22c604efdb8a",
+    "components/general/ChartLegendContent/ChartLegendContent.jsx": "ae76c807a136",
+    "components/general/ChartLegendContent/ChartLegendContent.d.ts": "8352738f4c3b",
+    "components/general/ChartLegendContent/ChartLegendContent.prompt.md": "55e93d948d30",
+    "components/general/ChartStyle/ChartStyle.jsx": "265e1d690728",
+    "components/general/ChartStyle/ChartStyle.d.ts": "c95f937f2e92",
+    "components/general/ChartStyle/ChartStyle.prompt.md": "9e577bd38da6",
+    "components/general/ChartTooltip/ChartTooltip.jsx": "a03cdb653805",
+    "components/general/ChartTooltip/ChartTooltip.d.ts": "127060b0e969",
+    "components/general/ChartTooltip/ChartTooltip.prompt.md": "167bece87bd2",
+    "components/general/ChartTooltipContent/ChartTooltipContent.jsx": "5aed1dfbcd7d",
+    "components/general/ChartTooltipContent/ChartTooltipContent.d.ts": "3b5e26647822",
+    "components/general/ChartTooltipContent/ChartTooltipContent.prompt.md": "e2d6e53885f3",
+    "components/general/Checkbox/Checkbox.jsx": "58317c6a33ee",
+    "components/general/Checkbox/Checkbox.d.ts": "daccea124a70",
+    "components/general/Checkbox/Checkbox.prompt.md": "dc708d673450",
+    "components/general/Collapsible/Collapsible.jsx": "c22785560869",
+    "components/general/Collapsible/Collapsible.d.ts": "cc51c415f3f2",
+    "components/general/Collapsible/Collapsible.prompt.md": "994f504bbdc3",
+    "components/general/CollapsibleContent/CollapsibleContent.jsx": "9c3ca03e52b4",
+    "components/general/CollapsibleContent/CollapsibleContent.d.ts": "11f8117e5b17",
+    "components/general/CollapsibleContent/CollapsibleContent.prompt.md": "858f39efad36",
+    "components/general/CollapsibleTrigger/CollapsibleTrigger.jsx": "6ded85fe36d6",
+    "components/general/CollapsibleTrigger/CollapsibleTrigger.d.ts": "b5e55bce0cbd",
+    "components/general/CollapsibleTrigger/CollapsibleTrigger.prompt.md": "2030876feb1e",
+    "components/general/Command/Command.jsx": "dfb9b5b12123",
+    "components/general/Command/Command.d.ts": "b6f25537e233",
+    "components/general/Command/Command.prompt.md": "798328d79ca6",
+    "components/general/CommandDialog/CommandDialog.jsx": "96e265fd71aa",
+    "components/general/CommandDialog/CommandDialog.d.ts": "e419eb0c6451",
+    "components/general/CommandDialog/CommandDialog.prompt.md": "45eb3ffc25fd",
+    "components/general/CommandEmpty/CommandEmpty.jsx": "92d0f0511b30",
+    "components/general/CommandEmpty/CommandEmpty.d.ts": "23ffdfe92c50",
+    "components/general/CommandEmpty/CommandEmpty.prompt.md": "9b83e1f2977c",
+    "components/general/CommandGroup/CommandGroup.jsx": "63f6bd09ec8c",
+    "components/general/CommandGroup/CommandGroup.d.ts": "7247f809bfb2",
+    "components/general/CommandGroup/CommandGroup.prompt.md": "5832b8ab59f4",
+    "components/general/CommandInput/CommandInput.jsx": "32baf1e27acf",
+    "components/general/CommandInput/CommandInput.d.ts": "32b26e571b94",
+    "components/general/CommandInput/CommandInput.prompt.md": "7f7d01b5126a",
+    "components/general/CommandItem/CommandItem.jsx": "65b2c13059e3",
+    "components/general/CommandItem/CommandItem.d.ts": "60b8dc58619f",
+    "components/general/CommandItem/CommandItem.prompt.md": "114328811f2d",
+    "components/general/CommandList/CommandList.jsx": "4cc9c6b9ef85",
+    "components/general/CommandList/CommandList.d.ts": "624e3a426e14",
+    "components/general/CommandList/CommandList.prompt.md": "ea0ac64c6e29",
+    "components/general/CommandSeparator/CommandSeparator.jsx": "43c2b87be39d",
+    "components/general/CommandSeparator/CommandSeparator.d.ts": "6d6ef555503a",
+    "components/general/CommandSeparator/CommandSeparator.prompt.md": "b79d4705472c",
+    "components/general/CommandShortcut/CommandShortcut.jsx": "51405df1fef8",
+    "components/general/CommandShortcut/CommandShortcut.d.ts": "92c886615774",
+    "components/general/CommandShortcut/CommandShortcut.prompt.md": "6aa40842dffe",
+    "components/general/ContextMenu/ContextMenu.jsx": "325bf2d35dc4",
+    "components/general/ContextMenu/ContextMenu.d.ts": "e1807cb5db9f",
+    "components/general/ContextMenu/ContextMenu.prompt.md": "82ef6e306436",
+    "components/general/ContextMenuCheckboxItem/ContextMenuCheckboxItem.jsx": "2244649bf530",
+    "components/general/ContextMenuCheckboxItem/ContextMenuCheckboxItem.d.ts": "289f6cb3a7e3",
+    "components/general/ContextMenuCheckboxItem/ContextMenuCheckboxItem.prompt.md": "797c128ee4b3",
+    "components/general/ContextMenuContent/ContextMenuContent.jsx": "e9969ee39cb3",
+    "components/general/ContextMenuContent/ContextMenuContent.d.ts": "353b691d743b",
+    "components/general/ContextMenuContent/ContextMenuContent.prompt.md": "ee34cce167cd",
+    "components/general/ContextMenuGroup/ContextMenuGroup.jsx": "3b6bae45d736",
+    "components/general/ContextMenuGroup/ContextMenuGroup.d.ts": "badaaca1e0c2",
+    "components/general/ContextMenuGroup/ContextMenuGroup.prompt.md": "ae1abd75fffa",
+    "components/general/ContextMenuItem/ContextMenuItem.jsx": "a0c22c2cc378",
+    "components/general/ContextMenuItem/ContextMenuItem.d.ts": "d163a8c746b3",
+    "components/general/ContextMenuItem/ContextMenuItem.prompt.md": "7487874bb5db",
+    "components/general/ContextMenuLabel/ContextMenuLabel.jsx": "1d507dd23abe",
+    "components/general/ContextMenuLabel/ContextMenuLabel.d.ts": "3198d6ad9efa",
+    "components/general/ContextMenuLabel/ContextMenuLabel.prompt.md": "01260ce6176f",
+    "components/general/ContextMenuPortal/ContextMenuPortal.jsx": "2bedae2feb36",
+    "components/general/ContextMenuPortal/ContextMenuPortal.d.ts": "4b9b10ef8e51",
+    "components/general/ContextMenuPortal/ContextMenuPortal.prompt.md": "4f7f29bc0791",
+    "components/general/ContextMenuRadioGroup/ContextMenuRadioGroup.jsx": "435cfdef690d",
+    "components/general/ContextMenuRadioGroup/ContextMenuRadioGroup.d.ts": "900c42f0354b",
+    "components/general/ContextMenuRadioGroup/ContextMenuRadioGroup.prompt.md": "22ea61b267a5",
+    "components/general/ContextMenuRadioItem/ContextMenuRadioItem.jsx": "745332b78c25",
+    "components/general/ContextMenuRadioItem/ContextMenuRadioItem.d.ts": "8320da5c6434",
+    "components/general/ContextMenuRadioItem/ContextMenuRadioItem.prompt.md": "a15312e61b79",
+    "components/general/ContextMenuSeparator/ContextMenuSeparator.jsx": "d7b5c30156da",
+    "components/general/ContextMenuSeparator/ContextMenuSeparator.d.ts": "25f27002d5b4",
+    "components/general/ContextMenuSeparator/ContextMenuSeparator.prompt.md": "37f427a40962",
+    "components/general/ContextMenuShortcut/ContextMenuShortcut.jsx": "14e37b323a89",
+    "components/general/ContextMenuShortcut/ContextMenuShortcut.d.ts": "cf53f1ed2057",
+    "components/general/ContextMenuShortcut/ContextMenuShortcut.prompt.md": "9c19ec78a72f",
+    "components/general/ContextMenuSub/ContextMenuSub.jsx": "556a139d8bda",
+    "components/general/ContextMenuSub/ContextMenuSub.d.ts": "ca2a8aac29b2",
+    "components/general/ContextMenuSub/ContextMenuSub.prompt.md": "854cf9d4fb5e",
+    "components/general/ContextMenuSubContent/ContextMenuSubContent.jsx": "8ad89dce44b9",
+    "components/general/ContextMenuSubContent/ContextMenuSubContent.d.ts": "8a3651284e22",
+    "components/general/ContextMenuSubContent/ContextMenuSubContent.prompt.md": "648f3b50767a",
+    "components/general/ContextMenuSubTrigger/ContextMenuSubTrigger.jsx": "88258b63abf5",
+    "components/general/ContextMenuSubTrigger/ContextMenuSubTrigger.d.ts": "2007381b0af1",
+    "components/general/ContextMenuSubTrigger/ContextMenuSubTrigger.prompt.md": "fba1ea280acf",
+    "components/general/ContextMenuTrigger/ContextMenuTrigger.jsx": "593ca6e58e9d",
+    "components/general/ContextMenuTrigger/ContextMenuTrigger.d.ts": "f2b188067e6c",
+    "components/general/ContextMenuTrigger/ContextMenuTrigger.prompt.md": "c2eb5fa724cf",
+    "components/general/Dialog/Dialog.jsx": "99890274cfda",
+    "components/general/Dialog/Dialog.d.ts": "ab03368c54f4",
+    "components/general/Dialog/Dialog.prompt.md": "5a145ff9f9bf",
+    "components/general/DialogClose/DialogClose.jsx": "87861351c561",
+    "components/general/DialogClose/DialogClose.d.ts": "4d39e974b78f",
+    "components/general/DialogClose/DialogClose.prompt.md": "10b3beb6bbd1",
+    "components/general/DialogContent/DialogContent.jsx": "5cb7886852de",
+    "components/general/DialogContent/DialogContent.d.ts": "7fcb70368928",
+    "components/general/DialogContent/DialogContent.prompt.md": "d8cabfa27d46",
+    "components/general/DialogDescription/DialogDescription.jsx": "9aa0d1ec7efe",
+    "components/general/DialogDescription/DialogDescription.d.ts": "e8b951b8429b",
+    "components/general/DialogDescription/DialogDescription.prompt.md": "3babaf17ee84",
+    "components/general/DialogFooter/DialogFooter.jsx": "1991eac45c90",
+    "components/general/DialogFooter/DialogFooter.d.ts": "29ae204e8387",
+    "components/general/DialogFooter/DialogFooter.prompt.md": "111fb3394a50",
+    "components/general/DialogHeader/DialogHeader.jsx": "596e33b4f3b2",
+    "components/general/DialogHeader/DialogHeader.d.ts": "f8c5082bcf94",
+    "components/general/DialogHeader/DialogHeader.prompt.md": "923da8383931",
+    "components/general/DialogOverlay/DialogOverlay.jsx": "a220ea663755",
+    "components/general/DialogOverlay/DialogOverlay.d.ts": "906db1d76461",
+    "components/general/DialogOverlay/DialogOverlay.prompt.md": "9123e773ae23",
+    "components/general/DialogPortal/DialogPortal.jsx": "111f01d882c4",
+    "components/general/DialogPortal/DialogPortal.d.ts": "a2a7db8fb9b0",
+    "components/general/DialogPortal/DialogPortal.prompt.md": "a315b51c2015",
+    "components/general/DialogTitle/DialogTitle.jsx": "7781a16ce01a",
+    "components/general/DialogTitle/DialogTitle.d.ts": "b8720ec47abc",
+    "components/general/DialogTitle/DialogTitle.prompt.md": "616df9816c97",
+    "components/general/DialogTrigger/DialogTrigger.jsx": "a090276d554e",
+    "components/general/DialogTrigger/DialogTrigger.d.ts": "5ce02d0f7aa8",
+    "components/general/DialogTrigger/DialogTrigger.prompt.md": "bc2a0074376a",
+    "components/general/Drawer/Drawer.jsx": "8a671dbca48d",
+    "components/general/Drawer/Drawer.d.ts": "9da615f9efb8",
+    "components/general/Drawer/Drawer.prompt.md": "3aeb0560f11b",
+    "components/general/DrawerClose/DrawerClose.jsx": "125b53a267b4",
+    "components/general/DrawerClose/DrawerClose.d.ts": "f31e501d83da",
+    "components/general/DrawerClose/DrawerClose.prompt.md": "094b2938c367",
+    "components/general/DrawerContent/DrawerContent.jsx": "cef630114ca5",
+    "components/general/DrawerContent/DrawerContent.d.ts": "54c939955f95",
+    "components/general/DrawerContent/DrawerContent.prompt.md": "08d8fec7deb4",
+    "components/general/DrawerDescription/DrawerDescription.jsx": "b3676f2d8a98",
+    "components/general/DrawerDescription/DrawerDescription.d.ts": "6aa71edfc8b3",
+    "components/general/DrawerDescription/DrawerDescription.prompt.md": "44bf89f741c7",
+    "components/general/DrawerFooter/DrawerFooter.jsx": "2d9f6da23d4a",
+    "components/general/DrawerFooter/DrawerFooter.d.ts": "657f6b8fb470",
+    "components/general/DrawerFooter/DrawerFooter.prompt.md": "d484237239f5",
+    "components/general/DrawerHeader/DrawerHeader.jsx": "31abddc410cf",
+    "components/general/DrawerHeader/DrawerHeader.d.ts": "f006ac67875b",
+    "components/general/DrawerHeader/DrawerHeader.prompt.md": "4fc3f538cac4",
+    "components/general/DrawerOverlay/DrawerOverlay.jsx": "b1dd122f3ba6",
+    "components/general/DrawerOverlay/DrawerOverlay.d.ts": "29d69a6ac478",
+    "components/general/DrawerOverlay/DrawerOverlay.prompt.md": "b973b25c69ae",
+    "components/general/DrawerPortal/DrawerPortal.jsx": "eb68b438db48",
+    "components/general/DrawerPortal/DrawerPortal.d.ts": "6571bf59b3bd",
+    "components/general/DrawerPortal/DrawerPortal.prompt.md": "8e7c2b42a275",
+    "components/general/DrawerTitle/DrawerTitle.jsx": "b1df02631acf",
+    "components/general/DrawerTitle/DrawerTitle.d.ts": "85b8a0449903",
+    "components/general/DrawerTitle/DrawerTitle.prompt.md": "fb0dea69d5d8",
+    "components/general/DrawerTrigger/DrawerTrigger.jsx": "3ac77c7c21bf",
+    "components/general/DrawerTrigger/DrawerTrigger.d.ts": "261c32998e3d",
+    "components/general/DrawerTrigger/DrawerTrigger.prompt.md": "63ee391239b1",
+    "components/general/DropdownMenu/DropdownMenu.jsx": "457eb60d78c9",
+    "components/general/DropdownMenu/DropdownMenu.d.ts": "0bdf2ab2938a",
+    "components/general/DropdownMenu/DropdownMenu.prompt.md": "da4c797c9c89",
+    "components/general/DropdownMenuCheckboxItem/DropdownMenuCheckboxItem.jsx": "f922f482d3b3",
+    "components/general/DropdownMenuCheckboxItem/DropdownMenuCheckboxItem.d.ts": "0a6cecc557f0",
+    "components/general/DropdownMenuCheckboxItem/DropdownMenuCheckboxItem.prompt.md": "3c0be5e8f68b",
+    "components/general/DropdownMenuContent/DropdownMenuContent.jsx": "2535a367f95f",
+    "components/general/DropdownMenuContent/DropdownMenuContent.d.ts": "d0cbf126c90e",
+    "components/general/DropdownMenuContent/DropdownMenuContent.prompt.md": "29256dad0bd0",
+    "components/general/DropdownMenuGroup/DropdownMenuGroup.jsx": "723a7e418768",
+    "components/general/DropdownMenuGroup/DropdownMenuGroup.d.ts": "76b24a379aa4",
+    "components/general/DropdownMenuGroup/DropdownMenuGroup.prompt.md": "3d65f9076571",
+    "components/general/DropdownMenuItem/DropdownMenuItem.jsx": "633bdee771c3",
+    "components/general/DropdownMenuItem/DropdownMenuItem.d.ts": "1d506f13603c",
+    "components/general/DropdownMenuItem/DropdownMenuItem.prompt.md": "d7422fc64396",
+    "components/general/DropdownMenuLabel/DropdownMenuLabel.jsx": "8ec15628435b",
+    "components/general/DropdownMenuLabel/DropdownMenuLabel.d.ts": "6a6d8f8e19a3",
+    "components/general/DropdownMenuLabel/DropdownMenuLabel.prompt.md": "be8ff835083d",
+    "components/general/DropdownMenuPortal/DropdownMenuPortal.jsx": "2f50a59a91ba",
+    "components/general/DropdownMenuPortal/DropdownMenuPortal.d.ts": "87685c0b365e",
+    "components/general/DropdownMenuPortal/DropdownMenuPortal.prompt.md": "69fa7e39c7e8",
+    "components/general/DropdownMenuRadioGroup/DropdownMenuRadioGroup.jsx": "2403454210db",
+    "components/general/DropdownMenuRadioGroup/DropdownMenuRadioGroup.d.ts": "557ca0db72b8",
+    "components/general/DropdownMenuRadioGroup/DropdownMenuRadioGroup.prompt.md": "5daa0cf6fe23",
+    "components/general/DropdownMenuRadioItem/DropdownMenuRadioItem.jsx": "c2ef70ce0891",
+    "components/general/DropdownMenuRadioItem/DropdownMenuRadioItem.d.ts": "26b03973952b",
+    "components/general/DropdownMenuRadioItem/DropdownMenuRadioItem.prompt.md": "714c565d9dc4",
+    "components/general/DropdownMenuSeparator/DropdownMenuSeparator.jsx": "dcf980c55aac",
+    "components/general/DropdownMenuSeparator/DropdownMenuSeparator.d.ts": "a6aa2c777dd1",
+    "components/general/DropdownMenuSeparator/DropdownMenuSeparator.prompt.md": "31d59446a39f",
+    "components/general/DropdownMenuShortcut/DropdownMenuShortcut.jsx": "5b5b4db77463",
+    "components/general/DropdownMenuShortcut/DropdownMenuShortcut.d.ts": "df758e499076",
+    "components/general/DropdownMenuShortcut/DropdownMenuShortcut.prompt.md": "bfed00cd1c80",
+    "components/general/DropdownMenuSub/DropdownMenuSub.jsx": "22aa0d367ab7",
+    "components/general/DropdownMenuSub/DropdownMenuSub.d.ts": "4c7a04725790",
+    "components/general/DropdownMenuSub/DropdownMenuSub.prompt.md": "8ec7dafb9966",
+    "components/general/DropdownMenuSubContent/DropdownMenuSubContent.jsx": "76f7984b3de0",
+    "components/general/DropdownMenuSubContent/DropdownMenuSubContent.d.ts": "9edb9fb32930",
+    "components/general/DropdownMenuSubContent/DropdownMenuSubContent.prompt.md": "923af1bf9120",
+    "components/general/DropdownMenuSubTrigger/DropdownMenuSubTrigger.jsx": "c00a151ae3f2",
+    "components/general/DropdownMenuSubTrigger/DropdownMenuSubTrigger.d.ts": "b1f6c1fadd3c",
+    "components/general/DropdownMenuSubTrigger/DropdownMenuSubTrigger.prompt.md": "bdb218305628",
+    "components/general/DropdownMenuTrigger/DropdownMenuTrigger.jsx": "8d7e8a4ecce0",
+    "components/general/DropdownMenuTrigger/DropdownMenuTrigger.d.ts": "36f9d55d9ff7",
+    "components/general/DropdownMenuTrigger/DropdownMenuTrigger.prompt.md": "2d3bf7de549f",
+    "components/general/Form/Form.jsx": "4c5e2c3c587c",
+    "components/general/Form/Form.d.ts": "6bdefc813aad",
+    "components/general/Form/Form.prompt.md": "07c15bcec192",
+    "components/general/FormControl/FormControl.jsx": "d73fadeedd34",
+    "components/general/FormControl/FormControl.d.ts": "9886924b083c",
+    "components/general/FormControl/FormControl.prompt.md": "e12482158888",
+    "components/general/FormDescription/FormDescription.jsx": "5e92c86a4776",
+    "components/general/FormDescription/FormDescription.d.ts": "9bbe3b1b6652",
+    "components/general/FormDescription/FormDescription.prompt.md": "ee60a79156b5",
+    "components/general/FormField/FormField.jsx": "01a1bf18ad3e",
+    "components/general/FormField/FormField.d.ts": "dfb7cc3c9d46",
+    "components/general/FormField/FormField.prompt.md": "da59db089f5c",
+    "components/general/FormItem/FormItem.jsx": "1607b47dc0aa",
+    "components/general/FormItem/FormItem.d.ts": "7efda278071a",
+    "components/general/FormItem/FormItem.prompt.md": "3d6a509a6021",
+    "components/general/FormLabel/FormLabel.jsx": "4cb4470c6c62",
+    "components/general/FormLabel/FormLabel.d.ts": "d2bcdb02c7c0",
+    "components/general/FormLabel/FormLabel.prompt.md": "bb2d7b6d5370",
+    "components/general/FormMessage/FormMessage.jsx": "4c4966f17f3c",
+    "components/general/FormMessage/FormMessage.d.ts": "a3127bf8e2bd",
+    "components/general/FormMessage/FormMessage.prompt.md": "5de609631604",
+    "components/general/HoverCard/HoverCard.jsx": "f3001fc65c4d",
+    "components/general/HoverCard/HoverCard.d.ts": "4d439ae117d7",
+    "components/general/HoverCard/HoverCard.prompt.md": "8daa5459bfe3",
+    "components/general/HoverCardContent/HoverCardContent.jsx": "91a180ddd337",
+    "components/general/HoverCardContent/HoverCardContent.d.ts": "bbbe3aa9cac0",
+    "components/general/HoverCardContent/HoverCardContent.prompt.md": "b863bed5dc9d",
+    "components/general/HoverCardTrigger/HoverCardTrigger.jsx": "58ab45bf495f",
+    "components/general/HoverCardTrigger/HoverCardTrigger.d.ts": "6a36758adb48",
+    "components/general/HoverCardTrigger/HoverCardTrigger.prompt.md": "ddfa3a105ad4",
+    "components/general/Input/Input.jsx": "6d83916653b4",
+    "components/general/Input/Input.d.ts": "b6880d23f774",
+    "components/general/Input/Input.prompt.md": "7f8719608522",
+    "components/general/InputOTP/InputOTP.jsx": "302aeaf63c1a",
+    "components/general/InputOTP/InputOTP.d.ts": "fa376907d427",
+    "components/general/InputOTP/InputOTP.prompt.md": "20a668705656",
+    "components/general/InputOTPGroup/InputOTPGroup.jsx": "3590a12616de",
+    "components/general/InputOTPGroup/InputOTPGroup.d.ts": "831e22cadd9f",
+    "components/general/InputOTPGroup/InputOTPGroup.prompt.md": "0891e95760d7",
+    "components/general/InputOTPSeparator/InputOTPSeparator.jsx": "ac4064e2ad73",
+    "components/general/InputOTPSeparator/InputOTPSeparator.d.ts": "edb01d995096",
+    "components/general/InputOTPSeparator/InputOTPSeparator.prompt.md": "8e662b668a6b",
+    "components/general/InputOTPSlot/InputOTPSlot.jsx": "1724cbb5c93f",
+    "components/general/InputOTPSlot/InputOTPSlot.d.ts": "267d489f7d78",
+    "components/general/InputOTPSlot/InputOTPSlot.prompt.md": "8a0224e2dfbe",
+    "components/general/Label/Label.jsx": "991ba52b620b",
+    "components/general/Label/Label.d.ts": "71e3f448c7d2",
+    "components/general/Label/Label.prompt.md": "85300d99e447",
+    "components/general/Menubar/Menubar.jsx": "30184335772c",
+    "components/general/Menubar/Menubar.d.ts": "eb2ef0ffae31",
+    "components/general/Menubar/Menubar.prompt.md": "a6b3ecb04aea",
+    "components/general/MenubarCheckboxItem/MenubarCheckboxItem.jsx": "451f31ab1364",
+    "components/general/MenubarCheckboxItem/MenubarCheckboxItem.d.ts": "2b62a3cf2832",
+    "components/general/MenubarCheckboxItem/MenubarCheckboxItem.prompt.md": "c363ed54a5e6",
+    "components/general/MenubarContent/MenubarContent.jsx": "9f179a13297d",
+    "components/general/MenubarContent/MenubarContent.d.ts": "e9de86357d77",
+    "components/general/MenubarContent/MenubarContent.prompt.md": "68cc3b77b1a2",
+    "components/general/MenubarGroup/MenubarGroup.jsx": "d3a844db346c",
+    "components/general/MenubarGroup/MenubarGroup.d.ts": "0390d33aceff",
+    "components/general/MenubarGroup/MenubarGroup.prompt.md": "a215f03e51e0",
+    "components/general/MenubarItem/MenubarItem.jsx": "fd356ab99106",
+    "components/general/MenubarItem/MenubarItem.d.ts": "0d01d0e06cc5",
+    "components/general/MenubarItem/MenubarItem.prompt.md": "d3ffedccbde4",
+    "components/general/MenubarLabel/MenubarLabel.jsx": "f5bb040d0658",
+    "components/general/MenubarLabel/MenubarLabel.d.ts": "d5d9b5c6edb2",
+    "components/general/MenubarLabel/MenubarLabel.prompt.md": "9e3252913365",
+    "components/general/MenubarMenu/MenubarMenu.jsx": "7b12058309da",
+    "components/general/MenubarMenu/MenubarMenu.d.ts": "44b8f6f8c8a7",
+    "components/general/MenubarMenu/MenubarMenu.prompt.md": "d825fdd07005",
+    "components/general/MenubarPortal/MenubarPortal.jsx": "3213e0206ca6",
+    "components/general/MenubarPortal/MenubarPortal.d.ts": "7c0c1dae63f8",
+    "components/general/MenubarPortal/MenubarPortal.prompt.md": "0df05f8649b0",
+    "components/general/MenubarRadioGroup/MenubarRadioGroup.jsx": "492541183b65",
+    "components/general/MenubarRadioGroup/MenubarRadioGroup.d.ts": "4db14749b736",
+    "components/general/MenubarRadioGroup/MenubarRadioGroup.prompt.md": "7d2eb41f7d9e",
+    "components/general/MenubarRadioItem/MenubarRadioItem.jsx": "4b56fcdedb8f",
+    "components/general/MenubarRadioItem/MenubarRadioItem.d.ts": "6cb4513f7753",
+    "components/general/MenubarRadioItem/MenubarRadioItem.prompt.md": "ac1878ac31dd",
+    "components/general/MenubarSeparator/MenubarSeparator.jsx": "68c534a44c35",
+    "components/general/MenubarSeparator/MenubarSeparator.d.ts": "9dafdc3c2c82",
+    "components/general/MenubarSeparator/MenubarSeparator.prompt.md": "733c1a0a9ebe",
+    "components/general/MenubarShortcut/MenubarShortcut.jsx": "b40ff670c2c9",
+    "components/general/MenubarShortcut/MenubarShortcut.d.ts": "9b35ae7b1c81",
+    "components/general/MenubarShortcut/MenubarShortcut.prompt.md": "44783e1e3fac",
+    "components/general/MenubarSub/MenubarSub.jsx": "4a03e17ea831",
+    "components/general/MenubarSub/MenubarSub.d.ts": "dd2e178a9165",
+    "components/general/MenubarSub/MenubarSub.prompt.md": "d851fb0ef494",
+    "components/general/MenubarSubContent/MenubarSubContent.jsx": "a33278a99799",
+    "components/general/MenubarSubContent/MenubarSubContent.d.ts": "2ce965a05caf",
+    "components/general/MenubarSubContent/MenubarSubContent.prompt.md": "054ff8af51ec",
+    "components/general/MenubarSubTrigger/MenubarSubTrigger.jsx": "47672db4bf49",
+    "components/general/MenubarSubTrigger/MenubarSubTrigger.d.ts": "8957d90e8ad2",
+    "components/general/MenubarSubTrigger/MenubarSubTrigger.prompt.md": "f98437d30662",
+    "components/general/MenubarTrigger/MenubarTrigger.jsx": "61eda209d756",
+    "components/general/MenubarTrigger/MenubarTrigger.d.ts": "9bf41cb994af",
+    "components/general/MenubarTrigger/MenubarTrigger.prompt.md": "974dac5dae78",
+    "components/general/NavigationMenu/NavigationMenu.jsx": "49a8fa6bd1a1",
+    "components/general/NavigationMenu/NavigationMenu.d.ts": "da6b830ab06f",
+    "components/general/NavigationMenu/NavigationMenu.prompt.md": "7a1b001759f2",
+    "components/general/NavigationMenuContent/NavigationMenuContent.jsx": "433c74d51c42",
+    "components/general/NavigationMenuContent/NavigationMenuContent.d.ts": "2e0a90f481ad",
+    "components/general/NavigationMenuContent/NavigationMenuContent.prompt.md": "d736cf9a3078",
+    "components/general/NavigationMenuIndicator/NavigationMenuIndicator.jsx": "5001037ab3f7",
+    "components/general/NavigationMenuIndicator/NavigationMenuIndicator.d.ts": "80fb1d514a26",
+    "components/general/NavigationMenuIndicator/NavigationMenuIndicator.prompt.md": "eb9a1bdcd724",
+    "components/general/NavigationMenuItem/NavigationMenuItem.jsx": "dd00d1ba8977",
+    "components/general/NavigationMenuItem/NavigationMenuItem.d.ts": "488661ac482a",
+    "components/general/NavigationMenuItem/NavigationMenuItem.prompt.md": "ff6085cbbaa3",
+    "components/general/NavigationMenuLink/NavigationMenuLink.jsx": "0a47eb531db9",
+    "components/general/NavigationMenuLink/NavigationMenuLink.d.ts": "ce06b7ef3dc0",
+    "components/general/NavigationMenuLink/NavigationMenuLink.prompt.md": "e3e93176efff",
+    "components/general/NavigationMenuList/NavigationMenuList.jsx": "e9c0cb7a1043",
+    "components/general/NavigationMenuList/NavigationMenuList.d.ts": "e6540ef6db54",
+    "components/general/NavigationMenuList/NavigationMenuList.prompt.md": "b14a9754b61b",
+    "components/general/NavigationMenuTrigger/NavigationMenuTrigger.jsx": "e99fce395f5e",
+    "components/general/NavigationMenuTrigger/NavigationMenuTrigger.d.ts": "b7a4ea3addc3",
+    "components/general/NavigationMenuTrigger/NavigationMenuTrigger.prompt.md": "dc077caacbec",
+    "components/general/NavigationMenuViewport/NavigationMenuViewport.jsx": "cb522444a9e8",
+    "components/general/NavigationMenuViewport/NavigationMenuViewport.d.ts": "66c39efe4f13",
+    "components/general/NavigationMenuViewport/NavigationMenuViewport.prompt.md": "b772a9098473",
+    "components/general/Pagination/Pagination.jsx": "fa665b217624",
+    "components/general/Pagination/Pagination.d.ts": "11221f7f5d17",
+    "components/general/Pagination/Pagination.prompt.md": "d68f22d84c11",
+    "components/general/PaginationContent/PaginationContent.jsx": "78254ca28c80",
+    "components/general/PaginationContent/PaginationContent.d.ts": "571bf964878c",
+    "components/general/PaginationContent/PaginationContent.prompt.md": "b998b22ea8d7",
+    "components/general/PaginationEllipsis/PaginationEllipsis.jsx": "cd3d27749158",
+    "components/general/PaginationEllipsis/PaginationEllipsis.d.ts": "c6c8cb1ffd7b",
+    "components/general/PaginationEllipsis/PaginationEllipsis.prompt.md": "b46174d97efa",
+    "components/general/PaginationItem/PaginationItem.jsx": "1da5f8809da6",
+    "components/general/PaginationItem/PaginationItem.d.ts": "7d8a5ebc0de0",
+    "components/general/PaginationItem/PaginationItem.prompt.md": "de3967d2e99e",
+    "components/general/PaginationLink/PaginationLink.jsx": "d477208f9bb1",
+    "components/general/PaginationLink/PaginationLink.d.ts": "e4224a525de5",
+    "components/general/PaginationLink/PaginationLink.prompt.md": "bfb98ed713a8",
+    "components/general/PaginationNext/PaginationNext.jsx": "0abd3206f9e9",
+    "components/general/PaginationNext/PaginationNext.d.ts": "da02d0a7b3b2",
+    "components/general/PaginationNext/PaginationNext.prompt.md": "7a4b1323c78a",
+    "components/general/PaginationPrevious/PaginationPrevious.jsx": "147451d062d6",
+    "components/general/PaginationPrevious/PaginationPrevious.d.ts": "56a083daf77c",
+    "components/general/PaginationPrevious/PaginationPrevious.prompt.md": "1c55d43a0a6a",
+    "components/general/Popover/Popover.jsx": "76be0db761ab",
+    "components/general/Popover/Popover.d.ts": "5ba905fd9ac2",
+    "components/general/Popover/Popover.prompt.md": "f06a5392c14b",
+    "components/general/PopoverAnchor/PopoverAnchor.jsx": "057e0f93253b",
+    "components/general/PopoverAnchor/PopoverAnchor.d.ts": "48544366f598",
+    "components/general/PopoverAnchor/PopoverAnchor.prompt.md": "eb95faac9eac",
+    "components/general/PopoverContent/PopoverContent.jsx": "7bc12e8c46b2",
+    "components/general/PopoverContent/PopoverContent.d.ts": "4fee128462d7",
+    "components/general/PopoverContent/PopoverContent.prompt.md": "3d841f0bf4ea",
+    "components/general/PopoverTrigger/PopoverTrigger.jsx": "f5eac43578d9",
+    "components/general/PopoverTrigger/PopoverTrigger.d.ts": "fa0f69826d97",
+    "components/general/PopoverTrigger/PopoverTrigger.prompt.md": "4a7d8c37e7eb",
+    "components/general/Progress/Progress.jsx": "7325a8134885",
+    "components/general/Progress/Progress.d.ts": "6ec8bab24131",
+    "components/general/Progress/Progress.prompt.md": "7eea3ec79ff5",
+    "components/general/RadioGroup/RadioGroup.jsx": "2b4ea2279617",
+    "components/general/RadioGroup/RadioGroup.d.ts": "c95feb05fe10",
+    "components/general/RadioGroup/RadioGroup.prompt.md": "4a789ad996af",
+    "components/general/RadioGroupItem/RadioGroupItem.jsx": "bb85feb594a6",
+    "components/general/RadioGroupItem/RadioGroupItem.d.ts": "930448bb505f",
+    "components/general/RadioGroupItem/RadioGroupItem.prompt.md": "bb98ba91912e",
+    "components/general/ResizableHandle/ResizableHandle.jsx": "3a878b36f3be",
+    "components/general/ResizableHandle/ResizableHandle.d.ts": "851b53ed2e7c",
+    "components/general/ResizableHandle/ResizableHandle.prompt.md": "8343fe2c5819",
+    "components/general/ResizablePanel/ResizablePanel.jsx": "72ff34f39c19",
+    "components/general/ResizablePanel/ResizablePanel.d.ts": "0122e7f4f17c",
+    "components/general/ResizablePanel/ResizablePanel.prompt.md": "cdeaa4de5b93",
+    "components/general/ResizablePanelGroup/ResizablePanelGroup.jsx": "8b44515f5e14",
+    "components/general/ResizablePanelGroup/ResizablePanelGroup.d.ts": "37a9a55f35c0",
+    "components/general/ResizablePanelGroup/ResizablePanelGroup.prompt.md": "c6cef5b3620e",
+    "components/general/ScrollArea/ScrollArea.jsx": "58848bdad2c0",
+    "components/general/ScrollArea/ScrollArea.d.ts": "2953059dd81a",
+    "components/general/ScrollArea/ScrollArea.prompt.md": "6316cbf9e270",
+    "components/general/ScrollBar/ScrollBar.jsx": "ff7eb1e9d740",
+    "components/general/ScrollBar/ScrollBar.d.ts": "3330f9cb91e9",
+    "components/general/ScrollBar/ScrollBar.prompt.md": "32949dc2d68e",
+    "components/general/Select/Select.jsx": "13f7f68d177d",
+    "components/general/Select/Select.d.ts": "28cd54ef024f",
+    "components/general/Select/Select.prompt.md": "50bc14450a68",
+    "components/general/SelectContent/SelectContent.jsx": "90f5f2dd8176",
+    "components/general/SelectContent/SelectContent.d.ts": "b1bb6a4baee5",
+    "components/general/SelectContent/SelectContent.prompt.md": "93448964cc5e",
+    "components/general/SelectGroup/SelectGroup.jsx": "fd3fe192455a",
+    "components/general/SelectGroup/SelectGroup.d.ts": "7791a9aee57b",
+    "components/general/SelectGroup/SelectGroup.prompt.md": "8ced6f6a7e83",
+    "components/general/SelectItem/SelectItem.jsx": "8398370d0c09",
+    "components/general/SelectItem/SelectItem.d.ts": "0c3c72853856",
+    "components/general/SelectItem/SelectItem.prompt.md": "4ea8b022df65",
+    "components/general/SelectLabel/SelectLabel.jsx": "2462575c05e9",
+    "components/general/SelectLabel/SelectLabel.d.ts": "093c91cc8bb6",
+    "components/general/SelectLabel/SelectLabel.prompt.md": "2f277ecde8a8",
+    "components/general/SelectScrollDownButton/SelectScrollDownButton.jsx": "6df140b9260a",
+    "components/general/SelectScrollDownButton/SelectScrollDownButton.d.ts": "307506be1c51",
+    "components/general/SelectScrollDownButton/SelectScrollDownButton.prompt.md": "633e9b7193fd",
+    "components/general/SelectScrollUpButton/SelectScrollUpButton.jsx": "3cb12f7998c0",
+    "components/general/SelectScrollUpButton/SelectScrollUpButton.d.ts": "ae527e5f5083",
+    "components/general/SelectScrollUpButton/SelectScrollUpButton.prompt.md": "1d9f0592fa97",
+    "components/general/SelectSeparator/SelectSeparator.jsx": "fd0afd1880c7",
+    "components/general/SelectSeparator/SelectSeparator.d.ts": "010454ab8249",
+    "components/general/SelectSeparator/SelectSeparator.prompt.md": "a0e6a50818b0",
+    "components/general/SelectTrigger/SelectTrigger.jsx": "dbded1917bf8",
+    "components/general/SelectTrigger/SelectTrigger.d.ts": "22a9573fa20a",
+    "components/general/SelectTrigger/SelectTrigger.prompt.md": "087b08e4d4ba",
+    "components/general/SelectValue/SelectValue.jsx": "816c9cf8027b",
+    "components/general/SelectValue/SelectValue.d.ts": "250ff4b6ee36",
+    "components/general/SelectValue/SelectValue.prompt.md": "47c851d161d6",
+    "components/general/Separator/Separator.jsx": "ef1692754592",
+    "components/general/Separator/Separator.d.ts": "854f9f31b089",
+    "components/general/Separator/Separator.prompt.md": "933b51761890",
+    "components/general/Sheet/Sheet.jsx": "5a11aed292f5",
+    "components/general/Sheet/Sheet.d.ts": "c726c5ec652e",
+    "components/general/Sheet/Sheet.prompt.md": "2234c457c65c",
+    "components/general/SheetClose/SheetClose.jsx": "9f8c53769e2e",
+    "components/general/SheetClose/SheetClose.d.ts": "fea8509b0e44",
+    "components/general/SheetClose/SheetClose.prompt.md": "1475b90d6302",
+    "components/general/SheetContent/SheetContent.jsx": "b6bd6291561a",
+    "components/general/SheetContent/SheetContent.d.ts": "bdbaacd55060",
+    "components/general/SheetContent/SheetContent.prompt.md": "a61d1700b054",
+    "components/general/SheetDescription/SheetDescription.jsx": "a68752f4792a",
+    "components/general/SheetDescription/SheetDescription.d.ts": "868b3e0d9824",
+    "components/general/SheetDescription/SheetDescription.prompt.md": "46b5a7407580",
+    "components/general/SheetFooter/SheetFooter.jsx": "ae56599de635",
+    "components/general/SheetFooter/SheetFooter.d.ts": "dac3c2aaa89d",
+    "components/general/SheetFooter/SheetFooter.prompt.md": "f5533eb76b05",
+    "components/general/SheetHeader/SheetHeader.jsx": "bf7aa59bf625",
+    "components/general/SheetHeader/SheetHeader.d.ts": "639b657a2151",
+    "components/general/SheetHeader/SheetHeader.prompt.md": "dcc8f0731599",
+    "components/general/SheetTitle/SheetTitle.jsx": "c0e4022e0fd6",
+    "components/general/SheetTitle/SheetTitle.d.ts": "412af5816473",
+    "components/general/SheetTitle/SheetTitle.prompt.md": "88daad9d59d4",
+    "components/general/SheetTrigger/SheetTrigger.jsx": "de2d6699d99d",
+    "components/general/SheetTrigger/SheetTrigger.d.ts": "cb9cc9c15142",
+    "components/general/SheetTrigger/SheetTrigger.prompt.md": "cf52a79a41c5",
+    "components/general/Sidebar/Sidebar.jsx": "d4d151ce997d",
+    "components/general/Sidebar/Sidebar.d.ts": "ab431802a0e4",
+    "components/general/Sidebar/Sidebar.prompt.md": "4be2afc07dc1",
+    "components/general/SidebarContent/SidebarContent.jsx": "c670e522c20b",
+    "components/general/SidebarContent/SidebarContent.d.ts": "a814e0b09037",
+    "components/general/SidebarContent/SidebarContent.prompt.md": "aa10ad7bc66f",
+    "components/general/SidebarFooter/SidebarFooter.jsx": "13b8f51f8220",
+    "components/general/SidebarFooter/SidebarFooter.d.ts": "e8059c57c6e7",
+    "components/general/SidebarFooter/SidebarFooter.prompt.md": "092b485679e7",
+    "components/general/SidebarGroup/SidebarGroup.jsx": "5b076e39acf4",
+    "components/general/SidebarGroup/SidebarGroup.d.ts": "fff1781178f3",
+    "components/general/SidebarGroup/SidebarGroup.prompt.md": "2778746a5b76",
+    "components/general/SidebarGroupAction/SidebarGroupAction.jsx": "7027aa39a2a3",
+    "components/general/SidebarGroupAction/SidebarGroupAction.d.ts": "13850d45ffa2",
+    "components/general/SidebarGroupAction/SidebarGroupAction.prompt.md": "ec0e2af42515",
+    "components/general/SidebarGroupContent/SidebarGroupContent.jsx": "133bd5e34bea",
+    "components/general/SidebarGroupContent/SidebarGroupContent.d.ts": "524eed0de14a",
+    "components/general/SidebarGroupContent/SidebarGroupContent.prompt.md": "b5cdea495690",
+    "components/general/SidebarGroupLabel/SidebarGroupLabel.jsx": "ac4728c3bef6",
+    "components/general/SidebarGroupLabel/SidebarGroupLabel.d.ts": "85462b4e6e81",
+    "components/general/SidebarGroupLabel/SidebarGroupLabel.prompt.md": "39d67655e643",
+    "components/general/SidebarHeader/SidebarHeader.jsx": "10daab4f437e",
+    "components/general/SidebarHeader/SidebarHeader.d.ts": "350611a03ad1",
+    "components/general/SidebarHeader/SidebarHeader.prompt.md": "9b336228084c",
+    "components/general/SidebarInput/SidebarInput.jsx": "1820ee4a455f",
+    "components/general/SidebarInput/SidebarInput.d.ts": "0e0562fddbbc",
+    "components/general/SidebarInput/SidebarInput.prompt.md": "44ec6a3efe1f",
+    "components/general/SidebarInset/SidebarInset.jsx": "f0faac89fa4c",
+    "components/general/SidebarInset/SidebarInset.d.ts": "5cfa7c15ccb5",
+    "components/general/SidebarInset/SidebarInset.prompt.md": "da54daeb24a8",
+    "components/general/SidebarMenu/SidebarMenu.jsx": "6b538bf4e1cb",
+    "components/general/SidebarMenu/SidebarMenu.d.ts": "c9f866d49362",
+    "components/general/SidebarMenu/SidebarMenu.prompt.md": "e9d3c67397c2",
+    "components/general/SidebarMenuAction/SidebarMenuAction.jsx": "f4bc27f8d1bd",
+    "components/general/SidebarMenuAction/SidebarMenuAction.d.ts": "e173089b1cd9",
+    "components/general/SidebarMenuAction/SidebarMenuAction.prompt.md": "c5e6f2fc10d7",
+    "components/general/SidebarMenuBadge/SidebarMenuBadge.jsx": "859970101c09",
+    "components/general/SidebarMenuBadge/SidebarMenuBadge.d.ts": "0b77f6f8d89d",
+    "components/general/SidebarMenuBadge/SidebarMenuBadge.prompt.md": "1fe7feaccbeb",
+    "components/general/SidebarMenuButton/SidebarMenuButton.jsx": "8446c1e3a365",
+    "components/general/SidebarMenuButton/SidebarMenuButton.d.ts": "d3d3f9978005",
+    "components/general/SidebarMenuButton/SidebarMenuButton.prompt.md": "61bb153ad50d",
+    "components/general/SidebarMenuItem/SidebarMenuItem.jsx": "593cb19744c6",
+    "components/general/SidebarMenuItem/SidebarMenuItem.d.ts": "52c83e96028e",
+    "components/general/SidebarMenuItem/SidebarMenuItem.prompt.md": "38891b2d2554",
+    "components/general/SidebarMenuSkeleton/SidebarMenuSkeleton.jsx": "70447ba6055e",
+    "components/general/SidebarMenuSkeleton/SidebarMenuSkeleton.d.ts": "743c09c31744",
+    "components/general/SidebarMenuSkeleton/SidebarMenuSkeleton.prompt.md": "4587e98e689a",
+    "components/general/SidebarMenuSub/SidebarMenuSub.jsx": "a930ccd46935",
+    "components/general/SidebarMenuSub/SidebarMenuSub.d.ts": "99cfb957f51f",
+    "components/general/SidebarMenuSub/SidebarMenuSub.prompt.md": "c297e47f22b8",
+    "components/general/SidebarMenuSubButton/SidebarMenuSubButton.jsx": "f08118257f82",
+    "components/general/SidebarMenuSubButton/SidebarMenuSubButton.d.ts": "98de27b4b92b",
+    "components/general/SidebarMenuSubButton/SidebarMenuSubButton.prompt.md": "42269f979790",
+    "components/general/SidebarMenuSubItem/SidebarMenuSubItem.jsx": "8ce13a8f741d",
+    "components/general/SidebarMenuSubItem/SidebarMenuSubItem.d.ts": "1347f6a7e6fb",
+    "components/general/SidebarMenuSubItem/SidebarMenuSubItem.prompt.md": "72df24f22ce7",
+    "components/general/SidebarProvider/SidebarProvider.jsx": "09430203d055",
+    "components/general/SidebarProvider/SidebarProvider.d.ts": "219bc846814b",
+    "components/general/SidebarProvider/SidebarProvider.prompt.md": "bfba42d2cae9",
+    "components/general/SidebarRail/SidebarRail.jsx": "7412252e5dd8",
+    "components/general/SidebarRail/SidebarRail.d.ts": "1b6a82e59f98",
+    "components/general/SidebarRail/SidebarRail.prompt.md": "b400217673cf",
+    "components/general/SidebarSeparator/SidebarSeparator.jsx": "69062a42b70c",
+    "components/general/SidebarSeparator/SidebarSeparator.d.ts": "0fd3dfef421e",
+    "components/general/SidebarSeparator/SidebarSeparator.prompt.md": "3adf996f343c",
+    "components/general/SidebarTrigger/SidebarTrigger.jsx": "a4909907c013",
+    "components/general/SidebarTrigger/SidebarTrigger.d.ts": "18532013db06",
+    "components/general/SidebarTrigger/SidebarTrigger.prompt.md": "43cd55028cb0",
+    "components/general/Skeleton/Skeleton.jsx": "fff2039cf88e",
+    "components/general/Skeleton/Skeleton.d.ts": "a015f64729b9",
+    "components/general/Skeleton/Skeleton.prompt.md": "5ced47018651",
+    "components/general/Slider/Slider.jsx": "400ec0510603",
+    "components/general/Slider/Slider.d.ts": "60887fef4d8f",
+    "components/general/Slider/Slider.prompt.md": "f7373db60090",
+    "components/general/Switch/Switch.jsx": "b77b7b43c5be",
+    "components/general/Switch/Switch.d.ts": "ff6186497795",
+    "components/general/Switch/Switch.prompt.md": "32dbef85eb33",
+    "components/general/Table/Table.jsx": "e5a0c2dc0b04",
+    "components/general/Table/Table.d.ts": "71b3ba6dccd5",
+    "components/general/Table/Table.prompt.md": "8b5f2e5b9c5b",
+    "components/general/TableBody/TableBody.jsx": "5e868e2ec399",
+    "components/general/TableBody/TableBody.d.ts": "45a2fe2e755e",
+    "components/general/TableBody/TableBody.prompt.md": "3fc930c7f5fa",
+    "components/general/TableCaption/TableCaption.jsx": "44cbc7a160d9",
+    "components/general/TableCaption/TableCaption.d.ts": "5e8fce902d8d",
+    "components/general/TableCaption/TableCaption.prompt.md": "95ee9fa0d7ed",
+    "components/general/TableCell/TableCell.jsx": "fda5bba040f5",
+    "components/general/TableCell/TableCell.d.ts": "a7ab4aedcc80",
+    "components/general/TableCell/TableCell.prompt.md": "b9c5d6a162e0",
+    "components/general/TableFooter/TableFooter.jsx": "8c52479dbd2a",
+    "components/general/TableFooter/TableFooter.d.ts": "05b09e1c3f87",
+    "components/general/TableFooter/TableFooter.prompt.md": "6d40d502d97d",
+    "components/general/TableHead/TableHead.jsx": "2dc448534349",
+    "components/general/TableHead/TableHead.d.ts": "b8276f6e7c2b",
+    "components/general/TableHead/TableHead.prompt.md": "bfc6d1605684",
+    "components/general/TableHeader/TableHeader.jsx": "3656b98db1ca",
+    "components/general/TableHeader/TableHeader.d.ts": "42629845d02d",
+    "components/general/TableHeader/TableHeader.prompt.md": "35f01f453151",
+    "components/general/TableRow/TableRow.jsx": "c84f1f4e1a5c",
+    "components/general/TableRow/TableRow.d.ts": "bd6afe955086",
+    "components/general/TableRow/TableRow.prompt.md": "bd9728b2f345",
+    "components/general/Tabs/Tabs.jsx": "fb137c2796fd",
+    "components/general/Tabs/Tabs.d.ts": "7649bc68b2b6",
+    "components/general/Tabs/Tabs.prompt.md": "45d5ed516b10",
+    "components/general/TabsContent/TabsContent.jsx": "9ddd62a4e465",
+    "components/general/TabsContent/TabsContent.d.ts": "18bac28eed85",
+    "components/general/TabsContent/TabsContent.prompt.md": "279e47725738",
+    "components/general/TabsList/TabsList.jsx": "0a25d4e9a5e6",
+    "components/general/TabsList/TabsList.d.ts": "65aca6a24064",
+    "components/general/TabsList/TabsList.prompt.md": "5e56c73cdfeb",
+    "components/general/TabsTrigger/TabsTrigger.jsx": "13c28144b774",
+    "components/general/TabsTrigger/TabsTrigger.d.ts": "7bd20fc5c45d",
+    "components/general/TabsTrigger/TabsTrigger.prompt.md": "d763ff62e91f",
+    "components/general/Textarea/Textarea.jsx": "004d5b80b783",
+    "components/general/Textarea/Textarea.d.ts": "3e3eced0c5ea",
+    "components/general/Textarea/Textarea.prompt.md": "737cf8970e95",
+    "components/general/Toaster/Toaster.jsx": "9f637d2f1892",
+    "components/general/Toaster/Toaster.d.ts": "ab12c43fd4f0",
+    "components/general/Toaster/Toaster.prompt.md": "f3412ed81fa8",
+    "components/general/Toggle/Toggle.jsx": "f50b24b8f276",
+    "components/general/Toggle/Toggle.d.ts": "44b4b4af8c4c",
+    "components/general/Toggle/Toggle.prompt.md": "83273d1cc520",
+    "components/general/ToggleGroup/ToggleGroup.jsx": "61020aefc82c",
+    "components/general/ToggleGroup/ToggleGroup.d.ts": "964fa2fc3b8d",
+    "components/general/ToggleGroup/ToggleGroup.prompt.md": "eaef641f3266",
+    "components/general/ToggleGroupItem/ToggleGroupItem.jsx": "cf02acc29c53",
+    "components/general/ToggleGroupItem/ToggleGroupItem.d.ts": "43a389ffa8bc",
+    "components/general/ToggleGroupItem/ToggleGroupItem.prompt.md": "861b6a2dc4d3",
+    "components/general/Tooltip/Tooltip.jsx": "b68d4a022ad9",
+    "components/general/Tooltip/Tooltip.d.ts": "f7f10596ed2a",
+    "components/general/Tooltip/Tooltip.prompt.md": "6eac863f7d13",
+    "components/general/TooltipContent/TooltipContent.jsx": "ee1d9cc7349b",
+    "components/general/TooltipContent/TooltipContent.d.ts": "78ac535b9cf3",
+    "components/general/TooltipContent/TooltipContent.prompt.md": "ba277974bf8e",
+    "components/general/TooltipProvider/TooltipProvider.jsx": "a4bb55293b04",
+    "components/general/TooltipProvider/TooltipProvider.d.ts": "840ace92ba29",
+    "components/general/TooltipProvider/TooltipProvider.prompt.md": "a2549475cfb0",
+    "components/general/TooltipTrigger/TooltipTrigger.jsx": "85eaa04bf0e6",
+    "components/general/TooltipTrigger/TooltipTrigger.d.ts": "b35b2536e056",
+    "components/general/TooltipTrigger/TooltipTrigger.prompt.md": "cc24bbb2b412"
+  },
+  "inlinedExternals": [
+    "@babel/runtime",
+    "@floating-ui/core",
+    "@floating-ui/dom",
+    "@floating-ui/react-dom",
+    "@floating-ui/utils",
+    "@radix-ui/number",
+    "@radix-ui/primitive",
+    "@radix-ui/react-accordion",
+    "@radix-ui/react-alert-dialog",
+    "@radix-ui/react-arrow",
+    "@radix-ui/react-aspect-ratio",
+    "@radix-ui/react-avatar",
+    "@radix-ui/react-checkbox",
+    "@radix-ui/react-collapsible",
+    "@radix-ui/react-collection",
+    "@radix-ui/react-compose-refs",
+    "@radix-ui/react-context",
+    "@radix-ui/react-context-menu",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-direction",
+    "@radix-ui/react-dismissable-layer",
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-focus-guards",
+    "@radix-ui/react-focus-scope",
+    "@radix-ui/react-hover-card",
+    "@radix-ui/react-id",
+    "@radix-ui/react-label",
+    "@radix-ui/react-menu",
+    "@radix-ui/react-menubar",
+    "@radix-ui/react-navigation-menu",
+    "@radix-ui/react-popover",
+    "@radix-ui/react-popper",
+    "@radix-ui/react-portal",
+    "@radix-ui/react-presence",
+    "@radix-ui/react-primitive",
+    "@radix-ui/react-progress",
+    "@radix-ui/react-radio-group",
+    "@radix-ui/react-roving-focus",
+    "@radix-ui/react-scroll-area",
+    "@radix-ui/react-select",
+    "@radix-ui/react-separator",
+    "@radix-ui/react-slider",
+    "@radix-ui/react-slot",
+    "@radix-ui/react-switch",
+    "@radix-ui/react-tabs",
+    "@radix-ui/react-toggle",
+    "@radix-ui/react-toggle-group",
+    "@radix-ui/react-tooltip",
+    "@radix-ui/react-use-callback-ref",
+    "@radix-ui/react-use-controllable-state",
+    "@radix-ui/react-use-escape-keydown",
+    "@radix-ui/react-use-layout-effect",
+    "@radix-ui/react-use-previous",
+    "@radix-ui/react-use-size",
+    "@radix-ui/react-visually-hidden",
+    "aria-hidden",
+    "class-variance-authority",
+    "clsx",
+    "cmdk",
+    "d3-array",
+    "d3-color",
+    "d3-format",
+    "d3-interpolate",
+    "d3-path",
+    "d3-scale",
+    "d3-shape",
+    "d3-time",
+    "d3-time-format",
+    "date-fns",
+    "decimal.js-light",
+    "detect-node-es",
+    "dom-helpers",
+    "embla-carousel",
+    "embla-carousel-react",
+    "embla-carousel-reactive-utils",
+    "eventemitter3",
+    "fast-equals",
+    "get-nonce",
+    "input-otp",
+    "internmap",
+    "lodash",
+    "lucide-react",
+    "next-themes",
+    "object-assign",
+    "prop-types",
+    "react-day-picker",
+    "react-hook-form",
+    "react-remove-scroll",
+    "react-remove-scroll-bar",
+    "react-resizable-panels",
+    "react-smooth",
+    "react-style-singleton",
+    "react-transition-group",
+    "recharts",
+    "recharts-scale",
+    "sonner",
+    "tailwind-merge",
+    "tiny-invariant",
+    "tslib",
+    "use-callback-ref",
+    "use-sidecar",
+    "vaul",
+    "victory-vendor"
+  ],
+  "builtBy": "cc-design-sync"
+}

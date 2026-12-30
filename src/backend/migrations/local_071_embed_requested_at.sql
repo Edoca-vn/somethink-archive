@@ -1,0 +1,17 @@
+-- Migration 071: mốc YÊU CẦU chunk + embed lại gần nhất (chốt 17/09/2026). Idempotent, chỉ thêm cột.
+--
+-- Trước migration này, claim của app/chunk_embed_trigger.py chỉ nhận embed_status 'pending'/'failed'. Tài
+-- liệu đã 'done' mà admin sửa duyệt rồi ký lại, hoặc sửa metadata, thì không lượt nào chunk lại, và
+-- chatbot trả lời mãi bằng chunk cũ.
+--
+-- Mọi đường cần chunk lại (bấm "Xác nhận duyệt xong", sửa/hoàn tác metadata đề thi, nút "Chunk + Embed
+-- ngay", scripts/import_corpus.py) đi qua MỘT hàm `chunk_embed_trigger.request_rechunk`: ghi cột này bằng
+-- clock_timestamp() và đặt 'pending', TRỪ KHI đang có một lượt chạy còn tươi (khi đó giữ 'processing').
+--
+-- Lượt đang chạy, chạy xong thì so cột này với embed_claimed_at của chính nó: có yêu cầu mới hơn mốc claim
+-- nghĩa là nội dung có thể đã đổi sau lúc nó đọc ⇒ chạy thêm một lượt. Nhờ vậy không bao giờ có hai lượt
+-- cùng chunk + embed một tài liệu song song.
+--
+-- NULL = chưa từng có yêu cầu nào kể từ migration này. Không backfill: tài liệu cũ vẫn đi đường
+-- 'pending'/'failed' như trước.
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS embed_requested_at TIMESTAMPTZ;

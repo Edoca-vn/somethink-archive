@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "multi_euler_lagrange",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "duplicate-support"],
+  "query": "Có bao nhiêu nguồn trong danh sách này hỏi về phương trình Euler-Lagrange?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "euler-lagrange-a",
+      "document_id": "356cbcad-ef48-48d6-aea5-9a9e0d39aaea",
+      "chunk_id": null,
+      "course": {"name": "Điều khiển tối ưu", "code": "MAT4101"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023", "semester": null, "exam_code": null},
+      "content": "Bài 3. Sử dụng phương trình Euler-Lagrange để tìm điểm nghi ngờ cực trị của bài toán biến phân $S[x]=\\int_1^2(\\ln \\dot{x}+x)\\,dt$, $x(1)=\\ln 2$, $x(2)=\\ln 3$, với mục tiêu cực tiểu."
+    },
+    {
+      "key": "euler-lagrange-b",
+      "document_id": "44ac6bd7-fc90-481c-88fe-5ec8b3dd9602",
+      "chunk_id": null,
+      "course": {"name": "Điều khiển tối ưu", "code": "MAT4101"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 1. Sợi dây căng ở hai cột điện có chiều dài 100 m và khoảng cách giữa hai cột là 90 m. Hãy phát biểu thành bài toán biến phân, đưa ra phương trình vi phân xác định $y$, và kiểm tra $y=a\\cosh(x/a+b)$ là nghiệm của phương trình Euler-Lagrange."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nCả hai nguồn Điều khiển tối ưu đều hỏi về phương trình Euler-Lagrange: nguồn thứ nhất áp dụng cho một phiếm hàm có $\\ln\\dot{x}$ [^1], còn nguồn thứ hai áp dụng cho bài toán dây căng giữa hai cột điện [^2].",
+  "required_claims": [
+    {"id": "euler-common-topic", "text": "Phương trình Euler-Lagrange xuất hiện trong kho.", "section": "corpus", "supported_by": ["euler-lagrange-a", "euler-lagrange-b"]},
+    {"id": "euler-source-a", "text": "Nguồn thứ nhất là bài Điều khiển tối ưu áp dụng Euler-Lagrange cho phiếm hàm có ln x-dot.", "section": "corpus", "supported_by": ["euler-lagrange-a"]},
+    {"id": "euler-source-b", "text": "Nguồn thứ hai là bài Điều khiển tối ưu áp dụng Euler-Lagrange cho dây căng giữa hai cột điện.", "section": "corpus", "supported_by": ["euler-lagrange-b"]}
+  ],
+  "forbidden_claims": ["Hai nguồn là cùng một tài liệu.", "Một nguồn thuộc môn Phép tính biến phân.", "Nguồn cung cấp nghiệm đầy đủ của bài toán."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "followup_surface_after_dipole",
+  "kind": "followup",
+  "tags": ["history", "same-document", "citation-target"],
+  "query": "Trong đề Giải tích 2 này, câu còn lại về mặt nón yêu cầu làm gì?",
+  "original_query": "Còn bài mặt nón?",
+  "history": [
+    {"role": "user", "content": "Đề này có bài lưỡng cực điện à?"},
+    {"role": "model", "content": "Có, một câu dùng bối cảnh hai điện tích trái dấu đặt cách nhau một khoảng."}
+  ],
+  "contexts": [
+    {
+      "key": "dipole-history",
+      "document_id": "788fa455-f9e5-4a1b-902d-d593629d066a",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": null},
+      "content": "Lưỡng cực điện là hệ hai điện tích trái dấu đặt cách nhau một khoảng."
+    },
+    {
+      "key": "cone-followup-target",
+      "document_id": "788fa455-f9e5-4a1b-902d-d593629d066a",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": null},
+      "content": "Tính tích phân mặt trên phần mặt nón đã cho."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nBài mặt nón yêu cầu tính tích phân mặt trên phần mặt nón đã cho [^2].",
+  "required_claims": [
+    {"id": "resolved-cone", "text": "Câu hỏi tiếp nhắm tới bài tính tích phân mặt trên phần mặt nón.", "section": "corpus", "supported_by": ["cone-followup-target"]}
+  ],
+  "forbidden_claims": ["Trả lời lại định nghĩa lưỡng cực điện.", "Dẫn nguồn lưỡng cực điện cho nhiệm vụ về mặt nón."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

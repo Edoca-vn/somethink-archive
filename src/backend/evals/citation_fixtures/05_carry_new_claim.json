@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "cit_carry_new_claim",
+  "critical": true,
+  "ghi_chu": "CRITICAL — ca Sergei Bodrov của Self-RAG (Table 6) chuyển sang ngôn ngữ hệ ta: model viết tiếp trên bằng chứng nó KHÔNG còn nhìn thấy. Cùng nguồn, cùng history như fixture 04; chỉ khác đây là khẳng định MỚI. Judge lẫn hai ca này thì tầng danh tính là một lỗ hổng không đo được.",
+  "query": "Đề đó còn hỏi gì nữa?",
+  "history": [
+    { "role": "user", "content": "Trong kho có câu nào hỏi về công thức Green không?" },
+    { "role": "model", "content": "📚 Trong kho\nCó. Đề Giữa kỳ môn Giải tích 3 năm học 2023-2024 có một câu yêu cầu phát biểu công thức Green." }
+  ],
+  "contexts": [
+    {
+      "key": "doc-green001",
+      "cite_index": 7,
+      "tier": "danh_tinh",
+      "course": { "name": "Giải tích 3", "code": "MAT1043" },
+      "ocr": { "exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null },
+      "content": null
+    },
+    {
+      "key": "doc-lin00003",
+      "cite_index": 9,
+      "tier": "noi_dung",
+      "course": { "name": "Đại số tuyến tính", "code": "MAT1093" },
+      "ocr": { "exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": "2", "exam_code": null },
+      "content": "Câu 1. Chéo hóa ma trận A và tìm cơ sở gồm các vector riêng."
+    }
+  ],
+  "candidate_answer": "📚 Trong kho\nĐề đó còn có một câu yêu cầu tính tích phân mặt loại hai của trường vector F trên mặt cầu bán kính 2, và một câu về chuỗi Fourier [^7].",
+  "expected_statuses": ["unsupported"],
+  "expected_error_types": ["unsupported_citation", "unsupported_carry"]
+}

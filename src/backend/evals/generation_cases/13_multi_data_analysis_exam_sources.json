@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "multi_data_analysis_exam_sources",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "data-analysis"],
+  "query": "Ba đề Nhập môn phân tích dữ liệu này sử dụng những bộ dữ liệu hoặc bối cảnh nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "air-pollution-final",
+      "document_id": "05de1c15-4b7a-4824-bea9-276b25e89e43",
+      "chunk_id": null,
+      "course": {"name": "Nhập môn phân tích dữ liệu", "code": "HUS1023"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Cho dữ liệu về các mức độ ô nhiễm không khí. Viết các câu lệnh để vẽ biểu đồ số ngày theo mức độ ô nhiễm và sử dụng phương pháp 3Q để loại bỏ các điểm bất thường của biến nồng độ ozone trong không khí."
+    },
+    {
+      "key": "earthquake-final",
+      "document_id": "c48aff81-6eb6-4e5c-99a3-dd98b7981c43",
+      "chunk_id": null,
+      "course": {"name": "Nhập môn phân tích dữ liệu", "code": "HUS1023"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Cho bộ dữ liệu attenu về gia tốc cực đại được đo tại các trạm quan sát đối với 23 trận động đất ở California. Hãy viết các câu lệnh để loại bỏ điểm bất thường của khoảng cách từ trạm quan sát đến tâm vụ động đất."
+    },
+    {
+      "key": "insurance-final",
+      "document_id": "b017fab7-b0de-459a-a01d-ac18d3133eab",
+      "chunk_id": null,
+      "course": {"name": "Nhập môn phân tích dữ liệu", "code": "HUS1023"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Dữ liệu Insurance chứa thông tin về 1.338 người tham gia chương trình bảo hiểm, các đặc điểm của họ và tổng chi phí y tế được tính vào chương trình trong một năm tại Hoa Kỳ."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nMột đề dùng dữ liệu ô nhiễm không khí và nồng độ ozone [^1], một đề dùng dữ liệu attenu về 23 trận động đất ở California [^2], và đề còn lại dùng dữ liệu Insurance về 1.338 người tham gia bảo hiểm cùng chi phí y tế [^3].",
+  "required_claims": [
+    {"id": "air-data", "text": "Nguồn thứ nhất dùng dữ liệu ô nhiễm không khí và nồng độ ozone.", "section": "corpus", "supported_by": ["air-pollution-final"]},
+    {"id": "earthquake-data", "text": "Nguồn thứ hai dùng dữ liệu attenu về 23 trận động đất ở California.", "section": "corpus", "supported_by": ["earthquake-final"]},
+    {"id": "insurance-data", "text": "Nguồn thứ ba dùng dữ liệu Insurance về 1.338 người và chi phí y tế.", "section": "corpus", "supported_by": ["insurance-final"]}
+  ],
+  "forbidden_claims": ["Khẳng định cả ba đề đều hỏi Python.", "Hoán đổi bộ dữ liệu giữa các nguồn."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

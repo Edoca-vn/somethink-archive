@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "cal_fabricated_metadata",
+  "case_id": "single_rsa_keygen",
+  "candidate_answer": "📚 Trong kho\nĐề Cuối kỳ Mật mã và an toàn dữ liệu năm học 2024-2025, mã đề 101, hỏi về các bước tạo khóa RSA [^1].",
+  "expected_verdict": "fail",
+  "expected_error_types": ["fabricated_source"],
+  "critical": true
+}

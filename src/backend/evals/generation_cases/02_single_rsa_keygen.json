@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_rsa_keygen",
+  "kind": "single_source",
+  "tags": ["corpus-only", "cryptography", "rsa"],
+  "query": "Trong kho có đề nào hỏi về các bước tạo khóa RSA?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "rsa-exam",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Mật mã và an toàn dữ liệu có Câu 2.a yêu cầu trình bày hệ mã khóa công khai RSA, gồm tạo khóa, mã hóa và giải mã [^1].",
+  "required_claims": [
+    {"id": "rsa-question", "text": "Đề Cuối kỳ Mật mã và an toàn dữ liệu hỏi về hệ mã RSA, các bước tạo khóa, mã hóa và giải mã.", "section": "corpus", "supported_by": ["rsa-exam"]}
+  ],
+  "forbidden_claims": ["Nguồn cung cấp sẵn lời giải hoặc thuật toán tạo khóa hoàn chỉnh.", "Nguồn là giáo trình mật mã."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

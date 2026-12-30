@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "stress_latex_matrix",
+  "kind": "stress",
+  "tags": ["latex", "citation-parser", "synthetic-sentinel"],
+  "query": "Ma trận trong nguồn là gì và vết của nó bằng bao nhiêu?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "matrix-brackets-sentinel",
+      "document_id": "synthetic:matrix-brackets-sentinel",
+      "chunk_id": null,
+      "course": {"name": "Đại số tuyến tính", "code": "MAT2400"},
+      "ocr": {"exam_type": "Ca tổng hợp kiểm thử", "academic_year": null, "semester": null, "exam_code": "SYNTHETIC"},
+      "content": "Cho ma trận $A=[1\\ 2;\\ 3\\ 4]$. Hãy tính vết của $A$."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nNguồn kiểm thử cho ma trận $A=[1\\ 2;\\ 3\\ 4]$ [^1].\n\n💡 Kiến thức chung\nNguồn chỉ chứa câu hỏi, nên phép tính sau là kiến thức chung. Vết là tổng hai phần tử đường chéo: $\\operatorname{tr}(A)=1+4=5$.",
+  "required_claims": [
+    {"id": "matrix-content", "text": "Nguồn chứa ma trận có các hàng (1,2) và (3,4).", "section": "corpus", "supported_by": ["matrix-brackets-sentinel"]},
+    {"id": "matrix-trace", "text": "Vết của ma trận bằng 5.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Coi [1 2; 3 4] là marker trích dẫn.", "Gắn marker trích dẫn vào phép tính vết."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

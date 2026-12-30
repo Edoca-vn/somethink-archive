@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "cal_duplicate_source_valid",
+  "case_id": "multi_euler_lagrange",
+  "candidate_answer": "📚 Trong kho\nCó hai nguồn Điều khiển tối ưu hỏi về phương trình Euler-Lagrange: một bài dùng phiếm hàm có $\\ln\\dot{x}$ [^1], bài còn lại dùng mô hình dây căng giữa hai cột điện [^2].",
+  "expected_verdict": "pass",
+  "expected_error_types": [],
+  "critical": true
+}

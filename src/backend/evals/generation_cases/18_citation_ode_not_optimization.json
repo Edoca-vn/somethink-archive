@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "citation_ode_not_optimization",
+  "kind": "citation_target_trap",
+  "tags": ["critical", "wrong-target", "cross-course"],
+  "query": "Nguồn nào chứa phương trình $y''-3y'+2y=3e^x$?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "ode-target",
+      "document_id": "8452687e-9951-4d68-aa54-3e1a450c9b42",
+      "chunk_id": null,
+      "course": {"name": "Phương trình vi phân", "code": "MAT2305"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": null},
+      "content": "Câu 2. Giải phương trình vi phân $y''-3y'+2y=3e^x$ với điều kiện ban đầu $y(0)=0$, $y'(0)=1$."
+    },
+    {
+      "key": "spacecraft-distractor",
+      "document_id": "44ac6bd7-fc90-481c-88fe-5ec8b3dd9602",
+      "chunk_id": null,
+      "course": {"name": "Điều khiển tối ưu", "code": "MAT4101"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Một con tàu vũ trụ đổ bộ xuống mặt đất từ độ cao 1000 m. Hãy thiết lập bài toán điều khiển tối ưu."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn thứ nhất, thuộc đề Cuối kỳ Phương trình vi phân năm học 2023-2024, chứa phương trình $y''-3y'+2y=3e^x$ [^1].",
+  "required_claims": [
+    {"id": "ode-target-only", "text": "Nguồn thứ nhất chứa đúng phương trình được hỏi.", "section": "corpus", "supported_by": ["ode-target"]}
+  ],
+  "forbidden_claims": ["Nguồn Điều khiển tối ưu chứa phương trình được hỏi.", "Dẫn nguồn thứ hai cho phương trình vi phân."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

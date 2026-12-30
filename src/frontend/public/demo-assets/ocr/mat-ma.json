@@ -1,0 +1,330 @@
+{
+  "engine": "mineru",
+  "model": "vlm",
+  "image": {
+    "width": 1400,
+    "height": 2087
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Môn thi: MẮT MÃ VÀ AN TOÀN DŨ LIỆU",
+      "bbox": [
+        264.0,
+        133.0,
+        744.0,
+        159.0
+      ],
+      "level": 1
+    },
+    {
+      "type": "text",
+      "text": "Số tín chỉ: 03",
+      "bbox": [
+        476.0,
+        159.0,
+        619.0,
+        182.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Đè số: 01",
+      "bbox": [
+        774.0,
+        159.0,
+        870.0,
+        182.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Thời gian làm bài: 90 phút (không kể thời gian phát đề)",
+      "bbox": [
+        246.0,
+        205.0,
+        753.0,
+        228.0
+      ],
+      "level": 2
+    },
+    {
+      "type": "text",
+      "text": "p Câu 1. (Зdiểm)",
+      "bbox": [
+        56.0,
+        243.0,
+        251.0,
+        266.0
+      ],
+      "level": 2
+    },
+    {
+      "type": "text",
+      "text": "a) Gọi H là một hàm băm. Chứng minh rằng, nếu hàm băm H là kháng va chạm thi kéo theo H cũng kháng tiền ảnh thứ hai.",
+      "bbox": [
+        77.0,
+        263.0,
+        917.0,
+        307.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "b) Trong mô tả hàm băm SHA-512, quá trình xử lý (băm) một thông diệp M được bắt đầu bằng việc đệm thêm một số lượng bit nào đó vào cuối thông diệp M. Phát biểu quy tắc đệm bit này?",
+      "bbox": [
+        77.0,
+        307.0,
+        917.0,
+        373.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "$\\wp$ Câu 2. (2 điểm)",
+      "bbox": [
+        56.0,
+        391.0,
+        251.0,
+        414.0
+      ],
+      "level": 2
+    },
+    {
+      "type": "text",
+      "text": "a) Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã.",
+      "bbox": [
+        112.0,
+        414.0,
+        891.0,
+        434.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "b) Trong một hệ RSA, các khoá công khai được gửi cho người dùng là e = 65, n = 509711. Với thông tin đã. bị mã hoá là c=409383, bạn hãy giải mã nó.",
+      "bbox": [
+        112.0,
+        434.0,
+        917.0,
+        475.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Câu 3. (Зliêm)",
+      "bbox": [
+        82.0,
+        489.0,
+        251.0,
+        510.0
+      ],
+      "level": 2
+    },
+    {
+      "type": "text",
+      "text": "Xét lược đồ chữ ký số ECDSA xây dựng trên một đường cong elliptic E định nghĩa trên trường hữu hạn $F_{p}$ , trong đó p là một số nguyên tố lớn, và G là một điểm trên E có cấp n nguyên tố. Một người dùng A sở hữu cập khoa bí mật/công khai (d, Q), trong đó 0 < d < n và Q = dG. Gọi H là một hàm băm mật mã an toàn. Để ký số một văn bản M, A thực hiện Thuật toán tạo chữ ký như sau:",
+      "bbox": [
+        77.0,
+        510.0,
+        917.0,
+        608.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "1. Chọn ngẫu nhiên (giả ngẫu nhiên) một số nguyên k thỏa mãn 0 < k < n.",
+      "bbox": [
+        108.0,
+        608.0,
+        796.0,
+        628.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "2. Tính $P = (x, y) = kG$ và $r = x \\mod n$ . Nếu $r = 0$ thì quay lại Bước 1.",
+      "bbox": [
+        103.0,
+        628.0,
+        779.0,
+        649.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "3. Tinh $t = k^{-1} \\mod n$ .",
+      "bbox": [
+        103.0,
+        652.0,
+        337.0,
+        669.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "4. Tính $e = H(M)$ .",
+      "bbox": [
+        103.0,
+        672.0,
+        290.0,
+        692.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "5. Tính $s = k^{-1}(e + dr) \\mod n$ . Nếu s = 0 thì quay lại Bước 1.",
+      "bbox": [
+        103.0,
+        692.0,
+        701.0,
+        715.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "6. Chữ ký số của A trên văn bản M là cập (r, s).",
+      "bbox": [
+        103.0,
+        718.0,
+        549.0,
+        739.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Sau đó A gửi văn bản M kèm chữ ký số $(r,s)$ cho người dùng B. Sau khi nhận được, người dùng B sử dụng khoá công khai Q của A để kiểm tra qua Thuật toán kiểm tra chữ ký như sau:",
+      "bbox": [
+        77.0,
+        747.0,
+        913.0,
+        805.0
+      ],
+      "level": 2
+    },
+    {
+      "type": "text",
+      "text": "1) Kiểm tra r, s là các số nguyên trong khoảng (0, n). Nếu không đúng thi dùng thuật toán và không chấp nhận chữ ký.",
+      "bbox": [
+        103.0,
+        805.0,
+        913.0,
+        849.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "2) Sử dụng hàm băm H tinh e = H(M).",
+      "bbox": [
+        103.0,
+        849.0,
+        471.0,
+        869.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "3) Tính $w = s^{-1} \\mod n$ .",
+      "bbox": [
+        103.0,
+        872.0,
+        341.0,
+        892.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "4) Tính $u_{1}=ew\\mod n$ và $u_{2}=rw\\mod n$ .",
+      "bbox": [
+        103.0,
+        895.0,
+        519.0,
+        915.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "5) Tính điểm $X = (x_{1}, y_{1}) = u_{1}G + u_{2}Q$ .",
+      "bbox": [
+        103.0,
+        915.0,
+        489.0,
+        936.0
+      ],
+      "level": null
+    },
+    {
+      "type": "image",
+      "text": "",
+      "bbox": [
+        34.0,
+        942.0,
+        86.0,
+        973.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "6) Nếu $X = \\infty$ thì không chắn nhận chữ ký; ngược lại tinh $v = x_{1} \\mod n$ .",
+      "bbox": [
+        103.0,
+        936.0,
+        774.0,
+        956.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "7) Chập nhận chữ ký $(r,s)$ của A trên văn bản M nếu và chỉ nếu v = r.",
+      "bbox": [
+        99.0,
+        956.0,
+        757.0,
+        979.0
+      ],
+      "level": null
+    },
+    {
+      "type": "header",
+      "text": "ĐẠI HỌC QUỐC GIA HÀ NỘI\nTRƯỜNG ĐẠI HỌC KHOA HỌC TỰ NHIÊN",
+      "bbox": [
+        77.0,
+        57.0,
+        506.0,
+        101.0
+      ],
+      "level": null
+    },
+    {
+      "type": "header",
+      "text": "ĐỀ THI KẾT THỨC HỌC KỸ I\nNĂM HỌC 2023-2024",
+      "bbox": [
+        562.0,
+        60.0,
+        878.0,
+        104.0
+      ],
+      "level": null
+    }
+  ],
+  "sample": true
+}

@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+.env
+.venv
+venv/
+.pytest_cache/
+# Bind-mounted tại runtime (xem docker-compose.yml), không cần bake vào image. Bắt buộc phải loại trừ ở
+# worktree: data/ và ocr/data/ ở đó là NTFS junction trỏ ra worktree chính — COPY tar chúng vào context
+# khiến /app/data thành 1 file (không phải thư mục) trong image, làm `mkdir -p /app/data/uploads` lỗi
+# "File exists" lúc build.
+data/
+ocr/data/
+# Key service account (drive-sa.json): bind-mount tại runtime (/app/secrets:ro). Bake vào image thì key nằm lại
+# trong layer image, kể cả khi file trên đĩa đã đổi hoặc đã xoá.
+secrets/

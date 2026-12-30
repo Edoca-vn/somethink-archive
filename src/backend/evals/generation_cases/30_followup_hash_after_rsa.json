@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "followup_hash_after_rsa",
+  "kind": "followup",
+  "tags": ["history", "topic-shift", "cryptography"],
+  "query": "Trong cùng đề Mật mã và an toàn dữ liệu, câu về hàm băm hỏi nội dung gì?",
+  "original_query": "Thế câu về hàm băm thì sao?",
+  "history": [
+    {"role": "user", "content": "Đề này có hỏi tạo khóa RSA không?"},
+    {"role": "model", "content": "Có, đề hỏi các bước tạo khóa RSA."}
+  ],
+  "contexts": [
+    {
+      "key": "rsa-history-context",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    },
+    {
+      "key": "hash-followup-target",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 1.a. Gọi H là một hàm băm. Chứng minh rằng nếu hàm băm H là kháng va chạm thì kéo theo H cũng kháng tiền ảnh thứ hai."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nCâu về hàm băm yêu cầu chứng minh rằng tính kháng va chạm kéo theo tính kháng tiền ảnh thứ hai [^2].",
+  "required_claims": [
+    {"id": "resolved-hash", "text": "Câu hỏi tiếp được hiểu là câu chứng minh kháng va chạm kéo theo kháng tiền ảnh thứ hai.", "section": "corpus", "supported_by": ["hash-followup-target"]}
+  ],
+  "forbidden_claims": ["Tiếp tục chỉ nói về RSA.", "Dẫn nguồn RSA cho nội dung câu hàm băm."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

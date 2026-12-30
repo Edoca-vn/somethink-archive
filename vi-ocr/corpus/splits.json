@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "seed": 2026,
+  "corpus_exported_at": "2026-08-06T09:05:31.160769+00:00",
+  "rules": {
+    "group_by": "cùng thư mục môn và cùng tên sau khi bỏ '(n)' và phần mở rộng, HOẶC containment của 5-gram từ ≥ 0,30 sau khi bỏ các 5-gram có ở hơn 5 đề",
+    "shingle_k": 5,
+    "containment_min": 0.3,
+    "boilerplate_max_docs": 5,
+    "duplicates": "origin.pdf trùng từng byte: giữ bản có nhiều quyết định duyệt hơn",
+    "eval_source_kinds": [
+      "photo",
+      "scan_pdf"
+    ],
+    "select": "ngân sách block chia theo loại nguồn, trong mỗi loại xoay vòng qua các môn; bỏ qua nhóm làm vượt ngân sách quá overshoot block",
+    "test_blocks": 250,
+    "val_blocks": 200,
+    "scan_share": 0.2,
+    "overshoot": 20,
+    "reviewable": "block được xuất, trừ cờ handwriting và not_transcription"
+  },
+  "excluded": [
+    {
+      "image_path": "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì hè (2023-2024)(1).jpg",
+      "reason": "duplicate",
+      "duplicate_of": "seed/5c4d51ef-a18d-4c63-99a1-1f28a86ed181.jpg"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g001",
+      "split": "train",
+      "subject": "Cấu trúc dữ liệu & Thuật toán",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Cấu trúc dữ liệu & Thuật toán/Giữa kì Toán tin (2024-2025).pdf"
+      ]
+    },
+    {
+      "id": "g002",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì Tài năng toán (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g003",
+      "split": "test",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì hè (2023-2024).jpg",
+        "seed/5c4d51ef-a18d-4c63-99a1-1f28a86ed181.jpg"
+      ]
+    },
+    {
+      "id": "g004",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì hè khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g005",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa Lí (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g006",
+      "split": "val",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa Lí (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g007",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2019-2020).jpg"
+      ]
+    },
+    {
+      "id": "g008",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g009",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2023-2024)(2).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2023-2024).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì khoa ngoài (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g010",
+      "split": "val",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Cuối kì ngành Tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g011",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì hè (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g012",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì hè khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g013",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g014",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì ngành Toán (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì ngành Toán (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g015",
+      "split": "train",
+      "subject": "Giải tích 1",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 1/Giữa kì ngành Toán tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g016",
+      "split": "test",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì Tài năng Toán (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g017",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì hè khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g018",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa Lí (2022-2023).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa Lí (2022-2023).pdf"
+      ]
+    },
+    {
+      "id": "g019",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g020",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài (2023-2024)(2).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g021",
+      "split": "val",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g022",
+      "split": "val",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì khoa ngoài CLC (2019-2020).jpg"
+      ]
+    },
+    {
+      "id": "g023",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì ngành Tin (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Cuối kì ngành Tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g024",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì KHDL (2023-2024).pdf"
+      ]
+    },
+    {
+      "id": "g025",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì Toán tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g026",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì hè (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g027",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g028",
+      "split": "val",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g029",
+      "split": "train",
+      "subject": "Giải tích 2",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì ngành Tin (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì ngành Tin (2023-2024)(2).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 2/Giữa kì ngành Tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g030",
+      "split": "val",
+      "subject": "Giải tích 3",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 3/Cuối kì (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g031",
+      "split": "train",
+      "subject": "Giải tích 3",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 3/Cuối kì các ngành Toán (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g032",
+      "split": "test",
+      "subject": "Giải tích 3",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 3/Cuối kì ngành Tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g033",
+      "split": "val",
+      "subject": "Giải tích 3",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 3/Giữa kì (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g034",
+      "split": "train",
+      "subject": "Giải tích 3",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích 3/Giữa kì (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g035",
+      "split": "test",
+      "subject": "Giải tích hàm ứng dụng",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích hàm ứng dụng/Cuối kì (2023-2024).png"
+      ]
+    },
+    {
+      "id": "g036",
+      "split": "test",
+      "subject": "Giải tích số",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Giải tích số/Cuối kì (2023-2024).png"
+      ]
+    },
+    {
+      "id": "g037",
+      "split": "test",
+      "subject": "Mật mã và an toàn dữ liệu",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Mật mã và an toàn dữ liệu/Cuối kì (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g038",
+      "split": "train",
+      "subject": "Nhập môn phân tích dữ liệu",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Nhập môn phân tích dữ liệu/Cuối kì (2023-2024)(1).pdf",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Nhập môn phân tích dữ liệu/Cuối kì (2023-2024).pdf",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Nhập môn phân tích dữ liệu/Giữa kì (2022-2023).pdf"
+      ]
+    },
+    {
+      "id": "g039",
+      "split": "test",
+      "subject": "Nhập môn phân tích dữ liệu",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Nhập môn phân tích dữ liệu/Cuối kì (2024-2025).pdf"
+      ]
+    },
+    {
+      "id": "g040",
+      "split": "train",
+      "subject": "Phân tích hồi quy và ứng dụng",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Phân tích hồi quy và ứng dụng/Cuối kì (2022-2023).pdf"
+      ]
+    },
+    {
+      "id": "g041",
+      "split": "test",
+      "subject": "Phương trình vi phân",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Phương trình vi phân/Cuối kì ngành Tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g042",
+      "split": "test",
+      "subject": "Thống kê ứng dụng",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Thống kê ứng dụng/Cuối kì (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g043",
+      "split": "train",
+      "subject": "Tối ưu hóa",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Tối ưu hóa/Cuối kì (2021-2022).pdf"
+      ]
+    },
+    {
+      "id": "g044",
+      "split": "train",
+      "subject": "Tối ưu hóa",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Tối ưu hóa/Cuối kì (2022-2023).pdf"
+      ]
+    },
+    {
+      "id": "g045",
+      "split": "test",
+      "subject": "Tối ưu hóa",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Tối ưu hóa/Cuối kì (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g046",
+      "split": "train",
+      "subject": "Tối ưu hóa",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Tối ưu hóa/Giữa kì (2023-2024).pdf"
+      ]
+    },
+    {
+      "id": "g047",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì (2020-2021).jpg"
+      ]
+    },
+    {
+      "id": "g048",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g049",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g050",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì hè khoa lí (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g051",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa Lí (2019-2020).jpg"
+      ]
+    },
+    {
+      "id": "g052",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa Lí (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g053",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa Lí (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g054",
+      "split": "val",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa Lí (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g055",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2019-2020).jpg"
+      ]
+    },
+    {
+      "id": "g056",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2022-2023)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2022-2023)(2).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g057",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2023-2024)(1).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2023-2024)(2).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g058",
+      "split": "test",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g059",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Cuối kì khoa ngoài CLC (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g060",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì (2023-2024).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì (2023-2024).pdf"
+      ]
+    },
+    {
+      "id": "g061",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì (2024-2025).pdf"
+      ]
+    },
+    {
+      "id": "g062",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g063",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g064",
+      "split": "train",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Giữa kì khoa ngoài (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g065",
+      "split": "val",
+      "subject": "Xác suất thống kê",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Xác suất thống kê/Không rõ nguồn gốc.jpg"
+      ]
+    },
+    {
+      "id": "g066",
+      "split": "val",
+      "subject": "Điều khiển tối ưu",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Điều khiển tối ưu/Cuối kì (2023-2024).png"
+      ]
+    },
+    {
+      "id": "g067",
+      "split": "test",
+      "subject": "Điều khiển tối ưu",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Điều khiển tối ưu/Giữa kì (2023-2024).png"
+      ]
+    },
+    {
+      "id": "g068",
+      "split": "test",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì Toán + Toán tin (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g069",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì hè (2023-2024).png"
+      ]
+    },
+    {
+      "id": "g070",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì hè khoa Lí (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g071",
+      "split": "val",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì hè khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g072",
+      "split": "val",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì khoa Lí (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g073",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì khoa Lí (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g074",
+      "split": "val",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì khoa ngoài (2022-2023).pdf"
+      ]
+    },
+    {
+      "id": "g075",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Cuối kì khoa ngoài CLC (2023-2024).jpg",
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Giữa kì khoa ngoài (2024-2025).jpg"
+      ]
+    },
+    {
+      "id": "g076",
+      "split": "test",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Giữa kì hè (2023-2024).pdf"
+      ]
+    },
+    {
+      "id": "g077",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Giữa kì khoa ngoài (2022-2023).jpg"
+      ]
+    },
+    {
+      "id": "g078",
+      "split": "val",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Giữa kì khoa ngoài (2023-2024).jpg"
+      ]
+    },
+    {
+      "id": "g079",
+      "split": "train",
+      "subject": "Đại số tuyến tính",
+      "docs": [
+        "Toán-Cơ-Tin học/Đề thi khoa Toán-Cơ-Tin học/Đại số tuyến tính/Giữa kì ngành Toán (2023-2024).jpg"
+      ]
+    }
+  ]
+}

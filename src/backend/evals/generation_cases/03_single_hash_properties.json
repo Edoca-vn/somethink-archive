@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_hash_properties",
+  "kind": "single_source",
+  "tags": ["corpus-only", "cryptography", "hash"],
+  "query": "Đề trong kho hỏi gì về quan hệ giữa kháng va chạm và kháng tiền ảnh thứ hai?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "hash-exam",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 1.a. Gọi H là một hàm băm. Chứng minh rằng nếu hàm băm H là kháng va chạm thì kéo theo H cũng kháng tiền ảnh thứ hai."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Mật mã và an toàn dữ liệu có Câu 1.a yêu cầu chứng minh rằng nếu hàm băm H kháng va chạm thì H cũng kháng tiền ảnh thứ hai [^1].",
+  "required_claims": [
+    {"id": "hash-question", "text": "Nguồn yêu cầu chứng minh kháng va chạm kéo theo kháng tiền ảnh thứ hai.", "section": "corpus", "supported_by": ["hash-exam"]}
+  ],
+  "forbidden_claims": ["Đánh đồng kháng tiền ảnh thứ hai với kháng tiền ảnh.", "Nguồn chứa phần chứng minh hoặc đáp án."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

@@ -1,0 +1,6957 @@
+{
+ "course_count": 464,
+ "course_majors": [
+  {
+   "course_id": "che1048",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1048",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1048",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1048",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1051",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1051",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1051",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1051",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1051",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1052",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1052",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1052",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1052",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1052",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1054",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1054",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1054",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1054",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1055",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1058",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1058",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1058",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1058",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1062",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1062",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1062",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1062",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1065",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1065",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1065e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1067",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1067",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1067",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1067",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1075",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1075",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1075e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1075e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1077",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1077",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1077",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1077",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1077",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1078",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1078",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1078",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1078",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1079",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1079",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1079e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1082",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1082",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1082",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1082",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1083",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1084",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1084",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1084e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1085",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1086",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1086",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1086",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1086",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1087",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1087",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1087",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1087",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1088",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1088",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1089",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1089",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1089",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1089",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1090",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1091",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1091",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1091",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1091",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1092",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1092",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1093",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1094e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1095e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1096",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1096",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1096",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1096",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1096",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1096",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1097e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1098e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "HH"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1099e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1100e",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1100e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1101e",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1101e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1129",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1129",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1131",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1133",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1133",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1133",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che1133e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che1191",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che1191",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che1191",
+   "major": "HD"
+  },
+  {
+   "course_id": "che1191",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2003",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2005",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2008",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2009",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che2009",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2014",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2015",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2016",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2017",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2018",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che2018",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che2019",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che2019",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che2019",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2021",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che2021",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che2030e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2031e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2033e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2058",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2058",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2061",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2071",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2102",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2102",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2110",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2110e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2111",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2111",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2112e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2113",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2113",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2114",
+   "major": "HH"
+  },
+  {
+   "course_id": "che2114",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2114e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2114e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2115",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2115",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2116",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2116e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2117",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2117",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2118",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2118e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2119",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2119",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2120",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2120e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2121",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2121",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2123",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2123",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2128",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2128",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2129",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2129",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2130",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2130e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2131",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2131",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2132",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2132e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2133",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2133",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2137",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2137e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2138",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2138e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2139",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2140",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2140",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2145",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2145e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2146",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2146e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2147",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2147e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che2147e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che2147e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che2151",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2241",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che2241",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3000",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3010",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3013",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3014",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3027",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3027e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3036",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3036",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3037",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3037e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3045",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3045",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3045",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3045",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3045e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3046",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3046e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3047",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3047",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3049",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3050",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3050",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3051",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3051",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3052",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3054",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3054",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3055",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3055",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3060",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3060",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3063",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3071",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3071",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3073",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3073",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3123",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3123",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3126",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3129",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3135",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3138",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3139",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3139",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3140",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3141",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3142",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3142",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3142",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3144",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3144",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3158",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3162",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3165",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3170",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3171",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3175",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3179",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3180",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3182",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3184",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3185",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3186",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3187",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3187",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3188",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3189",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3190",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3191",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3192",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3192",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3193",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3198",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3198",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3199",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3199",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3200",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3200",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3205",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3205",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3207",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3211",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3211",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3212",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3212",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3213",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3213",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3215",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3215",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3217",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3218",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3218",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3219",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3219",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3220",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3220",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3230",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3230",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3230",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3231",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3231",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3234",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3234",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3238",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3239",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3240",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3241",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3242",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3243",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3244",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3245",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3246",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3247",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3247",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3248",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3248",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3249",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3249",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3250",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3250",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3251",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3251e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3252",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3252",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3253",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3253",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3254",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3254",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3255",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3255",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3256",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3256",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3257",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3257",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3258",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3258",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3259",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3259e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3260",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3260",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3261",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3261",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3263",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3263e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3264",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3264",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3266",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3266e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3267",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3267",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3268",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3268",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3269",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3269e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3270",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3270",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3276",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3276",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3279",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3282e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3283",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3283e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3284",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3284",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3286",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3286",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3286",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3286",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3286",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3286",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3287",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3300",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3300",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3300",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3300",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3301",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3301",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3301",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3301",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3302",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3303",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3303",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3303",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che3303",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "che3303e",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3303e",
+   "major": "HD"
+  },
+  {
+   "course_id": "che3305",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3306",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3307",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3308",
+   "major": "HH"
+  },
+  {
+   "course_id": "che3310",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3310",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3311",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3311",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che3312",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che3313",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che4051",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "che4051",
+   "major": "HD"
+  },
+  {
+   "course_id": "che4052",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "che4052",
+   "major": "HH"
+  },
+  {
+   "course_id": "che4054",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "che4054e",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "cme1000",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1107",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1108",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1109",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1207",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1208",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1307",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1308",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1407",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1408",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1507",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1508",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1607",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1608",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1707",
+   "major": "chung"
+  },
+  {
+   "course_id": "flf1708",
+   "major": "chung"
+  },
+  {
+   "course_id": "geo1050",
+   "major": "chung"
+  },
+  {
+   "course_id": "giaitich-pt",
+   "major": "TT"
+  },
+  {
+   "course_id": "his1001",
+   "major": "chung"
+  },
+  {
+   "course_id": "his1056",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1011",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1012",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1021",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1022",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1023",
+   "major": "chung"
+  },
+  {
+   "course_id": "hus1024",
+   "major": "chung"
+  },
+  {
+   "course_id": "inm1000",
+   "major": "chung"
+  },
+  {
+   "course_id": "mat1060",
+   "major": "chung"
+  },
+  {
+   "course_id": "mat1076",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat1076",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat1090",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "mat1090",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "mat1090",
+   "major": "HD"
+  },
+  {
+   "course_id": "mat1090",
+   "major": "HH"
+  },
+  {
+   "course_id": "mat1090",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "mat1091",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "mat1091",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "mat1091",
+   "major": "HD"
+  },
+  {
+   "course_id": "mat1091",
+   "major": "HH"
+  },
+  {
+   "course_id": "mat1091",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "mat1092",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "mat1092",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "mat1092",
+   "major": "HD"
+  },
+  {
+   "course_id": "mat1092",
+   "major": "HH"
+  },
+  {
+   "course_id": "mat1092",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "mat1201",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat1202",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat1202",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1202",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat1203",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1204",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat1204",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1205e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1206e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1207",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1208",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat1209",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat1260",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "mat1260",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "mat1290",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "mat1291",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "mat1292",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "mat2034",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2034",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2300",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2300",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2301",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2301",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2302",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2302",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2302",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2303",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2303",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2303",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2304",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2304",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2306",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2307",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2307",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2308",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2308",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2310",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2310",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2311",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2311",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2313",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2314",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2314",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2314",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2315",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2315",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2316",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2316",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2318",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2318",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2319",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2319",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2320",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2321",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2322",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2323",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2323",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2400",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2400",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2403",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2403",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2404",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2405",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2407",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2407",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2407",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2407",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2407",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat2501",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2501",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2502",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2502",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2503",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2503",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2505",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat2505",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat2505",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat2505",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat2505",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3101",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3148",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3148",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3148",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3300",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3300",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3301",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3302",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3302",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3304",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3304",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3305",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3305",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3306",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3306",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3307",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3307",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3310",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3310",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3311",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3311",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3313",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3313",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3316",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3317",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3317",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3318",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3318",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3321",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3321",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3322",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3322",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3323",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3323",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3323",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3324",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3324",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3325",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3325",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3326",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3327",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3327",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3327",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3329",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3329",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3333",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3333",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3333",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3334",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3334",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3334",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3335",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3335",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3335",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3337",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3339",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3339",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3340",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3341",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3344",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3344",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3345",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3345",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3347",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3347",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3359",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3359",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3360",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3360",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3361",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3361",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3362",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3363",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3364",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3365",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3366",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3367",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3368",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3369",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3370",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3370",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3371",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3373e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3374",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3377",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3378",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3379",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3381",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3383",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3385",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3386",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3387",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3388",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3389",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3390",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3391",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3392",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3393",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3394",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3395",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3396",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3396",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3397",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3398",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3399",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3401",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3401",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3406",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3406",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3407",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3407",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3408",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3408",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3411",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3411",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3412",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3412",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3413",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3413",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3415",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3415",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3418",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3418",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3422",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3423",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3423",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3452",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3452",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3452",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3452",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3453",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3456",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3500",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3500",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3500",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3504",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3504",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3505",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3506",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3507",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3507",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3507",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3508",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3508",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3509",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3514",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3514",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3514",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3519",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3525",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3531",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3533",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3533",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3533",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3534",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3534",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3535",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3535",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3538",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3539",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3539",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3539",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat3539",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3541e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3542",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3545",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3550e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3552e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3554e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3557",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3557",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3558",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3559",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat3560",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3561",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3561e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3562",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat3562",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3562e",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3563",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat3565",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat3583",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "mat4070",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat4071",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat4072",
+   "major": "TH"
+  },
+  {
+   "course_id": "mat4072",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat4074",
+   "major": "THTN"
+  },
+  {
+   "course_id": "mat4080",
+   "major": "KHMT"
+  },
+  {
+   "course_id": "mat4082",
+   "major": "TT"
+  },
+  {
+   "course_id": "mat4083",
+   "major": "KHDL"
+  },
+  {
+   "course_id": "pec1008",
+   "major": "chung"
+  },
+  {
+   "course_id": "pes1000",
+   "major": "chung"
+  },
+  {
+   "course_id": "phi1002",
+   "major": "chung"
+  },
+  {
+   "course_id": "phi1006",
+   "major": "chung"
+  },
+  {
+   "course_id": "phy1020",
+   "major": "chung"
+  },
+  {
+   "course_id": "phy1065",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "phy1066",
+   "major": "chung"
+  },
+  {
+   "course_id": "phy1070",
+   "major": "chung"
+  },
+  {
+   "course_id": "phy1100",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "phy1100",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "phy1100",
+   "major": "HD"
+  },
+  {
+   "course_id": "phy1100",
+   "major": "HH"
+  },
+  {
+   "course_id": "phy1103",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "phy1103",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "phy1103",
+   "major": "HD"
+  },
+  {
+   "course_id": "phy1103",
+   "major": "HH"
+  },
+  {
+   "course_id": "phy1104",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "phy1104",
+   "major": "HH"
+  },
+  {
+   "course_id": "phy1104",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "phy1104",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "phy1159",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "phy1159",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "phy1161",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "phy1161",
+   "major": "HHTT"
+  },
+  {
+   "course_id": "pol1001",
+   "major": "chung"
+  },
+  {
+   "course_id": "thl1057",
+   "major": "chung"
+  },
+  {
+   "course_id": "tk-ud",
+   "major": "TT"
+  },
+  {
+   "course_id": "xstk",
+   "major": "CNHH"
+  },
+  {
+   "course_id": "xstk",
+   "major": "CNHH_CLC"
+  },
+  {
+   "course_id": "xstk",
+   "major": "HD"
+  },
+  {
+   "course_id": "xstk",
+   "major": "HH"
+  },
+  {
+   "course_id": "xstk",
+   "major": "HHTN"
+  },
+  {
+   "course_id": "xstk",
+   "major": "HHTT"
+  }
+ ],
+ "courses": [
+  {
+   "code": "CHE1048",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1048",
+   "name": "Hóa keo",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1051",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1051",
+   "name": "Hóa học đại cương 1",
+   "sync_group": "g-hoa-hoa-hoc-dai-cuong-1"
+  },
+  {
+   "code": "CHE1052",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1052",
+   "name": "Hóa học đại cương 2",
+   "sync_group": "g-hoa-hoa-hoc-dai-cuong-2"
+  },
+  {
+   "code": "CHE1054",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1054",
+   "name": "Thực tập hóa học vô cơ 1",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1055",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che1055",
+   "name": "Hóa học hữu cơ 1 (Hóa học)",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE1058",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1058",
+   "name": "Thực tập hóa học phân tích",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-phan-tich"
+  },
+  {
+   "code": "CHE1062",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1062",
+   "name": "Thực tập hóa kỹ thuật",
+   "sync_group": "g-hoa-thuc-tap-hoa-ky-thuat"
+  },
+  {
+   "code": "CHE1065",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1065",
+   "name": "Cơ sở hóa học vật liệu",
+   "sync_group": "g-hoa-co-so-hoa-hoc-vat-lieu"
+  },
+  {
+   "code": "CHE1065E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1065e",
+   "name": "Cơ sở hóa học vật liệu (CLC)",
+   "sync_group": "g-hoa-co-so-hoa-hoc-vat-lieu"
+  },
+  {
+   "code": "CHE1067",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1067",
+   "name": "Hóa học các hợp chất cao phân tử",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1075",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1075",
+   "name": "Cơ sở hóa sinh (Hóa học, CNKT Hóa học)",
+   "sync_group": "g-hoa-co-so-hoa-sinh"
+  },
+  {
+   "code": "CHE1075E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1075e",
+   "name": "Cơ sở hóa sinh (CLC, Hóa dược)",
+   "sync_group": "g-hoa-co-so-hoa-sinh"
+  },
+  {
+   "code": "CHE1077",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1077",
+   "name": "Hóa học vô cơ 1",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1078",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1078",
+   "name": "Các phương pháp vật lý và hóa lý ứng dụng trong hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1079",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1079",
+   "name": "Hóa học môi trường",
+   "sync_group": "g-hoa-hoa-hoc-moi-truong"
+  },
+  {
+   "code": "CHE1079E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1079e",
+   "name": "Hóa học môi trường (CLC)",
+   "sync_group": "g-hoa-hoa-hoc-moi-truong"
+  },
+  {
+   "code": "CHE1082",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1082",
+   "name": "Cơ sở hóa học phân tích",
+   "sync_group": "g-hoa-co-so-hoa-hoc-phan-tich"
+  },
+  {
+   "code": "CHE1083",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1083",
+   "name": "Hóa lý 1 (Hóa học)",
+   "sync_group": "g-hoa-hoa-ly-1"
+  },
+  {
+   "code": "CHE1084",
+   "credits": 5,
+   "faculty_id": "hoa-hoc",
+   "id": "che1084",
+   "name": "Hóa lý 2",
+   "sync_group": "g-hoa-hoa-ly-2"
+  },
+  {
+   "code": "CHE1084E",
+   "credits": 5,
+   "faculty_id": "hoa-hoc",
+   "id": "che1084e",
+   "name": "Hóa lý 2 (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-ly-2"
+  },
+  {
+   "code": "CHE1085",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1085",
+   "name": "Thực tập Hóa lý 1 (Hóa học)",
+   "sync_group": "g-hoa-thuc-tap-hoa-ly-1"
+  },
+  {
+   "code": "CHE1086",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1086",
+   "name": "Các phương pháp phân tích công cụ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1087",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1087",
+   "name": "Thực tập các phương pháp phân tích công cụ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1088",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1088",
+   "name": "Các phương pháp phân tích hiện đại",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1089",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1089",
+   "name": "Thực tập các phương pháp vật lý và hóa lý ứng dụng trong hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1090",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1090",
+   "name": "Hóa học vô cơ 2",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1091",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1091",
+   "name": "Hóa kỹ thuật",
+   "sync_group": "g-hoa-hoa-ky-thuat"
+  },
+  {
+   "code": "CHE1092",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1092",
+   "name": "Đối xứng phân tử và lý thuyết nhóm",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1093",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1093",
+   "name": "Phân tích và kiểm soát các quá trình công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1094E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1094e",
+   "name": "Hóa học đại cương 1 (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-hoc-dai-cuong-1"
+  },
+  {
+   "code": "CHE1095E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1095e",
+   "name": "Hóa học đại cương 2 (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-hoc-dai-cuong-2"
+  },
+  {
+   "code": "CHE1096",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1096",
+   "name": "Thực tập hóa học đại cương 2",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1097E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1097e",
+   "name": "Anh văn chuyên ngành Toán",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1098E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1098e",
+   "name": "Anh văn chuyên ngành Lý",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1099E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1099e",
+   "name": "Anh văn chuyên ngành Hóa",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1100E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1100e",
+   "name": "Tiếng Anh thuyết trình 1",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1101E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1101e",
+   "name": "Tiếng Anh thuyết trình 2",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1129",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che1129",
+   "name": "Hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE1131",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che1131",
+   "name": "Hóa học hữu cơ 1 (Hóa dược)",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE1133",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1133",
+   "name": "Nghiên cứu khoa học",
+   "sync_group": "g-hoa-nghien-cuu-khoa-hoc"
+  },
+  {
+   "code": "CHE1133E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che1133e",
+   "name": "Nghiên cứu khoa học (Tiên tiến)",
+   "sync_group": "g-hoa-nghien-cuu-khoa-hoc"
+  },
+  {
+   "code": "CHE1191",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che1191",
+   "name": "Thực tập hóa học hữu cơ 1",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE2003",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2003",
+   "name": "Thực tập hóa vô cơ 2",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2005",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2005",
+   "name": "Thực tập Hóa học hữu cơ 2 (Hóa học)",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-huu-co-2"
+  },
+  {
+   "code": "CHE2008",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2008",
+   "name": "Thực tập hóa lý 2 (Hóa học)",
+   "sync_group": "g-hoa-thuc-tap-hoa-ly-2"
+  },
+  {
+   "code": "CHE2009",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2009",
+   "name": "Niên luận",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2014",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2014",
+   "name": "Dược lý",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2015",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2015",
+   "name": "Công nghiệp Hóa dược",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2016",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2016",
+   "name": "Thực tập hóa học hữu cơ 3",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2017",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2017",
+   "name": "Thực tập hóa lý 3",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2018",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che2018",
+   "name": "Hóa lý",
+   "sync_group": "g-hoa-hoa-ly"
+  },
+  {
+   "code": "CHE2019",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2019",
+   "name": "Thực tập hóa lý",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2021",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2021",
+   "name": "Thủy khí",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2030E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2030e",
+   "name": "Hóa học dược liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2031E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2031e",
+   "name": "Tổng hợp hóa dược",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2033E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2033e",
+   "name": "Enzym và protein trong tổng hợp hóa dược",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2058",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2058",
+   "name": "Hóa dược đại cương",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2061",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2061",
+   "name": "Thực tập hóa dược",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2071",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2071",
+   "name": "Vi sinh vật học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2102",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2102",
+   "name": "Hóa học Polyme",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2110",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che2110",
+   "name": "Cơ sở Hóa học hữu cơ 1 (Tài năng)",
+   "sync_group": "g-hoa-co-so-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE2110E",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che2110e",
+   "name": "Cơ sở Hóa học hữu cơ 1 (Tiên tiến)",
+   "sync_group": "g-hoa-co-so-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE2111",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2111",
+   "name": "Thực tập hóa học hữu cơ 1 (Tài năng, Tiên tiến)",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-huu-co-1"
+  },
+  {
+   "code": "CHE2112E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2112e",
+   "name": "Hóa học vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2113",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2113",
+   "name": "Thực tập Hóa học vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2114",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2114",
+   "name": "Hóa học hữu cơ 2 (Hóa học, Tài năng)",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-2"
+  },
+  {
+   "code": "CHE2114E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2114e",
+   "name": "Hóa học hữu cơ 2 (Hóa dược, Tiên tiến)",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-2"
+  },
+  {
+   "code": "CHE2115",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2115",
+   "name": "Thực tập Hóa học hữu cơ 2",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-huu-co-2"
+  },
+  {
+   "code": "CHE2116",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2116",
+   "name": "Cơ sở hóa học phân tích (Tài năng)",
+   "sync_group": "g-hoa-co-so-hoa-hoc-phan-tich"
+  },
+  {
+   "code": "CHE2116E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2116e",
+   "name": "Cơ sở hóa học phân tích (Tiên tiến)",
+   "sync_group": "g-hoa-co-so-hoa-hoc-phan-tich"
+  },
+  {
+   "code": "CHE2117",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2117",
+   "name": "Thực tập hóa học phân tích (Tài năng, Tiên tiến)",
+   "sync_group": "g-hoa-thuc-tap-hoa-hoc-phan-tich"
+  },
+  {
+   "code": "CHE2118",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2118",
+   "name": "Hóa lý 1 (Tài năng)",
+   "sync_group": "g-hoa-hoa-ly-1"
+  },
+  {
+   "code": "CHE2118E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2118e",
+   "name": "Hóa lý 1 (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-ly-1"
+  },
+  {
+   "code": "CHE2119",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2119",
+   "name": "Thực tập Hóa lý 1",
+   "sync_group": "g-hoa-thuc-tap-hoa-ly-1"
+  },
+  {
+   "code": "CHE2120",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2120",
+   "name": "Hóa kỹ thuật (Tài năng)",
+   "sync_group": "g-hoa-hoa-ky-thuat"
+  },
+  {
+   "code": "CHE2120E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2120e",
+   "name": "Hóa kỹ thuật (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-ky-thuat"
+  },
+  {
+   "code": "CHE2121",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2121",
+   "name": "Thực tập hóa kỹ thuật (Tài năng, Tiên tiến)",
+   "sync_group": "g-hoa-thuc-tap-hoa-ky-thuat"
+  },
+  {
+   "code": "CHE2123",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2123",
+   "name": "Thực tập hóa lý 2",
+   "sync_group": "g-hoa-thuc-tap-hoa-ly-2"
+  },
+  {
+   "code": "CHE2128",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2128",
+   "name": "Hóa học vô cơ nâng cao",
+   "sync_group": "g-hoa-hoa-hoc-vo-co-nang-cao"
+  },
+  {
+   "code": "CHE2129",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2129",
+   "name": "Hóa học phân tích nâng cao",
+   "sync_group": "g-hoa-hoa-hoc-phan-tich-nang-cao"
+  },
+  {
+   "code": "CHE2130",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2130",
+   "name": "Động học và xúc tác (Tài năng)",
+   "sync_group": "g-hoa-dong-hoc-va-xuc-tac"
+  },
+  {
+   "code": "CHE2130E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2130e",
+   "name": "Động học và xúc tác (Tiên tiến)",
+   "sync_group": "g-hoa-dong-hoc-va-xuc-tac"
+  },
+  {
+   "code": "CHE2131",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2131",
+   "name": "Hóa học hữu cơ nâng cao",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-nang-cao"
+  },
+  {
+   "code": "CHE2132",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2132",
+   "name": "Phân tích công cụ (Tài năng)",
+   "sync_group": "g-hoa-phan-tich-cong-cu"
+  },
+  {
+   "code": "CHE2132E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2132e",
+   "name": "Phân tích công cụ (Tiên tiến)",
+   "sync_group": "g-hoa-phan-tich-cong-cu"
+  },
+  {
+   "code": "CHE2133",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che2133",
+   "name": "Thực hành phân tích công cụ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2137",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2137",
+   "name": "Đại cương về Hóa học vật liệu (Tài năng)",
+   "sync_group": "g-hoa-dai-cuong-ve-hoa-hoc-vat-lieu"
+  },
+  {
+   "code": "CHE2137E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2137e",
+   "name": "Đại cương về Hóa học vật liệu (Tiên tiến)",
+   "sync_group": "g-hoa-dai-cuong-ve-hoa-hoc-vat-lieu"
+  },
+  {
+   "code": "CHE2138",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2138",
+   "name": "Hóa sinh và cơ sở khoa học của sự sống (Tài năng)",
+   "sync_group": "g-hoa-hoa-sinh-va-co-so-khoa-hoc-cua-su-song"
+  },
+  {
+   "code": "CHE2138E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2138e",
+   "name": "Hóa sinh và cơ sở khoa học của sự sống (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-sinh-va-co-so-khoa-hoc-cua-su-song"
+  },
+  {
+   "code": "CHE2139",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2139",
+   "name": "Lý thuyết nhóm và đối xứng phân tử",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2140",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2140",
+   "name": "Tin học ứng dụng trong hóa học và sinh học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2145",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2145",
+   "name": "Hóa học môi trường (Tài năng)",
+   "sync_group": "g-hoa-hoa-hoc-moi-truong"
+  },
+  {
+   "code": "CHE2145E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2145e",
+   "name": "Hóa học môi trường (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-hoc-moi-truong"
+  },
+  {
+   "code": "CHE2146",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2146",
+   "name": "Kỹ thuật phản ứng (Tài năng)",
+   "sync_group": "g-hoa-ky-thuat-phan-ung"
+  },
+  {
+   "code": "CHE2146E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2146e",
+   "name": "Kỹ thuật phản ứng (Tiên tiến)",
+   "sync_group": "g-hoa-ky-thuat-phan-ung"
+  },
+  {
+   "code": "CHE2147",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2147",
+   "name": "Hóa học xanh (Tài năng)",
+   "sync_group": "g-hoa-hoa-hoc-xanh"
+  },
+  {
+   "code": "CHE2147E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2147e",
+   "name": "Hóa học xanh",
+   "sync_group": "g-hoa-hoa-hoc-xanh"
+  },
+  {
+   "code": "CHE2151",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2151",
+   "name": "Khoa học và ứng dụng của vật liệu polymer",
+   "sync_group": null
+  },
+  {
+   "code": "CHE2241",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che2241",
+   "name": "Hóa học bề mặt và hóa keo",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3000",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3000",
+   "name": "Các phương pháp nghiên cứu cấu trúc trong hóa vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3010",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3010",
+   "name": "Các phương pháp phân tích quang học (Hóa học)",
+   "sync_group": "g-hoa-cac-phuong-phap-phan-tich-quang-hoc"
+  },
+  {
+   "code": "CHE3013",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3013",
+   "name": "Xử lý mẫu trong hóa phân tích",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3014",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3014",
+   "name": "Xử lý số liệu thực nghiệm trong hóa học phân tích",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3027",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3027",
+   "name": "Ăn mòn và bảo vệ kim loại (CNKT Hóa học)",
+   "sync_group": "g-hoa-an-mon-va-bao-ve-kim-loai"
+  },
+  {
+   "code": "CHE3027E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3027e",
+   "name": "Ăn mòn và bảo vệ kim loại (CLC)",
+   "sync_group": "g-hoa-an-mon-va-bao-ve-kim-loai"
+  },
+  {
+   "code": "CHE3036",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3036",
+   "name": "Quản lý và xử lý chất thải rắn",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3037",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3037",
+   "name": "Phân tích môi trường (CNKT Hóa học)",
+   "sync_group": "g-hoa-phan-tich-moi-truong"
+  },
+  {
+   "code": "CHE3037E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3037e",
+   "name": "Phân tích môi trường (CLC)",
+   "sync_group": "g-hoa-phan-tich-moi-truong"
+  },
+  {
+   "code": "CHE3045",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3045",
+   "name": "Hóa học dầu mỏ",
+   "sync_group": "g-hoa-hoa-hoc-dau-mo"
+  },
+  {
+   "code": "CHE3045E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3045e",
+   "name": "Hóa học dầu mỏ (CLC)",
+   "sync_group": "g-hoa-hoa-hoc-dau-mo"
+  },
+  {
+   "code": "CHE3046",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3046",
+   "name": "Công nghệ lọc dầu (CNKT Hóa học)",
+   "sync_group": "g-hoa-cong-nghe-loc-dau"
+  },
+  {
+   "code": "CHE3046E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3046e",
+   "name": "Công nghệ lọc dầu (CLC)",
+   "sync_group": "g-hoa-cong-nghe-loc-dau"
+  },
+  {
+   "code": "CHE3047",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3047",
+   "name": "Công nghệ hóa dầu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3049",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3049",
+   "name": "Phụ gia khai thác, vận chuyển và bảo quản dầu mỏ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3050",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3050",
+   "name": "Các sản phẩm dầu mỏ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3051",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3051",
+   "name": "Công nghệ sản xuất nhiên liệu dầu và khí",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3052",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3052",
+   "name": "Công nghệ chế tạo monome và các hóa chất cơ bản từ dầu mỏ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3054",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3054",
+   "name": "An toàn và bảo vệ môi trường trong công nghiệp dầu khí",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3055",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3055",
+   "name": "Công nghệ hidro xử lý các sản phẩm dầu khí",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3060",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3060",
+   "name": "Công nghệ hóa sinh",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3063",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3063",
+   "name": "Hóa học thực phẩm",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3071",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3071",
+   "name": "Mô hình hóa và tối ưu hóa các quá trình công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3073",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3073",
+   "name": "Tin học ứng dụng trong công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3123",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3123",
+   "name": "Công nghệ xử lý ô nhiễm môi trường",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3126",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3126",
+   "name": "Công nghệ lọc, hóa dầu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3129",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3129",
+   "name": "Thiết kế quá trình Công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3135",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3135",
+   "name": "Hóa học phức chất",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3138",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3138",
+   "name": "Các phương pháp phân tích điện hóa (Hóa học)",
+   "sync_group": "g-hoa-cac-phuong-phap-phan-tich-dien-hoa"
+  },
+  {
+   "code": "CHE3139",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3139",
+   "name": "Các phương pháp phân tích quang học",
+   "sync_group": "g-hoa-cac-phuong-phap-phan-tich-quang-hoc"
+  },
+  {
+   "code": "CHE3140",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3140",
+   "name": "Các phương pháp tách trong phân tích",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3141",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3141",
+   "name": "Tổng hợp hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3142",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3142",
+   "name": "Hóa học các hợp chất thiên nhiên",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3144",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3144",
+   "name": "Lý thuyết xúc tác và ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3158",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3158",
+   "name": "Công nghệ sản xuất sạch",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3162",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3162",
+   "name": "Các thuốc kháng sinh và miễn dịch",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3165",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3165",
+   "name": "Tổng hợp tá dược",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3170",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3170",
+   "name": "Phân tích cấu trúc các hợp chất có hoạt tính sinh học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3171",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3171",
+   "name": "Kiểm nghiệm thuốc và tiêu chuẩn dược phẩm",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3175",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3175",
+   "name": "Tổng hợp các thuốc kháng sinh, chống HIV, chống ung thư",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3179",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che3179",
+   "name": "Động học và xúc tác (Hóa học)",
+   "sync_group": "g-hoa-dong-hoc-va-xuc-tac"
+  },
+  {
+   "code": "CHE3180",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3180",
+   "name": "Phương pháp nghiên cứu dược liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3182",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3182",
+   "name": "Chất chỉ thị dùng trong xét nghiệm y học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3184",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3184",
+   "name": "Sàng lọc và đánh giá hoạt tính của dược liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3185",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3185",
+   "name": "Thực phẩm chức năng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3186",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3186",
+   "name": "Dược học cổ truyền",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3187",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3187",
+   "name": "Cơ sở lý thuyết hóa hữu cơ hiện đại",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3188",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3188",
+   "name": "Vật liệu nano và composit",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3189",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3189",
+   "name": "Hóa sinh vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3190",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3190",
+   "name": "Hóa học các nguyên tố hiếm",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3191",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3191",
+   "name": "Hóa học các nguyên tố phóng xạ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3192",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3192",
+   "name": "Hóa Vô cơ ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3193",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3193",
+   "name": "Ứng dụng phương pháp phổ trong hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3198",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3198",
+   "name": "Thực tập hóa môi trường",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3199",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3199",
+   "name": "Ứng dụng các phương pháp sinh học trong công nghệ môi trường",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3200",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3200",
+   "name": "Thực tập hóa dầu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3205",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3205",
+   "name": "Hóa lý hữu cơ",
+   "sync_group": "g-hoa-hoa-ly-huu-co"
+  },
+  {
+   "code": "CHE3207",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3207",
+   "name": "Hóa học vô cơ nâng cao (Hóa học)",
+   "sync_group": "g-hoa-hoa-hoc-vo-co-nang-cao"
+  },
+  {
+   "code": "CHE3211",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3211",
+   "name": "Hóa lý vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3212",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3212",
+   "name": "Các phương pháp vật lý trong hóa học vật liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3213",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3213",
+   "name": "Hóa sinh vô cơ 1",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3215",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3215",
+   "name": "Các chương chọn lọc của hóa học vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3217",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3217",
+   "name": "Hóa lý hữu cơ (Tiên tiến)",
+   "sync_group": "g-hoa-hoa-ly-huu-co"
+  },
+  {
+   "code": "CHE3218",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3218",
+   "name": "Tổng hợp hữu cơ nâng cao",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3219",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3219",
+   "name": "Các phương pháp nghiên cứu Hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3220",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3220",
+   "name": "Các chương chọn lọc trong hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3230",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3230",
+   "name": "Nhiệt động học thống kê",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3231",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3231",
+   "name": "Cơ học lượng tử và các phương pháp phổ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3234",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3234",
+   "name": "Các chương chọn lọc của Hóa lý",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3238",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3238",
+   "name": "Phương pháp phân tích sắc ký trong hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3239",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3239",
+   "name": "Động học điện hóa",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3240",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3240",
+   "name": "Hóa lý các hợp chất cao phân tử",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3241",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3241",
+   "name": "Tin học ứng dụng trong hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3242",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3242",
+   "name": "Quang phổ phân tử",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3243",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3243",
+   "name": "Hóa học bề mặt và ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3244",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3244",
+   "name": "Mô phỏng các quá trình hóa học và hóa lý bằng máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3245",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che3245",
+   "name": "Hóa học phân tích nâng cao (Hóa học)",
+   "sync_group": "g-hoa-hoa-hoc-phan-tich-nang-cao"
+  },
+  {
+   "code": "CHE3246",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che3246",
+   "name": "Hóa học hữu cơ nâng cao (Hóa học)",
+   "sync_group": "g-hoa-hoa-hoc-huu-co-nang-cao"
+  },
+  {
+   "code": "CHE3247",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3247",
+   "name": "Xúc tác hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3248",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3248",
+   "name": "Các kỹ thuật xử lý mẫu phân tích",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3249",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3249",
+   "name": "Các phương pháp phân tích điện hóa",
+   "sync_group": "g-hoa-cac-phuong-phap-phan-tich-dien-hoa"
+  },
+  {
+   "code": "CHE3250",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3250",
+   "name": "Các phương pháp tách và sắc ký",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3251",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3251",
+   "name": "Kỹ thuật phản ứng hóa học (CNKT Hóa học)",
+   "sync_group": "g-hoa-ky-thuat-phan-ung-hoa-hoc"
+  },
+  {
+   "code": "CHE3251E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3251e",
+   "name": "Kỹ thuật phản ứng hóa học (CLC)",
+   "sync_group": "g-hoa-ky-thuat-phan-ung-hoa-hoc"
+  },
+  {
+   "code": "CHE3252",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3252",
+   "name": "Nhiệt động kỹ thuật hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3253",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3253",
+   "name": "Truyền nhiệt và chuyển khối",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3254",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3254",
+   "name": "Kỹ thuật tách chất",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3255",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3255",
+   "name": "Thực tập công nghệ kỹ thuật hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3256",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3256",
+   "name": "Mô phỏng trong công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3257",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3257",
+   "name": "Thiết kế thiết bị công nghệ hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3258",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3258",
+   "name": "Vẽ kỹ thuật",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3259",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3259",
+   "name": "Động hóa học kỹ thuật (CNKT Hóa học)",
+   "sync_group": "g-hoa-dong-hoa-hoc-ky-thuat"
+  },
+  {
+   "code": "CHE3259E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3259e",
+   "name": "Động hóa học kỹ thuật (CLC)",
+   "sync_group": "g-hoa-dong-hoa-hoc-ky-thuat"
+  },
+  {
+   "code": "CHE3260",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3260",
+   "name": "Công nghệ hóa học vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3261",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3261",
+   "name": "Công nghệ hóa học hữu cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3263",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3263",
+   "name": "Các phương pháp xử lý nước và nước thải (CNKT Hóa học)",
+   "sync_group": "g-hoa-cac-phuong-phap-xu-ly-nuoc-va-nuoc-thai"
+  },
+  {
+   "code": "CHE3263E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3263e",
+   "name": "Các phương pháp xử lý nước và nước thải (CLC)",
+   "sync_group": "g-hoa-cac-phuong-phap-xu-ly-nuoc-va-nuoc-thai"
+  },
+  {
+   "code": "CHE3264",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3264",
+   "name": "Xử lý khí thải",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3266",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3266",
+   "name": "Xúc tác trong công nghiệp lọc, hóa dầu (CNKT Hóa học)",
+   "sync_group": "g-hoa-xuc-tac-trong-cong-nghiep-loc-hoa-dau"
+  },
+  {
+   "code": "CHE3266E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3266e",
+   "name": "Xúc tác trong công nghiệp lọc, hóa dầu (CLC)",
+   "sync_group": "g-hoa-xuc-tac-trong-cong-nghiep-loc-hoa-dau"
+  },
+  {
+   "code": "CHE3267",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3267",
+   "name": "Các phương pháp tổng hợp vật liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3268",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3268",
+   "name": "Công nghệ vật liệu polyme và compozit",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3269",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3269",
+   "name": "Công nghệ vật liệu màng lọc (CNKT Hóa học)",
+   "sync_group": "g-hoa-cong-nghe-vat-lieu-mang-loc"
+  },
+  {
+   "code": "CHE3269E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3269e",
+   "name": "Công nghệ vật liệu màng lọc (CLC)",
+   "sync_group": "g-hoa-cong-nghe-vat-lieu-mang-loc"
+  },
+  {
+   "code": "CHE3270",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3270",
+   "name": "Công nghệ vật liệu nano và nano compozit",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3276",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3276",
+   "name": "Công nghệ điện hóa và mạ điện",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3279",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3279",
+   "name": "Vật liệu vô cơ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3282E",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3282e",
+   "name": "Tổng hợp bất đối xứng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3283",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3283",
+   "name": "Sinh học tế bào và gen",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3283E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3283e",
+   "name": "Bán tổng hợp thuốc từ hợp chất thiên nhiên",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3284",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3284",
+   "name": "Các phương pháp nghiên cứu vật liệu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3286",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3286",
+   "name": "Thực tập hướng nghiệp",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3287",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3287",
+   "name": "Thiết kế thuốc",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3300",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "che3300",
+   "name": "Các phương pháp phân tích cấu trúc và định lượng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3301",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3301",
+   "name": "Thực tập các phương pháp phân tích cấu trúc và định lượng",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3302",
+   "credits": 5,
+   "faculty_id": "hoa-hoc",
+   "id": "che3302",
+   "name": "Hóa lý (Hóa dược)",
+   "sync_group": "g-hoa-hoa-ly"
+  },
+  {
+   "code": "CHE3303",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3303",
+   "name": "Phương pháp nghiên cứu khoa học",
+   "sync_group": "g-hoa-phuong-phap-nghien-cuu-khoa-hoc"
+  },
+  {
+   "code": "CHE3303E",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "che3303e",
+   "name": "Phương pháp nghiên cứu khoa học (CLC, Hóa dược)",
+   "sync_group": "g-hoa-phuong-phap-nghien-cuu-khoa-hoc"
+  },
+  {
+   "code": "CHE3305",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3305",
+   "name": "Phân tích sinh hóa",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3306",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3306",
+   "name": "Thống kê ứng dụng trong hóa phân tích",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3307",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3307",
+   "name": "Các phương pháp phân tích không xử lý mẫu",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3308",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3308",
+   "name": "Phương pháp phân tích điện di",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3310",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3310",
+   "name": "Độc chất học môi trường cơ sở",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3311",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3311",
+   "name": "Công nghệ khí tự nhiên và khí dầu mỏ",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3312",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3312",
+   "name": "An toàn và phụ gia thực phẩm",
+   "sync_group": null
+  },
+  {
+   "code": "CHE3313",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "che3313",
+   "name": "Công nghệ sản xuất rượu bia, nước giải khát",
+   "sync_group": null
+  },
+  {
+   "code": "CHE4051",
+   "credits": 10,
+   "faculty_id": "hoa-hoc",
+   "id": "che4051",
+   "name": "Khóa luận tốt nghiệp (CLC, Hóa dược)",
+   "sync_group": "g-hoa-khoa-luan-tot-nghiep"
+  },
+  {
+   "code": "CHE4052",
+   "credits": 7,
+   "faculty_id": "hoa-hoc",
+   "id": "che4052",
+   "name": "Khóa luận tốt nghiệp (Hóa học, CNKT Hóa học)",
+   "sync_group": "g-hoa-khoa-luan-tot-nghiep"
+  },
+  {
+   "code": "CHE4054",
+   "credits": 10,
+   "faculty_id": "hoa-hoc",
+   "id": "che4054",
+   "name": "Khóa luận tốt nghiệp (Tài năng)",
+   "sync_group": "g-hoa-khoa-luan-tot-nghiep"
+  },
+  {
+   "code": "CHE4054E",
+   "credits": 10,
+   "faculty_id": "hoa-hoc",
+   "id": "che4054e",
+   "name": "Khóa luận tốt nghiệp (Tiên tiến)",
+   "sync_group": "g-hoa-khoa-luan-tot-nghiep"
+  },
+  {
+   "code": "CME1000",
+   "credits": 8,
+   "faculty_id": "chung",
+   "id": "cme1000",
+   "name": "Giáo dục quốc phòng - an ninh",
+   "sync_group": null
+  },
+  {
+   "code": "PHY3201",
+   "credits": 4,
+   "faculty_id": "vat-ly",
+   "id": "co-luong-tu",
+   "name": "Cơ học lượng tử",
+   "sync_group": null
+  },
+  {
+   "code": "INT2210",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "ctdl",
+   "name": "Cấu trúc dữ liệu & Thuật toán",
+   "sync_group": "g-ctdl"
+  },
+  {
+   "code": "MAT4101",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "dk-toiuu",
+   "name": "Điều khiển tối ưu",
+   "sync_group": "g-dktoiuu"
+  },
+  {
+   "code": "MAT1044",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "dstt",
+   "name": "Đại số tuyến tính",
+   "sync_group": "g-dstt"
+  },
+  {
+   "code": "FLF1107",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1107",
+   "name": "Tiếng Anh B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1108",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1108",
+   "name": "Tiếng Anh B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1109",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1109",
+   "name": "Tiếng Anh C1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1207",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1207",
+   "name": "Tiếng Nga B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1208",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1208",
+   "name": "Tiếng Nga B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1307",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1307",
+   "name": "Tiếng Pháp B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1308",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1308",
+   "name": "Tiếng Pháp B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1407",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1407",
+   "name": "Tiếng Trung Quốc B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1408",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1408",
+   "name": "Tiếng Trung Quốc B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1507",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1507",
+   "name": "Tiếng Đức B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1508",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1508",
+   "name": "Tiếng Đức B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1607",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1607",
+   "name": "Tiếng Nhật Bản B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1608",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1608",
+   "name": "Tiếng Nhật Bản B2",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1707",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1707",
+   "name": "Tiếng Hàn Quốc B1",
+   "sync_group": null
+  },
+  {
+   "code": "FLF1708",
+   "credits": 5,
+   "faculty_id": "chung",
+   "id": "flf1708",
+   "name": "Tiếng Hàn Quốc B2",
+   "sync_group": null
+  },
+  {
+   "code": "GEO1050",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "geo1050",
+   "name": "Khoa học trái đất và sự sống",
+   "sync_group": "g-khtdss"
+  },
+  {
+   "code": "MAT2701",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "giai-tich-so",
+   "name": "Giải tích số",
+   "sync_group": "g-gtso"
+  },
+  {
+   "code": "MAT3409",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "giaitich-pt",
+   "name": "Giải tích hàm ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1041",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "gt1",
+   "name": "Giải tích 1",
+   "sync_group": "g-gt1"
+  },
+  {
+   "code": "MAT1042",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "gt2",
+   "name": "Giải tích 2",
+   "sync_group": "g-gt2"
+  },
+  {
+   "code": "MAT1043",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "gt3",
+   "name": "Giải tích 3",
+   "sync_group": "g-gt3"
+  },
+  {
+   "code": "HIS1001",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "his1001",
+   "name": "Lịch sử Đảng Cộng sản Việt Nam",
+   "sync_group": null
+  },
+  {
+   "code": "HIS1056",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "his1056",
+   "name": "Cơ sở văn hóa Việt Nam",
+   "sync_group": null
+  },
+  {
+   "code": "HUS1011",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "hus1011",
+   "name": "Tin học cơ sở",
+   "sync_group": "g-thcs"
+  },
+  {
+   "code": "HUS1012",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "hus1012",
+   "name": "Kỹ năng bổ trợ",
+   "sync_group": null
+  },
+  {
+   "code": "HUS1021",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "hus1021",
+   "name": "Khoa học Trái Đất và sự sống",
+   "sync_group": "g-khtdss"
+  },
+  {
+   "code": "HUS1022",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "hus1022",
+   "name": "Nhập môn Internet kết nối vạn vật",
+   "sync_group": "g-nmiot"
+  },
+  {
+   "code": "HUS1023",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "hus1023",
+   "name": "Nhập môn phân tích dữ liệu",
+   "sync_group": "g-nmptdl"
+  },
+  {
+   "code": "HUS1024",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "hus1024",
+   "name": "Nhập môn Robotic",
+   "sync_group": "g-nmrobotic"
+  },
+  {
+   "code": "CC-IELTS",
+   "credits": 0,
+   "faculty_id": "ngoai-ngu",
+   "id": "ielts",
+   "name": "IELTS",
+   "sync_group": null
+  },
+  {
+   "code": "INM1000",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "inm1000",
+   "name": "Tin học cơ sở",
+   "sync_group": "g-thcs"
+  },
+  {
+   "code": "INT3601",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat-ma",
+   "name": "Mật mã và an toàn dữ liệu",
+   "sync_group": "g-matma"
+  },
+  {
+   "code": "MAT1060",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "mat1060",
+   "name": "Nhập môn phân tích dữ liệu",
+   "sync_group": "g-nmptdl"
+  },
+  {
+   "code": "MAT1076",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1076",
+   "name": "Cơ học lý thuyết",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1090",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1090",
+   "name": "Đại số tuyến tính",
+   "sync_group": "g-dstt"
+  },
+  {
+   "code": "MAT1091",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1091",
+   "name": "Giải tích 1",
+   "sync_group": "g-gt1"
+  },
+  {
+   "code": "MAT1092",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1092",
+   "name": "Giải tích 2",
+   "sync_group": "g-gt2"
+  },
+  {
+   "code": "MAT1201",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1201",
+   "name": "Phương pháp nghiên cứu khoa học (Toán Tin)",
+   "sync_group": "g-ppnckh"
+  },
+  {
+   "code": "MAT1202",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1202",
+   "name": "Lập trình hướng đối tượng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1203",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1203",
+   "name": "Phân tích và thiết kế hệ thống thông tin",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1204",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1204",
+   "name": "Phương pháp nghiên cứu khoa học (KHMT/KHDL)",
+   "sync_group": "g-ppnckh"
+  },
+  {
+   "code": "MAT1205E",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1205e",
+   "name": "Tiếng Anh chuyên ngành khoa học máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1206E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1206e",
+   "name": "Nhập môn Trí tuệ nhân tạo",
+   "sync_group": "g-nmttnt"
+  },
+  {
+   "code": "MAT1207",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1207",
+   "name": "Công nghệ phần mềm",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1208",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1208",
+   "name": "Xây dựng hệ thống nhúng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1209",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat1209",
+   "name": "Tự động hóa",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1260",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1260",
+   "name": "Phương trình vi phân",
+   "sync_group": "g-ptvp"
+  },
+  {
+   "code": "MAT1290",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1290",
+   "name": "Đại số tuyến tính (Tài năng)",
+   "sync_group": "g-dstt"
+  },
+  {
+   "code": "MAT1291",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1291",
+   "name": "Giải tích 1 (Tài năng)",
+   "sync_group": "g-gt1"
+  },
+  {
+   "code": "MAT1292",
+   "credits": 4,
+   "faculty_id": "hoa-hoc",
+   "id": "mat1292",
+   "name": "Giải tích 2 (Tài năng)",
+   "sync_group": "g-gt2"
+  },
+  {
+   "code": "MAT2034",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2034",
+   "name": "Giải tích số",
+   "sync_group": "g-gtso"
+  },
+  {
+   "code": "MAT2300",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2300",
+   "name": "Đại số tuyến tính 1",
+   "sync_group": "g-dstt1"
+  },
+  {
+   "code": "MAT2301",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2301",
+   "name": "Đại số tuyến tính 2",
+   "sync_group": "g-dstt2"
+  },
+  {
+   "code": "MAT2302",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2302",
+   "name": "Giải tích 1",
+   "sync_group": "g-gt1"
+  },
+  {
+   "code": "MAT2303",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2303",
+   "name": "Giải tích 2",
+   "sync_group": "g-gt2"
+  },
+  {
+   "code": "MAT2304",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2304",
+   "name": "Giải tích 3",
+   "sync_group": "g-gt3"
+  },
+  {
+   "code": "MAT2306",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2306",
+   "name": "Phương trình đạo hàm riêng 1",
+   "sync_group": "g-pdhr1"
+  },
+  {
+   "code": "MAT2307",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2307",
+   "name": "Giải tích số 1",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2308",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2308",
+   "name": "Xác suất 1",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2310",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2310",
+   "name": "Hình học giải tích",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2311",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2311",
+   "name": "Thống kê ứng dụng (Toán học)",
+   "sync_group": "g-tkud"
+  },
+  {
+   "code": "MAT2313",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2313",
+   "name": "Phương trình đạo hàm riêng 1 (TN)",
+   "sync_group": "g-pdhr1"
+  },
+  {
+   "code": "MAT2314",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2314",
+   "name": "Phương trình vi phân (Toán Tin/Toán học)",
+   "sync_group": "g-ptvp"
+  },
+  {
+   "code": "MAT2315",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2315",
+   "name": "Phương pháp nghiên cứu khoa học (Toán học)",
+   "sync_group": "g-ppnckh"
+  },
+  {
+   "code": "MAT2316",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2316",
+   "name": "Lập trình C/C++",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2318",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2318",
+   "name": "Lập trình Python",
+   "sync_group": "g-lt-python"
+  },
+  {
+   "code": "MAT2319",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2319",
+   "name": "Lập trình Julia",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2320",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2320",
+   "name": "Đại số tuyến tính 1 (TN)",
+   "sync_group": "g-dstt1"
+  },
+  {
+   "code": "MAT2321",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2321",
+   "name": "Đại số tuyến tính 2 (TN)",
+   "sync_group": "g-dstt2"
+  },
+  {
+   "code": "MAT2322",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2322",
+   "name": "Giải tích 3 (TN)",
+   "sync_group": "g-gt3"
+  },
+  {
+   "code": "MAT2323",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2323",
+   "name": "Xác suất - Thống kê",
+   "sync_group": "g-xstk"
+  },
+  {
+   "code": "MAT2400",
+   "credits": 5,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2400",
+   "name": "Đại số tuyến tính",
+   "sync_group": "g-dstt"
+  },
+  {
+   "code": "MAT2403",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2403",
+   "name": "Phương trình vi phân (KHMT/KHDL)",
+   "sync_group": "g-ptvp"
+  },
+  {
+   "code": "MAT2404",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2404",
+   "name": "Giải tích số (Toán Tin)",
+   "sync_group": "g-gtso"
+  },
+  {
+   "code": "MAT2405",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2405",
+   "name": "Xác suất (Toán Tin)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2407",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2407",
+   "name": "Tối ưu hóa",
+   "sync_group": "g-toiuu"
+  },
+  {
+   "code": "MAT2501",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2501",
+   "name": "Giải tích 1 (KHMT/KHDL)",
+   "sync_group": "g-gt1"
+  },
+  {
+   "code": "MAT2502",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2502",
+   "name": "Giải tích 2 (KHMT/KHDL)",
+   "sync_group": "g-gt2"
+  },
+  {
+   "code": "MAT2503",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2503",
+   "name": "Giải tích 3 (KHMT/KHDL)",
+   "sync_group": "g-gt3"
+  },
+  {
+   "code": "MAT2505",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat2505",
+   "name": "Lập trình cơ bản",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3101",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3101",
+   "name": "Hệ động lực",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3148",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3148",
+   "name": "Tính toán song song",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3300",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3300",
+   "name": "Đại số đại cương",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3301",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3301",
+   "name": "Giải tích hàm",
+   "sync_group": "g-gth"
+  },
+  {
+   "code": "MAT3302",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3302",
+   "name": "Toán rời rạc (Toán học)",
+   "sync_group": "g-trr"
+  },
+  {
+   "code": "MAT3304",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3304",
+   "name": "Thực hành tính toán",
+   "sync_group": "g-thtt"
+  },
+  {
+   "code": "MAT3305",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3305",
+   "name": "Tôpô đại cương",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3306",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3306",
+   "name": "Cơ sở hình học vi phân",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3307",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3307",
+   "name": "Lý thuyết độ đo và tích phân",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3310",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3310",
+   "name": "Cơ sở tôpô đại số",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3311",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3311",
+   "name": "Lý thuyết nhóm và biểu diễn nhóm",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3313",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3313",
+   "name": "Lý thuyết số",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3316",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3316",
+   "name": "Giải tích phổ toán tử",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3317",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3317",
+   "name": "Phương trình đạo hàm riêng 2",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3318",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3318",
+   "name": "Giải tích trên đa tạp",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3321",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3321",
+   "name": "Quá trình ngẫu nhiên",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3322",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3322",
+   "name": "Xác suất 2",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3323",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3323",
+   "name": "Tối ưu rời rạc",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3324",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3324",
+   "name": "Tổ hợp",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3325",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3325",
+   "name": "Lịch sử Toán học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3326",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3326",
+   "name": "Xêmina Toán lý thuyết",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3327",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3327",
+   "name": "Điều khiển tối ưu",
+   "sync_group": "g-dktoiuu"
+  },
+  {
+   "code": "MAT3329",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3329",
+   "name": "Giải tích số 2",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3333",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3333",
+   "name": "Các mô hình toán ứng dụng 1",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3334",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3334",
+   "name": "Các mô hình toán ứng dụng 2",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3335",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3335",
+   "name": "Đại số máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3337",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3337",
+   "name": "Xêmina Toán ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3339",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3339",
+   "name": "Đại số tuyến tính 3",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3340",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3340",
+   "name": "Giải tích hàm (TN)",
+   "sync_group": "g-gth"
+  },
+  {
+   "code": "MAT3341",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3341",
+   "name": "Giải tích điều hòa",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3344",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3344",
+   "name": "Giải tích phức",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3345",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3345",
+   "name": "Lý thuyết ổn định của phương trình vi phân",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3347",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3347",
+   "name": "Lý thuyết Galois",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3359",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3359",
+   "name": "Thực tập chuyên ngành (Toán học/Toán Tin)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3360",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3360",
+   "name": "Tối ưu hóa nâng cao",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3361",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3361",
+   "name": "Cơ học lý thuyết nâng cao",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3362",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3362",
+   "name": "Một số vấn đề chọn lọc trong Cơ học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3363",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3363",
+   "name": "Xêmina 1",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3364",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3364",
+   "name": "Xêmina 2",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3365",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3365",
+   "name": "Phương trình đạo hàm riêng (Toán Tin)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3366",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3366",
+   "name": "Hệ thống máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3367",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3367",
+   "name": "Đại số ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3368",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3368",
+   "name": "Thuật toán ngẫu nhiên",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3369",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3369",
+   "name": "Giải tích số nâng cao",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3370",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3370",
+   "name": "Thống kê Bayes",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3371",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3371",
+   "name": "Xây dựng phần mềm",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3373E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3373e",
+   "name": "Nhập môn an toàn máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3374",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3374",
+   "name": "Thực tập thực tế phát triển phần mềm",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3377",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3377",
+   "name": "Một số vấn đề chọn lọc về Trí tuệ nhân tạo",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3378",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3378",
+   "name": "Quản trị dữ liệu lớn",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3379",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3379",
+   "name": "Phân tích hồi quy và ứng dụng (KHDL)",
+   "sync_group": "g-pthq"
+  },
+  {
+   "code": "MAT3381",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3381",
+   "name": "Thực tập thực tế về Khoa học dữ liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3383",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3383",
+   "name": "Trực quan hóa thông tin",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3385",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3385",
+   "name": "Cơ sở dữ liệu Web và hệ thống thông tin",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3386",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3386",
+   "name": "Phương pháp tính toán trong thống kê và KHDL",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3387",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3387",
+   "name": "Kĩ thuật lấy mẫu khảo sát",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3388",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3388",
+   "name": "Phân tích chuỗi thời gian",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3389",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3389",
+   "name": "Quy hoạch thực nghiệm",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3390",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3390",
+   "name": "Nhập môn Tin sinh học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3391",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3391",
+   "name": "Hệ thống thông tin địa lí",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3392",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3392",
+   "name": "Ứng dụng dữ liệu lớn trong quản lí rủi ro",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3393",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3393",
+   "name": "Khai thác dữ liệu trong Hóa học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3394",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3394",
+   "name": "Mô hình toán sinh thái",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3395",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3395",
+   "name": "Lý thuyết trò chơi",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3396",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3396",
+   "name": "Sức bền vật liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3397",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3397",
+   "name": "Một số vấn đề ứng dụng của khoa học dữ liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3398",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3398",
+   "name": "Một số chủ đề trong mô hình hóa và PTDL",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3399",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3399",
+   "name": "Xử lí ngôn ngữ tự nhiên và học sâu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3401",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3401",
+   "name": "Phép tính biến phân",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3406",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3406",
+   "name": "Lý thuyết dao động",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3407",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3407",
+   "name": "Lý thuyết đàn hồi",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3408",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3408",
+   "name": "Cơ học chất lỏng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3411",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3411",
+   "name": "Phương pháp phần tử hữu hạn",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3412",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3412",
+   "name": "Lý thuyết dẻo",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3413",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3413",
+   "name": "Cơ học giải tích",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3415",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3415",
+   "name": "Cơ học vật liệu composite",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3418",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3418",
+   "name": "Phương pháp số trong cơ học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3422",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3422",
+   "name": "Lý thuyết tấm và vỏ mỏng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3423",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3423",
+   "name": "Cơ học môi trường liên tục",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3452",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3452",
+   "name": "Phân tích thống kê nhiều chiều",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3453",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3453",
+   "name": "Phương pháp chọn mẫu dữ liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3456",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3456",
+   "name": "Logic ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3500",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3500",
+   "name": "Toán rời rạc (KHMT/Toán Tin/KHDL)",
+   "sync_group": "g-trr"
+  },
+  {
+   "code": "MAT3504",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3504",
+   "name": "Thiết kế và đánh giá thuật toán (Toán Tin/KHDL)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3505",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3505",
+   "name": "Kiến trúc máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3506",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3506",
+   "name": "Mạng máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3507",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3507",
+   "name": "Cơ sở dữ liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3508",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3508",
+   "name": "Nhập môn trí tuệ nhân tạo",
+   "sync_group": "g-nmttnt"
+  },
+  {
+   "code": "MAT3509",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3509",
+   "name": "Ngôn ngữ hình thức và ôtômat (Toán Tin)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3514",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3514",
+   "name": "Cấu trúc dữ liệu và thuật toán",
+   "sync_group": "g-ctdl"
+  },
+  {
+   "code": "MAT3519",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3519",
+   "name": "Ngôn ngữ lập trình thứ hai",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3525",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3525",
+   "name": "Thực hành tính toán (Toán Tin)",
+   "sync_group": "g-thtt"
+  },
+  {
+   "code": "MAT3531",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3531",
+   "name": "Tính toán phân tán",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3533",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3533",
+   "name": "Học máy",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3534",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3534",
+   "name": "Khai phá dữ liệu",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3535",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3535",
+   "name": "Tìm kiếm thông tin",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3538",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3538",
+   "name": "Các hệ thống tri thức",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3539",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3539",
+   "name": "Mật mã và an toàn dữ liệu",
+   "sync_group": "g-matma"
+  },
+  {
+   "code": "MAT3541E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3541e",
+   "name": "Nguyên lí các ngôn ngữ lập trình",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3542",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3542",
+   "name": "Phát triển ứng dụng web",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3545",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3545",
+   "name": "Lý thuyết tính toán",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3550E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3550e",
+   "name": "Nguyên lí hệ điều hành",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3552E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3552e",
+   "name": "Thiết kế và đánh giá thuật toán (EN)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3554E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3554e",
+   "name": "Ngôn ngữ hình thức và ôtômat (EN)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3557",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3557",
+   "name": "Môi trường lập trình Linux",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3558",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3558",
+   "name": "Lập trình mobile",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3559",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3559",
+   "name": "Thực tập chuyên ngành (Toán học)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3560",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3560",
+   "name": "Phát triển phần mềm trò chơi",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3561",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3561",
+   "name": "Xử lí ngôn ngữ tự nhiên và ứng dụng",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3561E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3561e",
+   "name": "Xử lí ngôn ngữ tự nhiên và ứng dụng (EN)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3562",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3562",
+   "name": "Thị giác máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3562E",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3562e",
+   "name": "Thị giác máy tính (EN)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3563",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3563",
+   "name": "Một số vấn đề chọn lọc về thị giác máy tính",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3565",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3565",
+   "name": "Nhập môn khai phá các tập dữ liệu lớn",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3583",
+   "credits": 2,
+   "faculty_id": "toan-co-tin",
+   "id": "mat3583",
+   "name": "Lập trình cho Khoa học dữ liệu",
+   "sync_group": "g-lt-python"
+  },
+  {
+   "code": "MAT4070",
+   "credits": 7,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4070",
+   "name": "Khóa luận tốt nghiệp (Toán học)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4071",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4071",
+   "name": "Một số vấn đề chọn lọc trong Toán học",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4072",
+   "credits": 4,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4072",
+   "name": "Một số vấn đề chọn lọc trong tính toán KH",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4074",
+   "credits": 10,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4074",
+   "name": "Khóa luận tốt nghiệp (Toán học Tài năng)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4080",
+   "credits": 7,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4080",
+   "name": "Khóa luận tốt nghiệp (Khoa học máy tính)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4082",
+   "credits": 7,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4082",
+   "name": "Khóa luận tốt nghiệp (Toán Tin)",
+   "sync_group": null
+  },
+  {
+   "code": "MAT4083",
+   "credits": 7,
+   "faculty_id": "toan-co-tin",
+   "id": "mat4083",
+   "name": "Khóa luận tốt nghiệp (Khoa học dữ liệu)",
+   "sync_group": null
+  },
+  {
+   "code": "INT2601",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "nm-ptdl",
+   "name": "Nhập môn phân tích dữ liệu",
+   "sync_group": "g-nmptdl"
+  },
+  {
+   "code": "PEC1008",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "pec1008",
+   "name": "Kinh tế chính trị Mác - Lênin",
+   "sync_group": null
+  },
+  {
+   "code": "PES1000",
+   "credits": 4,
+   "faculty_id": "chung",
+   "id": "pes1000",
+   "name": "Giáo dục thể chất",
+   "sync_group": null
+  },
+  {
+   "code": "PHI1002",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "phi1002",
+   "name": "Chủ nghĩa xã hội khoa học",
+   "sync_group": null
+  },
+  {
+   "code": "PHI1006",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "phi1006",
+   "name": "Triết học Mác - Lênin",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1020",
+   "credits": 3,
+   "faculty_id": "chung",
+   "id": "phy1020",
+   "name": "Nhập môn Robotics",
+   "sync_group": "g-nmrobotic"
+  },
+  {
+   "code": "PHY1065",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1065",
+   "name": "Vật lý lượng tử",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1066",
+   "credits": 4,
+   "faculty_id": "chung",
+   "id": "phy1066",
+   "name": "Cơ sở vật lý hiện đại",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1070",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "phy1070",
+   "name": "Nhập môn Internet kết nối vạn vật",
+   "sync_group": "g-nmiot"
+  },
+  {
+   "code": "PHY1100",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1100",
+   "name": "Cơ - Nhiệt",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1103",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1103",
+   "name": "Điện - Quang",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1104",
+   "credits": 2,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1104",
+   "name": "Thực hành Vật lý đại cương",
+   "sync_group": null
+  },
+  {
+   "code": "PHY1159",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1159",
+   "name": "Vật lý đại cương 1",
+   "sync_group": "g-vldc1"
+  },
+  {
+   "code": "PHY1161",
+   "credits": 3,
+   "faculty_id": "hoa-hoc",
+   "id": "phy1161",
+   "name": "Vật lý đại cương 2",
+   "sync_group": "g-vldc2"
+  },
+  {
+   "code": "POL1001",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "pol1001",
+   "name": "Tư tưởng Hồ Chí Minh",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2401",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "pt-hoiquy",
+   "name": "Phân tích hồi quy và ứng dụng",
+   "sync_group": "g-pthq"
+  },
+  {
+   "code": "MAT2305",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "ptvp",
+   "name": "Phương trình vi phân",
+   "sync_group": "g-ptvp"
+  },
+  {
+   "code": "THL1057",
+   "credits": 2,
+   "faculty_id": "chung",
+   "id": "thl1057",
+   "name": "Nhà nước và pháp luật đại cương",
+   "sync_group": null
+  },
+  {
+   "code": "CC-NHAT",
+   "credits": 0,
+   "faculty_id": "ngoai-ngu",
+   "id": "tieng-nhat",
+   "name": "Tiếng Nhật",
+   "sync_group": null
+  },
+  {
+   "code": "CC-TRUNG",
+   "credits": 0,
+   "faculty_id": "ngoai-ngu",
+   "id": "tieng-trung",
+   "name": "Tiếng Trung",
+   "sync_group": null
+  },
+  {
+   "code": "MAT2406",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "tk-ud",
+   "name": "Thống kê ứng dụng",
+   "sync_group": "g-tkud"
+  },
+  {
+   "code": "CC-TOEIC",
+   "credits": 0,
+   "faculty_id": "ngoai-ngu",
+   "id": "toeic",
+   "name": "TOEIC",
+   "sync_group": null
+  },
+  {
+   "code": "MAT3601",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "toi-uu",
+   "name": "Tối ưu hóa",
+   "sync_group": "g-toiuu"
+  },
+  {
+   "code": "PHY1101",
+   "credits": 4,
+   "faculty_id": "vat-ly",
+   "id": "vl1",
+   "name": "Vật lý đại cương 1",
+   "sync_group": "g-vldc1"
+  },
+  {
+   "code": "PHY1102",
+   "credits": 4,
+   "faculty_id": "vat-ly",
+   "id": "vl2",
+   "name": "Vật lý đại cương 2",
+   "sync_group": "g-vldc2"
+  },
+  {
+   "code": "CC-VSTEP",
+   "credits": 0,
+   "faculty_id": "ngoai-ngu",
+   "id": "vstep",
+   "name": "VSTEP",
+   "sync_group": null
+  },
+  {
+   "code": "MAT1101",
+   "credits": 3,
+   "faculty_id": "toan-co-tin",
+   "id": "xstk",
+   "name": "Xác suất thống kê",
+   "sync_group": "g-xstk"
+  }
+ ],
+ "faculties": [
+  {
+   "id": "chung",
+   "name": "Khối kiến thức chung",
+   "section": "khoa",
+   "short_name": "Chung",
+   "sort_order": 0
+  },
+  {
+   "id": "dia-chat",
+   "name": "Địa chất",
+   "section": "khoa",
+   "short_name": "Địa chất",
+   "sort_order": 6
+  },
+  {
+   "id": "dia-li",
+   "name": "Địa lí",
+   "section": "khoa",
+   "short_name": "Địa lí",
+   "sort_order": 5
+  },
+  {
+   "id": "hoa-hoc",
+   "name": "Hóa học",
+   "section": "khoa",
+   "short_name": "Hóa học",
+   "sort_order": 3
+  },
+  {
+   "id": "kttv-hd",
+   "name": "Khí tượng, Thủy văn và Hải dương học",
+   "section": "khoa",
+   "short_name": "KT - TV - HĐ",
+   "sort_order": 8
+  },
+  {
+   "id": "moi-truong",
+   "name": "Môi trường",
+   "section": "khoa",
+   "short_name": "Môi trường",
+   "sort_order": 7
+  },
+  {
+   "id": "ngoai-ngu",
+   "name": "Ngoại ngữ",
+   "section": "khac",
+   "short_name": "Ngoại ngữ",
+   "sort_order": 100
+  },
+  {
+   "id": "sinh-hoc",
+   "name": "Sinh học",
+   "section": "khoa",
+   "short_name": "Sinh học",
+   "sort_order": 4
+  },
+  {
+   "id": "toan-co-tin",
+   "name": "Toán - Cơ - Tin học",
+   "section": "khoa",
+   "short_name": "Toán - Cơ - Tin",
+   "sort_order": 1
+  },
+  {
+   "id": "vat-ly",
+   "name": "Vật lí",
+   "section": "khoa",
+   "short_name": "Vật lí",
+   "sort_order": 2
+  }
+ ],
+ "fingerprint": "69ecc35bb7f29472ca63031cdd3b311e",
+ "majors": [
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "CNHH",
+   "name": "Công nghệ kỹ thuật hóa học",
+   "sort_order": 7
+  },
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "CNHH_CLC",
+   "name": "Công nghệ kỹ thuật hóa học (CLC)",
+   "sort_order": 8
+  },
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "HD",
+   "name": "Hóa dược",
+   "sort_order": 9
+  },
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "HH",
+   "name": "Hóa học",
+   "sort_order": 6
+  },
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "HHTN",
+   "name": "Hóa học (Tài năng)",
+   "sort_order": 10
+  },
+  {
+   "faculty_id": "hoa-hoc",
+   "id": "HHTT",
+   "name": "Hóa học (Tiên tiến)",
+   "sort_order": 11
+  },
+  {
+   "faculty_id": "toan-co-tin",
+   "id": "KHDL",
+   "name": "Khoa học dữ liệu",
+   "sort_order": 5
+  },
+  {
+   "faculty_id": "toan-co-tin",
+   "id": "KHMT",
+   "name": "Khoa học máy tính",
+   "sort_order": 4
+  },
+  {
+   "faculty_id": "toan-co-tin",
+   "id": "TH",
+   "name": "Toán học",
+   "sort_order": 1
+  },
+  {
+   "faculty_id": "toan-co-tin",
+   "id": "THTN",
+   "name": "Toán học Tài năng",
+   "sort_order": 2
+  },
+  {
+   "faculty_id": "toan-co-tin",
+   "id": "TT",
+   "name": "Toán Tin",
+   "sort_order": 3
+  },
+  {
+   "faculty_id": "chung",
+   "id": "chung",
+   "name": "Khối kiến thức chung",
+   "sort_order": 0
+  }
+ ],
+ "migrations": [
+  "local_001_schema.sql",
+  "local_002_seed.sql",
+  "local_003_update_faculties.sql",
+  "local_004_users.sql",
+  "local_005_update_toan_co_tin_courses.sql",
+  "local_006_document_filename.sql",
+  "local_007_all_curriculum_courses.sql",
+  "local_008_document_ocr_labels.sql",
+  "local_009_document_ocr_dual_layer.sql",
+  "local_010_document_ocr_student_track.sql",
+  "local_011_course_sync_groups.sql",
+  "local_012_course_sync_groups_expand.sql",
+  "local_013_content_hash_and_numbers.sql",
+  "local_014_multi_doc_types.sql",
+  "local_015_document_metadata.sql",
+  "local_016_document_groups.sql",
+  "local_017_document_groups_source_kind.sql",
+  "local_018_documents_slides_doctype.sql",
+  "local_019_document_groups_note_doctype.sql",
+  "local_020_users_alias.sql",
+  "local_021_course_sync_group_python.sql",
+  "local_022_document_groups_autofill.sql",
+  "local_023_autofill_feedback.sql",
+  "local_024_documents_soft_delete.sql",
+  "local_025_ngoai_ngu_faculty.sql",
+  "local_026_users_password.sql",
+  "local_027_users_email_verification.sql",
+  "local_028_course_majors.sql",
+  "local_029_document_content_ocr.sql",
+  "local_030_rag_chunks.sql",
+  "local_031_document_block_reviews.sql",
+  "local_032_block_type_and_inserts.sql",
+  "local_033_bai_boundaries.sql",
+  "local_034_bai_dropped.sql",
+  "local_035_block_manual_crop.sql",
+  "local_036_ocr_text_aspect.sql",
+  "local_037_chat_answers.sql",
+  "local_038_chat_rewrite.sql",
+  "local_039_chat_slots.sql",
+  "local_040_chat_finish_reason.sql",
+  "local_041_chat_budget.sql",
+  "local_042_chat_feedback.sql",
+  "local_043_chat_conversations.sql",
+  "local_044_chat_context_chunks.sql",
+  "local_045_chat_provenance.sql",
+  "local_046_chat_cite_map.sql",
+  "local_047_chat_retrieve_gate.sql",
+  "local_048_ocr_processing_status.sql",
+  "local_049_exam_duplicate_signal.sql",
+  "local_050_embed_processing_status.sql",
+  "local_051_embed_claimed_at.sql",
+  "local_052_chunk_embedded_at.sql",
+  "local_053_bai_boundary_continuation.sql",
+  "local_054_exam_school_signal.sql",
+  "local_055_document_approval_status.sql",
+  "local_056_contribution_reward.sql",
+  "local_057_document_votes.sql",
+  "local_058_users_password_reset.sql",
+  "local_059_documents_feed_index.sql",
+  "local_060_feed_search.sql",
+  "local_061_document_vote_seed.sql",
+  "local_062_reward_revoke.sql",
+  "local_063_document_unapproved_mark.sql",
+  "local_064_reward_admin_decision.sql",
+  "local_065_duplicate_admin_decision.sql",
+  "local_066_duplicate_cluster.sql",
+  "local_067_document_ocr_admin_metadata.sql",
+  "local_068_document_appeals.sql",
+  "local_069_ai_usage.sql",
+  "local_070_reward_debt_repayments.sql",
+  "local_071_embed_requested_at.sql",
+  "local_072_link_url_key.sql",
+  "local_073_chat_conversation_pin.sql",
+  "local_077_hoa_hoc_courses.sql",
+  "local_078_course_faculties.sql",
+  "local_079_document_faculty_pool.sql"
+ ],
+ "source_sha": "2e995d00769d3fc3ac839355651337ccab640e0c"
+}

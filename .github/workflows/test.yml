@@ -1,0 +1,69 @@
+# CI chỉ chạy làn HERMETIC (`src/backend/tests/`).
+#
+# Làn `eval` (src/backend/evals/) CỐ Ý không chạy ở đây: nó cần corpus thật — 455 chunk kèm
+# embedding, uploads/, ZIP MinerU — mà runner thì trắng trơn. Muốn chạy được sẽ phải commit một
+# bản dump DB vào repo, cái giá không đáng. Eval chạy ở máy dev, nơi có dữ liệu thật.
+#
+# Không cần secret nào: docker-compose.test.yml tự chứa hằng số dùng thử, và GEMINI_API_KEY để
+# rỗng nên không có đường nào gọi API mất tiền.
+
+name: test
+
+# Repo này PUBLIC ⇒ phút chạy trên runner chuẩn của GitHub là miễn phí. Các bộ lọc `paths` dưới đây chỉ để
+# khỏi dựng image và chạy lại test khi thay đổi không đụng tới backend.
+#
+# ⚠ GitHub Actions KHÔNG hỗ trợ YAML anchor (&x / *x) — danh sách `paths` buộc phải chép hai lần.
+#   Sửa một bên thì nhớ sửa bên kia.
+on:
+  # CHỈ `main`. Trước đây có thêm `chatbot`: khi đang mở PR chatbot→main thì `pull_request` bên
+  # dưới bắt cùng một commit, thành ra mỗi cú push sinh HAI run cho đúng một commit.
+  push:
+    branches: [main]
+    paths:
+      - 'src/backend/**'
+      # evals/ nằm ngoài `testpaths` của pytest (xem pytest.ini) nên không test nào đụng tới nó.
+      # Không loại ra thì mỗi lần chốt baseline lại dựng nguyên image chỉ vì vectors.json 245 KB.
+      - '!src/backend/evals/**'
+      - 'src/db/**'                      # Dockerfile pgvector — phần build lâu nhất
+      - 'docker-compose.test.yml'
+      - '.github/workflows/test.yml'
+
+  # Cổng chặn TRƯỚC khi merge. Không có nhánh này thì chỉ biết hỏng sau khi đã vào main.
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/backend/**'
+      - '!src/backend/evals/**'
+      - 'src/db/**'
+      - 'docker-compose.test.yml'
+      - '.github/workflows/test.yml'
+
+  workflow_dispatch:
+
+# Push dồn dập vào cùng một ref: huỷ run cũ, khỏi chờ kết quả của một commit đã lỗi thời.
+# Khoá theo ref nên run của `main` và run của PR không huỷ lẫn nhau.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # KHÔNG có bước setup-buildx (đã gỡ): compose v2 trên runner vốn đã chạy BuildKit, còn buildx
+      # trần thì KHÔNG cache gì qua các lần chạy — muốn cache thật phải khai cache-to/cache-from
+      # type=gha, mà đi qua `docker compose build` thì phải vòng qua bake. Để dành: đo thời lượng
+      # thật của một run trước, rồi mới quyết có đáng thêm độ phức tạp đó không.
+      - name: Dựng image test
+        run: docker compose -f docker-compose.test.yml build
+
+      - name: Chạy pytest
+        run: docker compose -f docker-compose.test.yml run --rm test
+
+      - name: Dọn
+        if: always()
+        run: docker compose -f docker-compose.test.yml down -v

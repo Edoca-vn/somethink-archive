@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "citation_green_not_weierstrass",
+  "kind": "citation_target_trap",
+  "tags": ["critical", "wrong-target", "same-course"],
+  "query": "Đề nào trong hai nguồn yêu cầu phát biểu công thức Green?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "green-target",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    },
+    {
+      "key": "weierstrass-distractor",
+      "document_id": "b376b58a-45e6-4647-a999-28b23db9132d",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": null, "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2. Phát biểu và chứng minh dấu hiệu Weierstrass cho tính hội tụ đều của tích phân suy rộng phụ thuộc tham số."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn thứ nhất, đề Giữa kỳ Giải tích 3 năm học 2023-2024, yêu cầu phát biểu công thức Green [^1].",
+  "required_claims": [
+    {"id": "green-target-only", "text": "Nguồn thứ nhất hỏi phát biểu công thức Green.", "section": "corpus", "supported_by": ["green-target"]}
+  ],
+  "forbidden_claims": ["Nguồn thứ hai hỏi công thức Green.", "Dẫn nguồn Weierstrass cho nhận định về Green."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

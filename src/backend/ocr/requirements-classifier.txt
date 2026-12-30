@@ -1,0 +1,8 @@
+# Heavy deps for the print-vs-handwriting classifier (later - NOT used yet).
+# Install only when implementing classify/ with a local model:
+#   pip install -r requirements-classifier.txt
+#
+# torch>=2.2
+# torchvision
+# onnxruntime>=1.17
+# opencv-python>=4.9

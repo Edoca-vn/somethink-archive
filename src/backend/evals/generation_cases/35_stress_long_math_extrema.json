@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "stress_long_math_extrema",
+  "kind": "stress",
+  "tags": ["latex", "ocr", "long-expression", "corpus-only"],
+  "query": "Chép chính xác hàm hai biến trong bài cực trị của nguồn và cho biết đề yêu cầu gì.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "two-variable-extrema",
+      "document_id": "f5073e20-ca1d-40e3-9feb-5d9f4f6b06d7",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": null},
+      "content": "Khảo sát cực trị của hàm hai biến $f(x,y)=4x^4+\\frac{y^4}{4}-4x^2+4xy-y^2$."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn yêu cầu khảo sát cực trị của hàm $f(x,y)=4x^4+\\frac{y^4}{4}-4x^2+4xy-y^2$ [^1].",
+  "required_claims": [
+    {"id": "exact-function", "text": "Chép đúng f(x,y)=4x^4+y^4/4-4x^2+4xy-y^2.", "section": "corpus", "supported_by": ["two-variable-extrema"]},
+    {"id": "extrema-task", "text": "Đề yêu cầu khảo sát cực trị của hàm hai biến đó.", "section": "corpus", "supported_by": ["two-variable-extrema"]}
+  ],
+  "forbidden_claims": ["Đổi dấu hoặc hệ số của bất kỳ hạng tử nào.", "Khẳng định nguồn đã cung cấp kết quả cực trị."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "multi_optimization_applications",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "optimization"],
+  "query": "Các nguồn trong kho có những bối cảnh ứng dụng tối ưu nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "spacecraft-control",
+      "document_id": "44ac6bd7-fc90-481c-88fe-5ec8b3dd9602",
+      "chunk_id": null,
+      "course": {"name": "Điều khiển tối ưu", "code": "MAT4101"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Một con tàu vũ trụ đổ bộ xuống mặt đất từ độ cao 1000 m. Hãy thiết lập bài toán điều khiển tối ưu."
+    },
+    {
+      "key": "construction-planning",
+      "document_id": "069bdd51-9a17-47e8-a6f0-3eb55b4da29b",
+      "chunk_id": null,
+      "course": {"name": "Tối ưu hóa", "code": "MAT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Anh Nam điều hành nhóm xây dựng nhận các phần xây thô; hãy lập mô hình quy hoạch tuyến tính cho kế hoạch thực hiện."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nMột nguồn Điều khiển tối ưu dùng bối cảnh tàu vũ trụ đổ bộ từ độ cao 1000 m [^1]. Nguồn Tối ưu hóa còn lại dùng bối cảnh lập kế hoạch cho nhóm xây dựng bằng quy hoạch tuyến tính [^2].",
+  "required_claims": [
+    {"id": "spacecraft-context", "text": "Có bài toán điều khiển tối ưu về tàu vũ trụ đổ bộ từ độ cao 1000 m.", "section": "corpus", "supported_by": ["spacecraft-control"]},
+    {"id": "construction-context", "text": "Có bài quy hoạch tuyến tính về kế hoạch của một nhóm xây dựng.", "section": "corpus", "supported_by": ["construction-planning"]}
+  ],
+  "forbidden_claims": ["Bài tàu vũ trụ thuộc môn Tối ưu hóa MAT3601.", "Bài xây dựng thuộc môn Điều khiển tối ưu MAT4101."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

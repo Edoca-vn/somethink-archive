@@ -1,0 +1,34 @@
+{
+  "run": "paddle_formula",
+  "source": "PaddleOCR PP-FormulaNet_plus-M đọc ảnh cắt crops/ của các block equation",
+  "description": "Nhận dạng công thức của PaddleOCR, chưa train lại, chạy trên ảnh cắt của từng block.",
+  "scope": "equation",
+  "model": "PP-FormulaNet_plus-M",
+  "device": "cpu",
+  "pipeline": {
+    "use_layout_detection": false,
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false
+  },
+  "packages": {
+    "paddleocr": "3.7.0",
+    "paddlepaddle": "3.3.1",
+    "paddlex": "3.7.2"
+  },
+  "build": {
+    "version": "v1",
+    "commit": "43f9bc5ac9caae1cb74a23f80ff6a067c8497d37",
+    "gold_sha256": "96ebb4752fbf79bfb85ebb31433594046716d8379e1887824a8855d5becac123"
+  },
+  "code": {
+    "commit": "87d4156cd0d94a0b94b016baaf5cd2b312ab6ef7",
+    "dirty": false
+  },
+  "adapter": {
+    "commit": "fa9c54a1f1a727b5d4bba422865a553f0d0c6de7",
+    "dirty": false
+  },
+  "blocks": 29,
+  "box_changed_blocks": 4,
+  "empty_blocks": []
+}

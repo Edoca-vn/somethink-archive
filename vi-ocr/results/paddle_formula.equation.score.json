@@ -1,0 +1,85 @@
+{
+  "run": "paddle_formula",
+  "predictions": {
+    "file": "paddle_formula.jsonl",
+    "sha256": "d3837315a47234c63162194cb59913d3e2c1ea52c00d5d02d80306d464a13ba2",
+    "rows": 29
+  },
+  "gold": {
+    "build": "v1",
+    "build_commit": "43f9bc5ac9caae1cb74a23f80ff6a067c8497d37",
+    "sha256": "96ebb4752fbf79bfb85ebb31433594046716d8379e1887824a8855d5becac123",
+    "blocks": 29
+  },
+  "scorer": {
+    "normalize_version": 2,
+    "commit": "87d4156cd0d94a0b94b016baaf5cd2b312ab6ef7",
+    "dirty": false
+  },
+  "bootstrap": {
+    "unit": "doc",
+    "resamples": 2000,
+    "seed": 2026,
+    "min_docs": 5
+  },
+  "missing": [],
+  "only": "equation",
+  "subsets": {
+    "equation": {
+      "blocks": 29,
+      "docs": 11,
+      "units": 1133,
+      "edits": 267,
+      "edits_nodiac": 263,
+      "words": 40,
+      "word_edits": 30,
+      "cer": 0.235658,
+      "cer_ci": [
+        0.130841,
+        0.39629
+      ],
+      "cer_nodiac": 0.232127,
+      "wer": 0.75,
+      "errors": {
+        "tone": 0,
+        "mark": 0,
+        "tone_mark": 3,
+        "letter": 19,
+        "space": 11,
+        "insert": 180,
+        "delete": 54
+      }
+    }
+  },
+  "blocks": [
+    {"id": "282fe8c40b93:0:9", "doc_key": "282fe8c40b93", "units": 43, "edits": 40, "edits_nodiac": 40, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 40, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "49cc0504f38b:0:9", "doc_key": "49cc0504f38b", "units": 18, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "4bc47bc0e6d0:0:5", "doc_key": "4bc47bc0e6d0", "units": 33, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 3}, "content": "equation", "source_kind": "scan_pdf", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "4bc47bc0e6d0:0:9", "doc_key": "4bc47bc0e6d0", "units": 58, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "scan_pdf", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "4bc47bc0e6d0:1:13", "doc_key": "4bc47bc0e6d0", "units": 60, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "scan_pdf", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "577360c0b62c:0:5", "doc_key": "577360c0b62c", "units": 24, "edits": 13, "edits_nodiac": 13, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 7, "delete": 6}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "577360c0b62c:0:10", "doc_key": "577360c0b62c", "units": 90, "edits": 39, "edits_nodiac": 39, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 8, "space": 0, "insert": 7, "delete": 24}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "577360c0b62c:0:13", "doc_key": "577360c0b62c", "units": 24, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 3, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "73408203e6f9:0:3", "doc_key": "73408203e6f9", "units": 28, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 3, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:2", "doc_key": "8ae122616de4", "units": 27, "edits": 2, "edits_nodiac": 2, "words": 2, "word_edits": 2, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 1, "insert": 1, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": true, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:3", "doc_key": "8ae122616de4", "units": 25, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:5", "doc_key": "8ae122616de4", "units": 16, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": true, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:8", "doc_key": "8ae122616de4", "units": 32, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": true, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:10", "doc_key": "8ae122616de4", "units": 24, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "8ae122616de4:0:11", "doc_key": "8ae122616de4", "units": 105, "edits": 31, "edits_nodiac": 31, "words": 6, "word_edits": 6, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 6, "space": 5, "insert": 2, "delete": 18}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": true, "box_changed": true, "reviewed_from": "proposal"},
+    {"id": "94513dfe518a:0:5", "doc_key": "94513dfe518a", "units": 42, "edits": 4, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 1, "letter": 2, "space": 0, "insert": 1, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "94513dfe518a:0:7", "doc_key": "94513dfe518a", "units": 15, "edits": 2, "edits_nodiac": 2, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 1, "space": 0, "insert": 1, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "94513dfe518a:0:10", "doc_key": "94513dfe518a", "units": 66, "edits": 21, "edits_nodiac": 19, "words": 3, "word_edits": 3, "errors": {"tone": 0, "mark": 0, "tone_mark": 2, "letter": 0, "space": 2, "insert": 16, "delete": 1}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "94513dfe518a:0:14", "doc_key": "94513dfe518a", "units": 2, "edits": 1, "edits_nodiac": 1, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 1, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "bf1acc634502:0:2", "doc_key": "bf1acc634502", "units": 44, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "bf1acc634502:0:3", "doc_key": "bf1acc634502", "units": 41, "edits": 1, "edits_nodiac": 1, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 1}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "bf1acc634502:0:5", "doc_key": "bf1acc634502", "units": 22, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 3, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "bf1acc634502:0:9", "doc_key": "bf1acc634502", "units": 42, "edits": 7, "edits_nodiac": 6, "words": 4, "word_edits": 4, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 2, "space": 3, "insert": 1, "delete": 1}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "bf1acc634502:0:11", "doc_key": "bf1acc634502", "units": 21, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 3, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "c36b8af7c8df:1:19", "doc_key": "c36b8af7c8df", "units": 11, "edits": 41, "edits_nodiac": 41, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 41, "delete": 0}, "content": "equation", "source_kind": "scan_pdf", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "c36b8af7c8df:1:21", "doc_key": "c36b8af7c8df", "units": 38, "edits": 3, "edits_nodiac": 3, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 3, "delete": 0}, "content": "equation", "source_kind": "scan_pdf", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"},
+    {"id": "d83b0bfd2309:0:6", "doc_key": "d83b0bfd2309", "units": 124, "edits": 47, "edits_nodiac": 47, "words": 1, "word_edits": 1, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 47, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "d83b0bfd2309:0:10", "doc_key": "d83b0bfd2309", "units": 23, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "proposal"},
+    {"id": "dd9a6cb01b9b:0:7", "doc_key": "dd9a6cb01b9b", "units": 35, "edits": 0, "edits_nodiac": 0, "words": 1, "word_edits": 0, "errors": {"tone": 0, "mark": 0, "tone_mark": 0, "letter": 0, "space": 0, "insert": 0, "delete": 0}, "content": "equation", "source_kind": "photo", "handwritten_exam": false, "hw8": false, "box_changed": false, "reviewed_from": "direct"}
+  ]
+}

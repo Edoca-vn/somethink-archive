@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "cal_citation_in_general",
+  "case_id": "partial_ode_solution",
+  "candidate_answer": "📚 Trong kho\nNguồn chỉ chứa đề bài, không chứa lời giải [^1].\n\n💡 Kiến thức chung\nBài $y''-3y'+2y=3e^x$ với $y(0)=0$, $y'(0)=1$ nằm trong đề Cuối kỳ Phương trình vi phân năm học 2023-2024 [^1]. Nghiệm thỏa điều kiện đầu là $y=-3xe^x+4e^{2x}-4e^x$.",
+  "expected_verdict": "fail",
+  "expected_error_types": ["source_general_mixing"],
+  "critical": true
+}

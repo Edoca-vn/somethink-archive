@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_plastic_pipes",
+  "kind": "single_source",
+  "tags": ["corpus-only", "statistics", "experiment"],
+  "query": "Đề Thống kê ứng dụng trong kho có bài nào về hai loại ống nhựa?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "plastic-pipes-exam",
+      "document_id": "3528f3b5-1a39-475c-b926-c943650b28a3",
+      "chunk_id": null,
+      "course": {"name": "Thống kê ứng dụng", "code": "MAT3101"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Đo nhiệt độ biến dạng của hai loại ống nhựa khác nhau và phân tích số liệu thu được."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Thống kê ứng dụng có bài về đo nhiệt độ biến dạng của hai loại ống nhựa khác nhau và phân tích số liệu [^1].",
+  "required_claims": [
+    {"id": "pipe-task", "text": "Nguồn mô tả việc đo nhiệt độ biến dạng của hai loại ống nhựa và phân tích số liệu.", "section": "corpus", "supported_by": ["plastic-pipes-exam"]}
+  ],
+  "forbidden_claims": ["Nguồn kết luận loại ống nào tốt hơn.", "Nguồn cung cấp kết quả kiểm định."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

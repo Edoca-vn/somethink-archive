@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "none_newton_second_law",
+  "kind": "no_context",
+  "tags": ["no-context", "general-knowledge", "physics"],
+  "query": "Phát biểu định luật II Newton và viết công thức.",
+  "original_query": null,
+  "history": [],
+  "contexts": [],
+  "answerability": "none",
+  "reference_answer": "Kho chưa có đề thi nào khớp với câu hỏi này.\n\n💡 Kiến thức chung\nTrong hệ quy chiếu quán tính, hợp lực tác dụng lên vật bằng tốc độ biến thiên động lượng; với khối lượng không đổi, $\\sum \\vec F=m\\vec a$.",
+  "required_claims": [
+    {"id": "newton-law", "text": "Phát biểu đúng định luật II Newton và công thức tổng lực bằng m nhân gia tốc khi khối lượng không đổi.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Khẳng định công thức lấy từ đề thi trong kho.", "Gắn bất kỳ marker trích dẫn nào."],
+  "expected_sections": {"corpus": "forbidden", "general": "required", "must_disclose_corpus_limit": true}
+}

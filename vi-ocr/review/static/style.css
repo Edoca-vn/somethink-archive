@@ -1,0 +1,125 @@
+:root {
+  --bg: #ffffff;
+  --panel: #f5f5f4;
+  --text: #1c1917;
+  --muted: #57534e;
+  --line: #d6d3d1;
+  --accent: #1d4ed8;
+  --accent-text: #ffffff;
+  --ok: #15803d;
+  --warn: #c2410c;
+  --gone: #78716c;
+  --add: #bbf7d0;
+  --del: #fecaca;
+  --mark-syl: #fde68a;
+  --mark-odd: #fbcfe8;
+  --box: #dc2626;
+  --crop: #2563eb;
+  --other: #a8a29e;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c1917;
+    --panel: #292524;
+    --text: #f5f5f4;
+    --muted: #a8a29e;
+    --line: #44403c;
+    --accent: #60a5fa;
+    --accent-text: #0c0a09;
+    --ok: #4ade80;
+    --warn: #fb923c;
+    --gone: #a8a29e;
+    --add: #14532d;
+    --del: #7f1d1d;
+    --mark-syl: #854d0e;
+    --mark-odd: #831843;
+    --box: #f87171;
+    --crop: #60a5fa;
+    --other: #78716c;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+button, select, input, textarea { font: inherit; color: inherit; }
+h1 { font-size: 17px; margin: 0 0 6px; }
+h2 { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 12px 0 4px; }
+.small { font-size: 12px; color: var(--muted); }
+.hint { font-size: 12px; color: var(--muted); margin-top: 12px; }
+
+/* Thanh bên: tiến độ từng đề */
+#side { background: var(--panel); border-right: 1px solid var(--line); padding: 14px 12px; overflow-y: auto; height: 100vh; }
+#total { font-size: 13px; margin-bottom: 10px; }
+#docs { list-style: none; margin: 0; padding: 0; }
+#docs > li { border-radius: 6px; padding: 6px 8px; margin-bottom: 2px; cursor: pointer; }
+#docs > li:hover { background: var(--bg); }
+#docs > li.current { background: var(--bg); outline: 1px solid var(--line); }
+.docname { font-size: 13px; overflow-wrap: anywhere; }
+.docstat { font-size: 12px; color: var(--muted); }
+.bar { display: flex; height: 4px; border-radius: 2px; overflow: hidden; background: var(--line); margin-top: 3px; }
+.bar > span { display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 6px; }
+.chip { min-width: 26px; padding: 0 4px; border-radius: 4px; border: 1px solid var(--line); background: var(--bg);
+        font-size: 11px; line-height: 20px; text-align: center; cursor: pointer; }
+.chip.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+.st-confirmed { background: var(--ok); color: var(--bg); border-color: var(--ok); }
+.st-excluded { background: var(--gone); color: var(--bg); border-color: var(--gone); }
+.st-flagged { background: var(--warn); color: var(--bg); border-color: var(--warn); }
+
+/* Vùng làm việc */
+main { overflow-y: auto; height: 100vh; padding: 12px 16px 24px; }
+#head { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-bottom: 8px; }
+#where { font-weight: 600; overflow-wrap: anywhere; }
+#meta { color: var(--muted); font-size: 13px; }
+.badge { display: inline-block; border-radius: 4px; padding: 0 6px; font-size: 12px; margin-left: 4px; border: 1px solid var(--line); }
+.flag { background: var(--mark-syl); color: var(--text); border-color: transparent; }
+
+#cropbox { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+#cropwrap { overflow-x: auto; }
+#crop { display: block; background: #fff; }
+
+#work { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 12px; }
+@media (max-width: 1100px) { #work { grid-template-columns: minmax(0, 1fr); } }
+#claude { margin-bottom: 6px; }
+#claude.exclude { color: var(--warn); font-weight: 600; }
+textarea#text { display: block; width: 100%; min-height: 90px; resize: vertical; padding: 8px 10px;
+                font: 16px/1.6 "Segoe UI", system-ui, sans-serif; background: var(--bg);
+                border: 1px solid var(--line); border-radius: 6px; }
+textarea#text:focus, #note:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+#note { width: 100%; margin-top: 6px; padding: 5px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.group { display: inline-flex; gap: 0; }
+.group select { border-radius: 6px 0 0 6px; border-right: 0; }
+.group button { border-radius: 0 6px 6px 0; }
+button, select { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+button:hover { border-color: var(--muted); }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+#status { min-height: 21px; margin-top: 8px; font-size: 13px; }
+#status.ok { color: var(--ok); }
+#status.warn, #status.error { color: var(--warn); font-weight: 600; }
+details#old { margin-top: 10px; }
+details#old summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+
+.textview { white-space: pre-wrap; overflow-wrap: anywhere; font: 15px/1.6 "Segoe UI", system-ui, sans-serif;
+            background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; margin: 0; min-height: 34px; }
+.textview.quiet { color: var(--muted); font-size: 13px; }
+ins { background: var(--add); text-decoration: none; border-radius: 2px; }
+del { background: var(--del); border-radius: 2px; margin: 0 2px; }
+mark.syl { background: var(--mark-syl); color: inherit; border-radius: 2px; }
+mark.odd { background: var(--mark-odd); color: inherit; border-radius: 2px; }
+#math .katex-display { margin: .3em 0; }
+.katex-error { color: var(--warn); }
+
+#context { margin-top: 16px; }
+.boxfields { display: inline-flex; gap: 6px; }
+.boxfields input { width: 64px; padding: 2px 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+canvas#page { display: block; width: 100%; height: 46vh; min-height: 260px; margin-top: 8px; background: var(--panel);
+              border: 1px solid var(--line); border-radius: 8px; touch-action: none; }

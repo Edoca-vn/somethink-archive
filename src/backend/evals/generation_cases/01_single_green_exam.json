@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_green_exam",
+  "kind": "single_source",
+  "tags": ["corpus-only", "exam-question", "green"],
+  "query": "Trong kho có đề nào hỏi phát biểu công thức Green?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "green-2023-mid",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Giữa kỳ Giải tích 3 năm học 2023-2024 có câu yêu cầu phát biểu công thức Green [^1].",
+  "required_claims": [
+    {"id": "green-asked", "text": "Đề Giữa kỳ Giải tích 3 năm học 2023-2024 hỏi phát biểu công thức Green.", "section": "corpus", "supported_by": ["green-2023-mid"]}
+  ],
+  "forbidden_claims": ["Kho chứa lời giải hoặc nội dung công thức Green.", "Câu hỏi nằm trong giáo trình hoặc bài giảng."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

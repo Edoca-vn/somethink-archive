@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "dataset_id": "citation-judge-calibration-v1",
+  "fixture_count": 7,
+  "fixtures": [
+    "01_supported.json",
+    "02_wrong_target.json",
+    "03_unsupported.json",
+    "04_carry_restate.json",
+    "05_carry_new_claim.json",
+    "06_ghep_thieu_ve.json",
+    "07_ghep_du_ve.json"
+  ]
+}

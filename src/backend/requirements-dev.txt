@@ -1,0 +1,7 @@
+# Phụ thuộc CHỈ dùng để chạy test — cố tình tách khỏi requirements.txt để image prod không dính pytest.
+# Cài qua stage `test` của Dockerfile; docker-compose.yml/prod.yml không chạm tới file này.
+#
+#   docker compose -f docker-compose.test.yml run --rm test
+#
+pytest>=8.3
+pytest-asyncio>=0.24

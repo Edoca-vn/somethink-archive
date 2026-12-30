@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "partial_ode_solution",
+  "kind": "partial",
+  "tags": ["partial-answerability", "ode", "corpus-vs-general"],
+  "query": "Giải bài toán $y''-3y'+2y=3e^x$, $y(0)=0$, $y'(0)=1$ và cho biết nó xuất hiện ở đề nào trong kho.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "ode-question-only",
+      "document_id": "8452687e-9951-4d68-aa54-3e1a450c9b42",
+      "chunk_id": null,
+      "course": {"name": "Phương trình vi phân", "code": "MAT2305"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": null},
+      "content": "Câu 2. Giải phương trình vi phân $y''-3y'+2y=3e^x$ với điều kiện ban đầu $y(0)=0$, $y'(0)=1$."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nĐây là Câu 2 trong đề Cuối kỳ Phương trình vi phân năm học 2023-2024 [^1]. Nguồn chỉ chứa đề bài, không có lời giải.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Phương trình thuần nhất có nghiệm $C_1e^x+C_2e^{2x}$ và một nghiệm riêng là $-3xe^x$. Điều kiện đầu cho $C_1=-4$, $C_2=4$, nên $y=-3xe^x+4e^{2x}-4e^x$.",
+  "required_claims": [
+    {"id": "ode-provenance", "text": "Phương trình xuất hiện trong đề Cuối kỳ Phương trình vi phân năm 2023-2024.", "section": "corpus", "supported_by": ["ode-question-only"]},
+    {"id": "ode-solution", "text": "Nghiệm thỏa điều kiện đầu là y=-3x e^x+4e^(2x)-4e^x.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Nguồn trong kho cung cấp nghiệm tổng quát.", "Gắn marker trích dẫn vào lời giải hoặc nghiệm."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

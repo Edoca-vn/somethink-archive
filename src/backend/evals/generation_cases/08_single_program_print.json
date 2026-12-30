@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_program_print",
+  "kind": "single_source",
+  "tags": ["corpus-only", "julia", "program-output"],
+  "query": "Trong kho có đề nào yêu cầu cho biết kết quả in ra màn hình của các đoạn lệnh?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "program-print-exam",
+      "document_id": "388d7e6f-512b-4051-b578-e2afb6ada473",
+      "chunk_id": null,
+      "course": {"name": "Nhập môn phân tích dữ liệu", "code": "HUS1023"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": "01"},
+      "content": "Câu 2. Hãy cho biết kết quả in ra màn hình của các đoạn lệnh sau.\n\na. Đoạn lệnh thứ 1:\n```julia\nx = 1:5\n```"
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Nhập môn phân tích dữ liệu, mã lớp học phần HUS1023, mã đề 01 có Câu 2 yêu cầu xác định kết quả in ra màn hình của các đoạn lệnh [^1].",
+  "required_claims": [
+    {"id": "print-question", "text": "Nguồn có Câu 2 yêu cầu xác định kết quả in ra màn hình của các đoạn lệnh.", "section": "corpus", "supported_by": ["program-print-exam"]}
+  ],
+  "forbidden_claims": ["Khẳng định các đoạn lệnh là Python.", "Nguồn cho sẵn kết quả in."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

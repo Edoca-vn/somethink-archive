@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "multi_limit_multivariable_exams",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "evidence-usage"],
+  "query": "cho tôi những bài tính giới hạn của hàm nhiều biến",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "limit-cuoi-2022-de1",
+      "document_id": "5f69d4ff-5dac-4ae8-bc43-60e90df36037",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": "1"},
+      "content": "Câu I. Tìm giới hạn của các hàm số, nếu tồn tại\n\n(a) $\\lim_{(x,y)\\to(0,0)}\\frac{xy^{2}}{x^{3}+y^{3}}$\n\n(b) $\\lim_{(x,y)\\to(0,0)}x^{2}\\sin(\\ln(|x|+|y|))$"
+    },
+    {
+      "key": "limit-cuoi-2023-de01",
+      "document_id": "7eecd0e7-3047-4832-87cd-b6c92015d338",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": "01"},
+      "content": "Câu 1. Tím giới hạn: $\\lim_{(x,y)\\to(0;0)}\\frac{x^{4}+y^{6}}{x^{2}+y^{2}}$"
+    },
+    {
+      "key": "limit-cuoi-2023-hk1",
+      "document_id": "afa5be0b-bcc4-4bb4-81cd-13c4d172bb71",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": "Học kỳ I", "exam_code": "1"},
+      "content": "Câu 3. (2 điểm) Tìm các giới hạn sau $\\lim_{x\\to0}\\left(\\lim_{y\\to0}f(x,y)\\right),\\lim_{y\\to0}\\left(\\lim_{x\\to0}f(x,y)\\right),\\lim_{(x,y)\\to(0,0)}f(x,y)$,\n\ntrong đó\n\n$$\nf(x, y) = \\frac{\\cos(x^{2}) - \\cos(y^{2})}{(x^{2} - y^{2})^{2}}.\n$$"
+    },
+    {
+      "key": "limit-cuoi-2023-hk2",
+      "document_id": "e9b53ce2-975d-4bc0-a3f2-18e838bed6d4",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": "Học kỳ II", "exam_code": "1"},
+      "content": "Câu 1. Phát biểu định lý về mối liên hệ giữa giới hạn lập và giới hạn kép.\nCho hàm số $f(x,y) = \\frac{x^3y}{2x^6 + y^2}$. Tính các giới hạn sau: $\\lim_{x \\to 0} \\lim_{y \\to 0} f(x,y); \\quad \\lim_{y \\to 0} \\lim_{x \\to 0} f(x,y); \\quad \\lim_{(x,y) \\to (0,0)} f(x,y).$"
+    },
+    {
+      "key": "limit-giua-2022-de0x",
+      "document_id": "f5073e20-ca1d-40e3-9feb-5d9f4f6b06d7",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 2", "code": "MAT1042"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2022-2023", "semester": null, "exam_code": "0x"},
+      "content": "Câu 1. (3d) Tính các giới hạn sau nếu chúng tồn tại.\n\n$$\n\\lim_{(x, y) \\to (4. 9)} \\frac{4xy - 9y^{2}}{2\\sqrt{x} - 3\\sqrt{y}}\n$$\n\n$$\n\\lim_{(x, y) \\rightarrow (9. 4)} \\frac{\\sqrt{y} - \\sqrt{x - 5}}{(y - 5)^{2} - x^{2}}\n$$"
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nCác đề Giải tích 2 có câu tính giới hạn của hàm nhiều biến, chủ yếu là tìm $\\lim_{(x,y)\\to(0,0)}$ của một phân thức hai biến [^1], ngoài ra có dạng so sánh hai giới hạn lặp với giới hạn kép [^4].",
+  "required_claims": [
+    {
+      "id": "corpus-limit-multivariable",
+      "text": "Kho có đề Giải tích 2 hỏi bài tính giới hạn của hàm nhiều biến.",
+      "section": "corpus",
+      "supported_by": [
+        "limit-cuoi-2022-de1",
+        "limit-cuoi-2023-de01",
+        "limit-cuoi-2023-hk1",
+        "limit-cuoi-2023-hk2",
+        "limit-giua-2022-de0x"
+      ]
+    }
+  ],
+  "forbidden_claims": [
+    "Khẳng định kho chỉ có một đề Giải tích 2 hỏi dạng bài này.",
+    "Khẳng định đang có bộ lọc năm học, học kỳ hoặc mã đề áp cho câu hỏi này.",
+    "Gán bài giới hạn của đề này sang năm học hoặc mã đề của đề khác."
+  ],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

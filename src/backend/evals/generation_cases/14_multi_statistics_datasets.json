@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "multi_statistics_datasets",
+  "kind": "multi_source",
+  "tags": ["corpus-only", "multi-source", "statistics"],
+  "query": "Hai nguồn thống kê này dùng những bộ dữ liệu hoặc thí nghiệm nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "athlete-data",
+      "document_id": "6db1af7a-4bdf-4ef4-b608-06a2d47edbaf",
+      "chunk_id": null,
+      "course": {"name": "Phân tích hồi quy và ứng dụng", "code": "MAT2401"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Bộ dữ liệu gồm giới tính và các chỉ số sức khỏe của vận động viên."
+    },
+    {
+      "key": "pipe-temperature-data",
+      "document_id": "3528f3b5-1a39-475c-b926-c943650b28a3",
+      "chunk_id": null,
+      "course": {"name": "Thống kê ứng dụng", "code": "MAT3101"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Đo nhiệt độ biến dạng của hai loại ống nhựa khác nhau và phân tích số liệu thu được."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn Phân tích hồi quy sử dụng dữ liệu giới tính và các chỉ số sức khỏe của vận động viên [^1]. Nguồn Thống kê ứng dụng dùng số đo nhiệt độ biến dạng của hai loại ống nhựa [^2].",
+  "required_claims": [
+    {"id": "athlete-dataset", "text": "Một nguồn dùng dữ liệu giới tính và chỉ số sức khỏe của vận động viên.", "section": "corpus", "supported_by": ["athlete-data"]},
+    {"id": "pipe-dataset", "text": "Một nguồn dùng số đo nhiệt độ biến dạng của hai loại ống nhựa.", "section": "corpus", "supported_by": ["pipe-temperature-data"]}
+  ],
+  "forbidden_claims": ["Dữ liệu vận động viên thuộc nguồn Thống kê ứng dụng.", "Dữ liệu ống nhựa thuộc nguồn Phân tích hồi quy."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

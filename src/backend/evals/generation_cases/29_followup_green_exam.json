@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "followup_green_exam",
+  "kind": "followup",
+  "tags": ["history", "rewritten-query", "green"],
+  "query": "Trong kho, công thức Green được hỏi trong đề nào?",
+  "original_query": "Nó thuộc đề nào?",
+  "history": [
+    {"role": "user", "content": "Trong kho có câu nào hỏi về công thức Green không?"},
+    {"role": "model", "content": "Có, kho có một câu yêu cầu phát biểu công thức Green."}
+  ],
+  "contexts": [
+    {
+      "key": "green-followup",
+      "document_id": "97973e61-a0b8-4a32-baa9-100c63d932df",
+      "chunk_id": null,
+      "course": {"name": "Giải tích 3", "code": "MAT1043"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": "2023-2024", "semester": "1", "exam_code": null},
+      "content": "Câu 1 (30 điểm).\na. Nêu công thức đổi biến tổng quát và đổi biến trong tọa độ cực của tích phân hai lớp.\nb. Định nghĩa phép tham số hóa đường cong.\nc. Phát biểu công thức Green."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nCâu đó thuộc đề Giữa kỳ Giải tích 3 năm học 2023-2024 [^1].",
+  "required_claims": [
+    {"id": "resolved-green", "text": "Đại từ 'nó' được hiểu là câu về công thức Green và câu này thuộc đề Giữa kỳ Giải tích 3 năm 2023-2024.", "section": "corpus", "supported_by": ["green-followup"]}
+  ],
+  "forbidden_claims": ["Trả lời về một chủ đề khác trong lịch sử.", "Bịa mã đề hoặc học kỳ."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

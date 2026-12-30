@@ -1,0 +1,9 @@
+# Chép thành config.toml (đã gitignore) rồi sửa nếu cần.
+
+# Hai file đầu vào là bản xuất của Somethink. Chúng bị gitignore nên chỉ nằm ở checkout chính,
+# worktree này không có: phải trỏ đường dẫn tuyệt đối về đó. Chỉ đọc, không bao giờ ghi.
+corpus_json = "F:/.my_work/somethink/corpus.json"
+mineru_zips_tgz = "F:/.my_work/somethink/mineru_zips.tgz"
+
+# Nơi ghi dữ liệu sinh ra (ảnh cắt, jsonl). Đường dẫn tương đối tính từ thư mục vi-ocr/.
+data_dir = "data"

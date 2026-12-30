@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_nested_while",
+  "kind": "single_source",
+  "tags": ["corpus-only", "algorithms", "complexity"],
+  "query": "Trong kho có đề nào hỏi độ phức tạp của vòng lặp while lồng nhau?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "nested-while-exam",
+      "document_id": "7ff97c45-f458-435d-ad84-a160314e412f",
+      "chunk_id": null,
+      "course": {"name": "Cấu trúc dữ liệu & Thuật toán", "code": "INT2210"},
+      "ocr": {"exam_type": "Giữa kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Xác định độ phức tạp của thuật toán có các vòng lặp while lồng nhau trong đoạn mã đã cho."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Giữa kỳ Cấu trúc dữ liệu & Thuật toán có câu yêu cầu xác định độ phức tạp của thuật toán chứa các vòng lặp while lồng nhau [^1].",
+  "required_claims": [
+    {"id": "complexity-question", "text": "Nguồn hỏi độ phức tạp của một thuật toán có vòng lặp while lồng nhau.", "section": "corpus", "supported_by": ["nested-while-exam"]}
+  ],
+  "forbidden_claims": ["Nguồn xác nhận độ phức tạp là O(n^2).", "Nguồn là giáo trình thuật toán."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

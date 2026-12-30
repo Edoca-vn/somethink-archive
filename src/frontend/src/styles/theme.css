@@ -1,0 +1,589 @@
+@custom-variant dark (&:is(.dark *));
+
+/* Tailwind v4 mặc định bọc :hover trong @media(hover:hover) để tránh hover "dính" trên cảm ứng.
+   Một số máy (laptop có màn cảm ứng, remote desktop...) báo sai hover:none nên hiệu ứng hover
+   bị tắt hoàn toàn dù đang dùng chuột thật. Ghi đè để hover luôn áp dụng theo :hover thường. */
+@custom-variant hover (&:hover);
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TOKEN CỦA APP — thêm 30/07/2026. Luật dùng: DESIGN.md.
+
+   Tóm lại: mọi token phía TRÊN là mặc định Figma Make và app KHÔNG dùng cái nào
+   (đo được: 0 class token trong app/ + admin/). Thứ app thật sự dùng là 561
+   literal Tailwind và 206 lần hardcode #0056b3. Khối này ĐẶT TÊN cho đúng những
+   giá trị đang dùng để code MỚI có một chỗ duy nhất tham chiếu.
+
+   Quy tắc:
+     • Code MỚI dùng token ở khối này, không thêm literal gray-*/#0056b3 nữa.
+     • Code CŨ để nguyên — không migrate đợt này (rủi ro hồi quy > giá trị).
+     • KHÔNG sửa token phía trên: pagination/resizable/avatar đang dùng chúng.
+   ───────────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Thương hiệu. #0056b3 là màu nhấn THẬT của app (206 lần), không phải --primary. */
+  --app-brand: #0056b3;
+  /* Trạng thái hover: code cũ chưa có tiền lệ (chỉ đổi qua lại chính #0056b3),
+     nên đây là giá trị MỚI — tối đi 12% để nhấn chuột có phản hồi thấy được. */
+  --app-brand-hover: color-mix(in oklab, var(--app-brand) 88%, black);
+  --app-brand-fg: #ffffff;
+  /* Ba bậc nhạt, thay cho kiểu nối chuỗi hex "#0056b3" + "15" đang rải trong code
+     (CourseCard.tsx). Code cũ dùng tới 5 độ alpha khác nhau (3/8/25/30/40%);
+     code mới chỉ dùng 3 bậc dưới đây. */
+  --app-brand-tint: #0056b308; /* nền tag, nhạt nhất */
+  --app-brand-surface: #0056b315; /* nền ô icon */
+  --app-brand-line: #0056b340; /* viền */
+
+  /* Chữ. Một họ xám duy nhất là `gray` của Tailwind (họ chủ đạo, ~700 lần).
+     `neutral-*` (~25 lần) và `slate-*` (3 lần) là dấu vết lẻ — code mới không dùng. */
+  --app-text: #374151; /* gray-700 — chữ thân bài (93 lần) */
+  --app-text-strong: #1f2937; /* gray-800 — tiêu đề */
+  --app-text-muted: #6b7280; /* gray-500 — chữ phụ. 4.83:1 trên trắng → ĐẠT WCAG AA */
+  /* ⚠ gray-400 = 2.54:1 trên trắng → KHÔNG ĐẠT AA (cần 4.5:1). Code cũ dùng 150 lần,
+     kể cả cho mã học phần là thứ phải đọc. Token này CHỈ dành cho chữ trang trí
+     (placeholder, icon mờ). Chữ cần đọc thì dùng --app-text-muted. */
+  --app-text-subtle: #9ca3af;
+
+  /* Nền và đường kẻ */
+  --app-surface: #ffffff;
+  --app-surface-subtle: #f9fafb; /* gray-50 (57 lần) */
+  --app-line: #e5e7eb; /* gray-200 (111 lần) — viền mặc định */
+  --app-line-soft: #f3f4f6; /* gray-100 */
+
+  /* Trạng thái. Code cũ viết mỗi màu bằng CẢ class lẫn hex thô cho cùng một giá trị
+     (#dc2626 = red-600, #16a34a = green-600...) — token gộp hai đường đó lại. */
+  --app-danger: #dc2626;
+  --app-danger-surface: #fef2f2;
+  --app-danger-line: #fecaca;
+  --app-ok: #16a34a;
+  --app-ok-surface: #f0fdf4;
+  --app-ok-line: #bbf7d0;
+  --app-warn: #b45309; /* amber-700 — đủ tương phản để đặt trên --app-warn-surface */
+  --app-warn-surface: #fffbeb;
+  --app-warn-line: #fde68a;
+
+  /* Lớp phủ modal. Code cũ dùng 5 độ mờ (30/40/50/60/70%) cho cùng một việc,
+     2 chỗ còn viết inline style rgba(). 0.4 là mức phổ biến nhất → làm mặc định. */
+  --app-scrim: rgb(0 0 0 / 0.4);
+  --app-scrim-strong: rgb(0 0 0 / 0.6); /* khi modal xếp lồng lên nhau */
+
+  /* Thang z-index. Dùng qua arbitrary value: class="z-[var(--z-modal)]".
+     🚨 Bậc 50 là của shadcn: ui/dialog.tsx và ui/alert-dialog.tsx hardcode z-50.
+     Modal của app hiện cũng đang z-50 ⇒ ai nổi trên ai phụ thuộc thứ tự DOM.
+     Vì vậy modal MỚI phải từ --z-modal (60) trở lên, đừng quay lại 50. */
+  --z-sticky: 10; /* header dính, thanh công cụ */
+  --z-dropdown: 30; /* menu, popover, gợi ý autocomplete */
+  --z-drawer: 40; /* panel trượt, sidebar off-canvas */
+  /* 50 — ĐÃ ĐẶT TRƯỚC cho shadcn dialog. Không dùng. */
+  --z-modal: 60;
+  --z-modal-nested: 70; /* hộp xác nhận nổi trên một modal khác */
+  --z-toast: 80;
+  --z-tooltip: 90;
+
+  /* fonts.css tải cả 4 weight 400/500/600/700 nhưng phía trên chỉ khai báo token cho
+     400 và 500 ⇒ 600/700 tải về rồi không dùng. Thêm 600 để có bậc phân cấp thứ ba. */
+  --font-weight-semibold: 600;
+}
+
+@theme inline {
+  --color-app-brand: var(--app-brand);
+  --color-app-brand-hover: var(--app-brand-hover);
+  --color-app-brand-fg: var(--app-brand-fg);
+  --color-app-brand-tint: var(--app-brand-tint);
+  --color-app-brand-surface: var(--app-brand-surface);
+  --color-app-brand-line: var(--app-brand-line);
+  --color-app-text: var(--app-text);
+  --color-app-text-strong: var(--app-text-strong);
+  --color-app-text-muted: var(--app-text-muted);
+  --color-app-text-subtle: var(--app-text-subtle);
+  --color-app-surface: var(--app-surface);
+  --color-app-surface-subtle: var(--app-surface-subtle);
+  --color-app-line: var(--app-line);
+  --color-app-line-soft: var(--app-line-soft);
+  --color-app-danger: var(--app-danger);
+  --color-app-danger-surface: var(--app-danger-surface);
+  --color-app-danger-line: var(--app-danger-line);
+  --color-app-ok: var(--app-ok);
+  --color-app-ok-surface: var(--app-ok-surface);
+  --color-app-ok-line: var(--app-ok-line);
+  --color-app-warn: var(--app-warn);
+  --color-app-warn-surface: var(--app-warn-surface);
+  --color-app-warn-line: var(--app-warn-line);
+  --color-app-scrim: var(--app-scrim);
+  --color-app-scrim-strong: var(--app-scrim-strong);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+/* ── Cầu vồng động ───────────────────────────────────────────────────────────
+   Hai chỗ dùng, và chúng cần những thứ KHÁC nhau:
+     · `.chu-cau-vong` — nhãn "Trợ giảng AI" ở nav header (SiteHeader.tsx, là LINK) và
+       trên header của chính /chat (ChatPage.tsx, chỉ là CHỮ). Gradient bị xén theo
+       glyph; riêng bản link có hover lắng về xanh — xem luật `a.chu-cau-vong:hover`.
+     · `.nen-cau-vong` — phần đã lấp của thanh hạn mức ở chân thanh bên
+       (chat/ConversationList.tsx). Là HÌNH KHỐI: không xén, và KHÔNG hover —
+       không ai bấm vào nó, cho nó phản ứng theo chuột là hứa một cú bấm không có.
+
+   Cố ý không đưa vào `@theme` để sinh utility — một trang trí dùng hai lần vẫn
+   chưa phải design-token, nâng nó lên là mời người sau rắc nó ra khắp nơi.
+
+   🚨 Vì sao oklch chứ không phải cầu vồng HSL cho nhanh: HSL cùng `L: 50%` cho
+   ra vàng chói và lam tối thui. Đo trên nền trắng, vàng thuần chỉ đạt tương phản
+   1,07:1 — tức là chữ BIẾN MẤT khoảng một giây mỗi vòng. oklch giữ độ sáng cảm
+   nhận cố định theo hue, nên tương phản gần như không dao động. Đo tại
+   L = 0.52 / C = 0.15 trên 72 chặng hue, nền trắng: thấp nhất 4,70:1, cao nhất
+   5,99:1 — mọi hue đều vượt ngưỡng AA 4,5:1. Đó là cận DƯỚI (tính bằng phép cắt
+   gamut thô); đo lại trên CSS ĐÃ BUILD, nơi Lightning CSS gamut-map theo CSS
+   Color 4 và trải gradient thành 23 chặng sRGB, khoảng thật là 5,18…6,00:1.
+   Đổi L hay C thì PHẢI đo lại, đừng chỉnh bằng mắt.
+
+   Tính chất "độ sáng đều theo hue" còn có công dụng thứ hai, đúng cho cả hai chỗ
+   dùng: thanh bar giữ nguyên một "sức nặng" suốt vòng chạy thay vì lúc dày lúc
+   mỏng. Nhưng NGƯỠNG tương phản của hai chỗ khác nhau nên hai bảng màu cũng khác
+   nhau — xem khối ngay dưới.
+
+   🚨 Đừng thay animation này bằng `filter: hue-rotate()` dù nó rẻ hơn (chạy trên
+   compositor thay vì repaint): hue-rotate là phép nhân ma trận trong sRGB, không
+   phải phép quay hue cảm nhận — nó phá đúng cái tính chất độ-sáng-không-đổi ở
+   trên và trả ta về thẳng ca 1,07:1.
+
+   Để ngoài mọi `@layer` là cố ý: CSS không-layer thắng mọi utility của Tailwind,
+   nên không ai vô tình đè `color` lên rồi làm gradient tắt ngóm mà không hiểu vì sao. */
+
+/* Hình dạng chuyển động thì chung; BẢNG MÀU thì không — xem khối dưới. */
+.chu-cau-vong,
+.nen-cau-vong {
+  background-size: 200% 100%;
+  background-position: 0 0;
+  animation: cau-vong-troi 6s linear infinite;
+}
+
+/* 🚨 Hai bảng màu, KHÔNG gộp được, và đây là lý do — đọc trước khi ai đó "dọn
+   trùng lặp" bằng cách kéo chúng về một dòng:
+
+     · Chữ nằm trên nền TRẮNG và là văn bản ⇒ ngưỡng AA là 4,5:1. Đo được trần
+       thực tế nằm quanh L = 0.52; nhích lên L = 0.60 là tụt xuống 3,33:1.
+     · Thanh bar nằm trên rãnh XÁM và là đồ hoạ ⇒ ngưỡng chỉ 3:1. Nhưng đo ra
+       mới thấy L = 0.52 cũng đã gần sát trần của ca này (3,79…4,84 so với
+       `bg-gray-200`), còn L = 0.68 thì rơi xuống 2,00…2,55.
+
+   Chọn L = 0.68 cho thanh bar là quyết định CÓ Ý THỨC đánh đổi ngưỡng 3:1, hợp lệ
+   vì con số phần trăm in bằng chữ ngay cạnh thanh: thanh là kênh dư thừa, không
+   phải kênh duy nhất mang thông tin. 🚨 Ai bỏ con số ấy đi thì phải kéo thanh về
+   L = 0.52, nếu không thì thông tin duy nhất của widget nằm trong một mảng màu
+   không đủ tương phản. Đổi rãnh sang xám đậm hơn KHÔNG cứu được — đo rồi: hai bên
+   hội tụ về nhau nên tỉ số còn tệ hơn.
+
+   🚨 Đừng gom hai gradient này vào biến (`--grad: linear-gradient(…)`) cho "gọn":
+   Lightning CSS chỉ trải được lớp dự phòng sRGB (23 chặng) khi nó nhìn thấy một
+   khai báo THẬT, không nhìn xuyên qua `var()` được. Mất lớp dự phòng thì với
+   `.nen-cau-vong` là thanh bar trống trơn, còn với `.chu-cau-vong` là CHỮ TÀNG
+   HÌNH — màu chữ vốn là xanh ở alpha 0, chỉ gradient mới nhìn thấy được. */
+.chu-cau-vong {
+  background-image: linear-gradient(
+    90deg,
+    oklch(0.52 0.15 0), oklch(0.52 0.15 60), oklch(0.52 0.15 120),
+    oklch(0.52 0.15 180), oklch(0.52 0.15 240), oklch(0.52 0.15 300),
+    oklch(0.52 0.15 360)
+  );
+}
+
+/* C = 0.18 vượt gamut sRGB ở phần lớn hue tại L này; đó là CHỦ Ý. Gamut mapping
+   của CSS Color 4 giữ nguyên độ sáng và chỉ hạ chroma, nên viết dư chroma đúng
+   bằng "lấy màu rực nhất còn nằm trong gamut ở mỗi hue" — thứ ta muốn cho một
+   thanh trang trí. */
+.nen-cau-vong {
+  background-image: linear-gradient(
+    90deg,
+    oklch(0.68 0.18 0), oklch(0.68 0.18 60), oklch(0.68 0.18 120),
+    oklch(0.68 0.18 180), oklch(0.68 0.18 240), oklch(0.68 0.18 300),
+    oklch(0.68 0.18 360)
+  );
+}
+
+.chu-cau-vong {
+  -webkit-background-clip: text; /* Safari vẫn cần prefix tính tới 2026 */
+          background-clip: text;
+
+  /* Chữ trong suốt để lộ gradient bên dưới. Cố ý viết là "xanh thương hiệu ở
+     alpha 0" chứ KHÔNG phải `transparent`: `transparent` tính ra `rgb(0 0 0 / 0)`
+     — đen ở alpha 0 — nên khi transition sang xanh, engine nào nội suy màu mà
+     không premultiply alpha sẽ kéo qua một vệt xám đen giữa chừng. Trình duyệt
+     2026 đều premultiply nên thực tế không sao, nhưng viết sẵn đúng màu đích thì
+     kết quả không còn phụ thuộc vào chi tiết đó nữa. */
+  color: rgb(0 86 179 / 0);
+
+  /* Thời lượng Ở ĐÂY là lúc THẢ RA (chậm hơn, thong thả trở về cầu vồng);
+     thời lượng lúc rê vào nằm trong `:hover` bên dưới. */
+  transition: color 600ms ease-out;
+}
+
+/* `background-size: 200%` ⇒ ô gradient rộng gấp đôi phần tử ⇒ 0% → 200% dịch
+   TRỌN một ô, nên vòng lặp không có mối nối; hue 0 trùng hue 360 nên cũng không
+   có vệt gãy màu chạy ngang. */
+@keyframes cau-vong-troi {
+  to { background-position: 200% 0; }
+}
+
+/* Rê vào: lắng về xanh thương hiệu, khớp với các mục còn lại trong header. Thả
+   ra: tan trở lại cầu vồng.
+
+   Vì sao làm được trong khi gradient không transition nổi: `background-image` là
+   thuộc tính RỜI RẠC, không nội suy — "gradient này → gradient kia" là ngõ cụt.
+   Nhưng chữ được vẽ ĐÈ LÊN nền đã xén, nên nâng alpha của `color` từ 0 lên 1 thì
+   xanh đặc dần phủ lấp cầu vồng bên dưới. Đó là một cú hoà tan, không phải cú
+   đổi màu — và `color` thì transition thoải mái.
+
+   🚨 KHÔNG `animation-play-state: paused` ở đây (bản trước có, đã bỏ). Cứ để
+   cầu vồng chạy tiếp phía dưới lớp xanh: lúc thả ra nó hiện lại khi đang GIỮA
+   đường chạy, nên không có nhịp khựng "đứng yên rồi mới giật mình chạy".
+
+   `:focus-visible` đi kèm là bắt buộc, không phải làm đẹp: đây là một link, hover
+   không thôi thì người dùng bàn phím không có tín hiệu nào cả.
+
+   CHỈ áp cho `<a>`: nhãn trên header /chat là chữ đứng yên, không bấm được — cho nó
+   đổi màu theo chuột là hứa một cú bấm không có (cùng lý do `.nen-cau-vong` không
+   có hover). */
+a.chu-cau-vong:hover,
+a.chu-cau-vong:focus-visible {
+  color: #0056b3;
+  transition-duration: 300ms; /* rê vào nhanh gấp đôi lúc thả ra */
+}
+
+/* Chuyển động lặp vô hạn ở góc mắt đúng là loại gây khó chịu tiền đình, mà cái
+   này nằm trên header nên có mặt ở MỌI trang. Tắt animation vẫn còn gradient
+   tĩnh — vẫn nổi, chỉ là không nhúc nhích.
+
+   Cố ý CHỈ tắt `animation`, giữ nguyên transition hover: chỉ dẫn giảm-chuyển-động
+   nhắm vào thứ di chuyển, còn hoà tan màu tại chỗ chính là cái nó khuyên dùng
+   THAY THẾ. Tắt nốt là lấy đi tín hiệu hover của đúng nhóm người này. */
+@media (prefers-reduced-motion: reduce) {
+  .chu-cau-vong,
+  .nen-cau-vong { animation: none; }
+}
+
+/* ── /chat: bong bóng nền + viền quay của ô nhập ─────────────────────────────
+   Theo bản design Claude Design người dùng CHỐT 28/09/2026 (màn 2a/2b), kể cả hai
+   chuyển động lặp vô hạn mà DESIGN.md §6 vốn cấm — ngoại lệ đã ghi ở đó, đừng
+   "sửa" về luật chung. Thông số (quỹ đạo, thời lượng, dải màu) lấy nguyên từ
+   design: `chat-drift-a..d` là `fa/fb/fc/fd`, `chat-orbit` là `orb1`.
+
+   02/10/2026 người dùng chốt thêm: màn trống lúc mới vào (chưa hỏi, sidebar đóng)
+   phải đúng 1a — bộ bóng xanh/tím đậm hơn phủ cả trang, và viền xanh→chàm→tím
+   quay LIÊN TỤC quanh ô nhập viên thuốc (`.chat-hero-orbit`), không chỉ lúc AI
+   đang trả lời như viền của 2a. 07/10/2026 màn đang chat cũng thành viên thuốc
+   (kiểu ChatGPT), nhưng viền vẫn theo 2a: xám, chỉ quay xanh khi AI trả lời.
+
+   Chỉ animate `transform` nên chạy trên compositor, không repaint.
+
+   Mỗi bóng nhận quỹ đạo/thời lượng/độ trễ qua biến CSS (`--drift`, `--dur`,
+   `--delay`) chứ không qua `style={{ animation }}`: style inline thắng mọi luật
+   trong stylesheet, kể cả luật giảm-chuyển-động bên dưới — viết thẳng animation
+   inline là bóng vẫn trôi với người đã xin tắt chuyển động. */
+@keyframes chat-drift-a {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  33%  { transform: translate3d(46px, -38px, 0) scale(1.08); }
+  66%  { transform: translate3d(-28px, 26px, 0) scale(0.94); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+@keyframes chat-drift-b {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  30%  { transform: translate3d(-52px, 30px, 0) scale(1.1); }
+  62%  { transform: translate3d(24px, 46px, 0) scale(0.93); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+@keyframes chat-drift-c {
+  0%   { transform: translate3d(0, 0, 0) scale(0.97); }
+  40%  { transform: translate3d(34px, 54px, 0) scale(1.13); }
+  72%  { transform: translate3d(-40px, -24px, 0) scale(1.01); }
+  100% { transform: translate3d(0, 0, 0) scale(0.97); }
+}
+@keyframes chat-drift-d {
+  0%   { transform: translate3d(0, 0, 0) scale(1.05); }
+  26%  { transform: translate3d(-30px, -48px, 0) scale(0.95); }
+  58%  { transform: translate3d(42px, 18px, 0) scale(1.11); }
+  100% { transform: translate3d(0, 0, 0) scale(1.05); }
+}
+
+.chat-bubble {
+  position: absolute;
+  border-radius: 9999px;
+  animation-name: var(--drift);
+  animation-duration: var(--dur);
+  animation-delay: var(--delay, 0s);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* Lớp bóng đang ẩn (opacity 0 lúc chuyển giữa màn trống và màn đang chat) thì
+   dừng hẳn, không tốn khung hình cho thứ không ai thấy. Dừng chứ không gỡ: hiện
+   lại là chạy tiếp từ chỗ cũ, bóng không giật về vị trí đầu. */
+.chat-bubbles[data-paused] .chat-bubble {
+  animation-play-state: paused;
+}
+
+/* Tốc độ KHÔNG đều (98° trong 14% đầu, rồi chậm lại quanh 126°…) là chủ ý của
+   design: vệt sáng "thở" chứ không quay như kim đồng hồ. */
+@keyframes chat-orbit {
+  0%   { transform: translate(-50%, -50%) rotate(0deg); }
+  14%  { transform: translate(-50%, -50%) rotate(98deg); }
+  27%  { transform: translate(-50%, -50%) rotate(126deg); }
+  45%  { transform: translate(-50%, -50%) rotate(228deg); }
+  60%  { transform: translate(-50%, -50%) rotate(248deg); }
+  78%  { transform: translate(-50%, -50%) rotate(322deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Viền quay quanh ô nhập lúc AI đang trả lời. Viên thuốc bọc ô nhập đệm 1,6px và
+   cắt `overflow: hidden`, nên chỉ một vành 1,6px của hình nón này lộ ra — vì thế
+   nó phải to hơn hẳn ô nhập (1200px) để khi xoay không lòi góc. Từ 07/10/2026 nó
+   quay ĐÈ lên viền xám chứ không thay viền xám: gần nửa vòng nón trong suốt, đứng
+   một mình thì nửa viền viên thuốc biến mất trên nền xám. */
+.chat-composer-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1200px;
+  height: 1200px;
+  background: conic-gradient(
+    from 0deg,
+    rgba(0, 86, 179, 0) 0deg, rgba(0, 86, 179, 0) 176deg,
+    rgba(0, 86, 179, 0.7) 236deg, #0056b3 288deg, #4c8fd6 330deg,
+    rgba(76, 143, 214, 0) 356deg
+  );
+  transform: translate(-50%, -50%);
+  animation: chat-orbit 7s linear infinite;
+  pointer-events: none;
+}
+
+/* Viền của ô nhập viên thuốc ở màn trống (1a): cùng quỹ đạo, nhưng dải màu là
+   xanh→chàm→tím của 1a và quay suốt chứ không báo việc gì. Khung bọc đệm 1,6px,
+   cắt `overflow: hidden`; hình nón 1500px như design vì ô nhập 1a rộng 720px. */
+.chat-hero-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1500px;
+  height: 1500px;
+  background: conic-gradient(
+    from 0deg,
+    rgba(37, 99, 235, 0) 0deg, rgba(37, 99, 235, 0) 176deg,
+    rgba(37, 99, 235, 0.75) 236deg, #4f46e5 288deg, #a855f7 330deg,
+    rgba(168, 85, 247, 0) 356deg
+  );
+  transform: translate(-50%, -50%);
+  animation: chat-orbit 7s linear infinite;
+  pointer-events: none;
+}
+
+/* Bóng đứng yên; viền thành một dải gradient tĩnh — vẫn báo "đang trả lời",
+   chỉ là không nhúc nhích. */
+@media (prefers-reduced-motion: reduce) {
+  .chat-bubble,
+  .chat-composer-orbit,
+  .chat-hero-orbit { animation: none; }
+}
+
+/* ── Ô nhập trên màn cảm ứng: chữ tối thiểu 16px ─────────────────────────────
+   Safari iOS tự phóng to cả trang khi chạm vào ô nhập có chữ dưới 16px, và không
+   tự thu về khi gõ xong. Đo 19/09/2026: cả 41 ô ở trang công khai đều mang
+   `text-sm`/`text-xs`/`text-[13px]` (ô chat, ô tìm kiếm, form tải lên, `INPUT_CLS`
+   của các trang đăng nhập…), nên sửa bằng MỘT luật cho cả site thay vì rải
+   `text-base` vào từng ô — ô mới thêm sau này cũng tự được che.
+
+     · Ngoài mọi `@layer` là cố ý: CSS không-layer thắng mọi utility của Tailwind
+       (cùng lý do với `.chu-cau-vong` ở trên), nên `text-sm` trên từng ô không
+       kéo nó về được.
+     · `16px` viết cứng, KHÔNG dùng `var(--text-base)`: ngưỡng của Safari tính bằng
+       px thật, còn `--text-base` là rem, đổi theo `--font-size` của html.
+     · `pointer: coarse` bắt được điện thoại và máy tính bảng ở cả hai chiều xoay;
+       máy tính dùng chuột giữ nguyên thiết kế 14px.
+     · Loại trừ các kiểu ô không gõ chữ (checkbox, radio, file…): chúng không gây
+       phóng to, và kích cỡ vẽ của vài kiểu đi theo font-size.
+     · KHÔNG chặn phóng to bằng `maximum-scale=1` trong thẻ viewport: trên Android
+       nó khoá luôn thao tác dùng hai ngón để phóng to, lấy mất công cụ của người
+       mắt kém.
+
+   🚨 Ô nào muốn chữ LỚN hơn 16px trên màn cảm ứng thì phải tự ghi đè bằng CSS
+   không-layer; class Tailwind không thắng được luật này. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"], [type="color"], [type="button"], [type="submit"], [type="reset"], [type="image"]),
+  textarea,
+  select { font-size: 16px; }
+}

@@ -1,0 +1,66 @@
+# Hạ tầng test — CỐ Ý là file ĐỘC LẬP, không phải override chồng lên docker-compose.yml.
+# Chồng lên thì kéo theo cả `frontend` + `gotenberg` chẳng liên quan, và tệ hơn là dễ lỡ tay trỏ
+# vào volume `pgdata` thật. Ở đây mọi thứ đều dùng một lần rồi vứt.
+#
+#   docker compose -f docker-compose.test.yml run --rm test                    # chạy toàn bộ
+#   docker compose -f docker-compose.test.yml run --rm test pytest -k parse    # lọc theo tên
+#   docker compose -f docker-compose.test.yml down -v                          # dọn, DB về trắng
+#
+# ⚠ Đối số truyền sau `test` THAY THẾ lệnh mặc định chứ không nối thêm ⇒ phải gõ lại cả `pytest`.
+# ⚠ Chỉ rebuild khi đổi requirements-dev.txt hoặc Dockerfile — mã nguồn được mount, xem `volumes`.
+#
+# KHÔNG cần POSTGRES_PASSWORD/JWT_SECRET của .env — mọi giá trị dưới đây là hằng số dùng thử.
+
+# Project riêng: tách hẳn khỏi các container dev, và hết cảnh báo "orphan containers".
+name: somethink-test
+
+services:
+  db-test:
+    build:
+      context: ./src/db          # bắt buộc dùng image này, không phải postgres trơn: cần pgvector
+    environment:
+      POSTGRES_DB: somethink_test
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: test
+    # tmpfs thay cho volume: sạch tuyệt đối mỗi lần container được tạo lại, nhanh hơn (RAM), và
+    # không đời nào đụng nhầm vào pgdata của dev. Lưu ý `run` GIỮ db-test chạy giữa các lần gọi
+    # nên migration sẽ báo "skip" từ lần thứ hai — muốn DB trắng lại thì `down -v`.
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d somethink_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  test:
+    build:
+      context: ./src/backend
+      target: test             # ⚠ bắt buộc — mặc định là stage `prod`, không có pytest
+    # Mã nguồn mount vào để sửa test xong chạy được ngay, khỏi rebuild (khác hẳn service `backend`
+    # của dev, nơi code nằm trong image). Mount TỪNG THƯ MỤC thay vì cả /app là có ý: gắn đè cả
+    # /app sẽ kéo theo data/uploads thật (119 tài liệu) vào container test.
+    # :ro để test không bao giờ ghi ngược ra mã nguồn — Python gặp thư mục chỉ-đọc thì bỏ qua
+    # việc ghi __pycache__, không lỗi.
+    volumes:
+      - ./src/backend/app:/app/app:ro
+      - ./src/backend/ocr:/app/ocr:ro
+      - ./src/backend/tests:/app/tests:ro
+      - ./src/backend/evals:/app/evals:ro
+      - ./src/backend/scripts:/app/scripts:ro
+      - ./src/backend/migrations:/app/migrations:ro
+      - ./src/backend/pytest.ini:/app/pytest.ini:ro
+    environment:
+      DATABASE_URL: postgres://postgres:test@db-test:5432/somethink_test
+      # Hằng số dùng thử. JWT_SECRET phải có giá trị KHÁC mặc định vì lifespan của app từ chối
+      # khởi động với secret rỗng/"change-me-in-production"; test tự ký token bằng đúng biến này.
+      JWT_SECRET: test-secret-not-used-anywhere-else
+      ADMIN_EMAILS: admin@test.local
+      # Cố tình để RỖNG: bất kỳ test nào lỡ gọi Gemini/MinerU thật sẽ hỏng ngay thay vì âm thầm đốt quota.
+      GEMINI_API_KEY: ""
+      GEMINI_API_KEY_POOL: ""   # test chạy offline: pool rỗng ⇒ mọi đường gọi Gemini tự degrade
+      MINERU_API_TOKEN: ""
+      LOG_DIR: ""               # không ghi app.log: test chỉ cần log ra stderr (pytest bắt được)
+    depends_on:
+      db-test:
+        condition: service_healthy

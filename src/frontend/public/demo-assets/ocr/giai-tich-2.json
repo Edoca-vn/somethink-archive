@@ -1,0 +1,231 @@
+{
+  "engine": "mineru",
+  "model": "vlm",
+  "image": {
+    "width": 1400,
+    "height": 1400
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Môn thi: GIẢI TÍCH 2",
+      "bbox": [
+        427.0,
+        37.0,
+        607.0,
+        62.0
+      ],
+      "level": 1
+    },
+    {
+      "type": "text",
+      "text": "Mã môn học: MAT2303 5TNT\nDành cho sinh viên khóa: 68\nSố tín chỉ: 5\nĐề số: 1\nNgành: Toán tài năng\nThời gian làm bài: 120 phút (không kể thời gian phát đề)",
+      "bbox": [
+        257.0,
+        73.0,
+        717.0,
+        143.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Câu 1. Xét chuôi hàm $\\sum_{n=0}^{+\\infty} e^{-n} \\cos(n^2 x)$ với $x \\in \\mathbf{R}$ .",
+      "bbox": [
+        157.0,
+        192.0,
+        499.0,
+        245.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(a) Chứng tờ rằng chuỗi hàm hội tụ với mọi x ∈ R.",
+      "bbox": [
+        223.0,
+        251.0,
+        563.0,
+        272.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Nhò kết quả trên ta có thể định nghĩa hàm $f: R \\rightarrow R$ được xác định bồi",
+      "bbox": [
+        219.0,
+        278.0,
+        697.0,
+        303.0
+      ],
+      "level": null
+    },
+    {
+      "type": "equation",
+      "text": "$$\nf (x) = \\sum_ {n = 0} ^ {+ \\infty} e ^ {- n} \\cos (n ^ {2} x) \\quad \\mathrm{vói} \\mathrm{mõi} x \\in \\mathbf {R}.\n$$",
+      "bbox": [
+        401.0,
+        309.0,
+        672.0,
+        356.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Chứng minh rằng hàm f liên tục trên R.\nHàm f có liên tục đều trên R không?\nHàm f có khả vi trên R không?\nKhảo sát sự hội tụ của tích phân suy rộng",
+      "bbox": [
+        257.0,
+        367.0,
+        531.0,
+        455.0
+      ],
+      "level": null
+    },
+    {
+      "type": "equation",
+      "text": "$$\n\\int_ {0} ^ {+ \\infty} f (x) d x.\n$$",
+      "bbox": [
+        508.0,
+        459.0,
+        597.0,
+        493.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(f) Tìm một khai triển Fourier của hàm f trên $[0, \\pi]$ .",
+      "bbox": [
+        233.0,
+        500.0,
+        576.0,
+        526.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "2. Xét hàm g: $\\mathbf{R}^{2}\\rightarrow\\mathbf{R}$ được cho bôi",
+      "bbox": [
+        206.0,
+        527.0,
+        450.0,
+        557.0
+      ],
+      "level": null
+    },
+    {
+      "type": "equation",
+      "text": "$$\ng (x, y) = \\left\\{ \\begin{array}{l l} \\frac {2 x ^ {5} + y ^ {5}}{x ^ {2} + y ^ {2}} & \\mathrm{n} \\acute {\\mathrm{e}} \\mathrm{u} (x, y) \\neq (0, 0), \\\\ 0 & \\mathrm{n} \\acute {\\mathrm{e}} \\mathrm{u} (x, y) = (0, 0). \\end{array} \\right.\n$$",
+      "bbox": [
+        398.0,
+        548.0,
+        686.0,
+        606.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(a) Trên $\\mathbf{R}^2$ hàm $g$ có khả vi (mạnh) không?",
+      "bbox": [
+        230.0,
+        617.0,
+        527.0,
+        652.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(a) Trên R $^{2}$ hàm g có thuộc lớp C $^{1}$ không?\n(b) Trên R $^{2}$ hàm g có thuộc lớp C $^{1}$ không?",
+      "bbox": [
+        230.0,
+        640.0,
+        519.0,
+        672.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(b) Trên $\\mathbf{R}^{2}$ hàm $g$ có thuộc lớp C không.  \n(c) Khế cót lực tiểu địa phương của hàm $g$ trên $\\mathbf{R}^{2}$ với điều kiện $x^{2} + y^{2} = 1$ .",
+      "bbox": [
+        230.0,
+        652.0,
+        772.0,
+        686.0
+      ],
+      "level": null
+    },
+    {
+      "type": "equation",
+      "text": "$$\nh \\in\n$$",
+      "bbox": [
+        569.0,
+        693.0,
+        599.0,
+        710.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "Câu 3. Hình vẽ bên mô tả đường mục 0 của fairness basis C¹(R²) nào đó, tức là tập hợp {(x,y): h(x,y) = 0}, trong mặt phẳng tọa độ Oxy. Giá thiết rằng chỉ có tại ba điểm P (bên trái), Q (ở giữa), và R (bên phải) thì véc tố ( $\\partial_x h, \\partial_y h$ ) song song với Oy.",
+      "bbox": [
+        177.0,
+        706.0,
+        605.0,
+        808.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(a) Giải thích vì sao tại lân cận của các điểm P và Q ta không thể định nghĩa hàm x theo y.",
+      "bbox": [
+        236.0,
+        810.0,
+        610.0,
+        862.0
+      ],
+      "level": null
+    },
+    {
+      "type": "text",
+      "text": "(b) Trong một lân cận của R ta có thể định nghĩa hàm x theo y, tức là $x = \\phi(y)$ . Hàm $\\phi$ này có khả vi không?",
+      "bbox": [
+        237.0,
+        869.0,
+        614.0,
+        938.0
+      ],
+      "level": null
+    },
+    {
+      "type": "image",
+      "text": "",
+      "bbox": [
+        620.0,
+        713.0,
+        941.0,
+        909.0
+      ],
+      "level": null
+    },
+    {
+      "type": "footer",
+      "text": "HÊT",
+      "bbox": [
+        519.0,
+        964.0,
+        561.0,
+        987.0
+      ],
+      "level": null
+    }
+  ],
+  "sample": true
+}

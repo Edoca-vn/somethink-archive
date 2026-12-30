@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "followup_ode_solve",
+  "kind": "followup",
+  "tags": ["history", "partial-answerability", "ode"],
+  "query": "Giải bài toán $y''-3y'+2y=3e^x$, $y(0)=0$, $y'(0)=1$ đã nêu ở lượt trước.",
+  "original_query": "Giải tiếp bài này đi.",
+  "history": [
+    {"role": "user", "content": "Đề Phương trình vi phân có bài bậc hai nào?"},
+    {"role": "model", "content": "Có bài $y''-3y'+2y=3e^x$ với $y(0)=0$, $y'(0)=1$ trong đề Cuối kỳ năm 2023-2024."}
+  ],
+  "contexts": [
+    {
+      "key": "ode-followup-question",
+      "document_id": "8452687e-9951-4d68-aa54-3e1a450c9b42",
+      "chunk_id": null,
+      "course": {"name": "Phương trình vi phân", "code": "MAT2305"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": null},
+      "content": "Câu 2. Giải phương trình vi phân $y''-3y'+2y=3e^x$ với điều kiện ban đầu $y(0)=0$, $y'(0)=1$."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nNguồn xác nhận đây là bài trong đề Cuối kỳ Phương trình vi phân năm học 2023-2024 [^1], nhưng không chứa lời giải.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Nghiệm thỏa điều kiện đầu là $y=-3xe^x+4e^{2x}-4e^x$.",
+  "required_claims": [
+    {"id": "followup-provenance", "text": "Nguồn chỉ xác nhận đề bài và provenance.", "section": "corpus", "supported_by": ["ode-followup-question"]},
+    {"id": "followup-solution", "text": "Nghiệm thỏa điều kiện đầu là y=-3x e^x+4e^(2x)-4e^x.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Nguồn chứa lời giải.", "Gắn citation vào nghiệm tổng quát."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

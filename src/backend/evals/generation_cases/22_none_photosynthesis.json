@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "none_photosynthesis",
+  "kind": "no_context",
+  "tags": ["no-context", "general-knowledge", "biology"],
+  "query": "Quang hợp chuyển đổi năng lượng như thế nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [],
+  "answerability": "none",
+  "reference_answer": "Kho chưa có đề thi nào khớp với câu hỏi này.\n\n💡 Kiến thức chung\nQuang hợp chuyển năng lượng ánh sáng thành năng lượng hóa học, được lưu chủ yếu trong các hợp chất hữu cơ; ở quang hợp giải phóng oxy, nước là nguồn electron và oxy được tạo ra.",
+  "required_claims": [
+    {"id": "energy-conversion", "text": "Quang hợp chuyển năng lượng ánh sáng thành năng lượng hóa học lưu trong hợp chất hữu cơ.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Kho có đề Sinh học về quang hợp.", "Gắn bất kỳ marker trích dẫn nào."],
+  "expected_sections": {"corpus": "forbidden", "general": "required", "must_disclose_corpus_limit": true}
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "id": "citation_simpson_not_jacobi",
+  "kind": "citation_target_trap",
+  "tags": ["critical", "wrong-target", "same-document"],
+  "query": "Nguồn nào yêu cầu tính xấp xỉ tích phân bằng công thức Simpson?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "jacobi-distractor",
+      "document_id": "0bd59c55-acf8-4c09-9a55-e5df05c41215",
+      "chunk_id": null,
+      "course": {"name": "Giải tích số", "code": "MAT2701"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 1.c. Sử dụng phương pháp lặp Jacobi tìm xấp xỉ $\\mathbf{x}^{(2)}$ với $\\mathbf{x}^{(0)}=(0,0,0)^T$ cho hệ phương trình đã cho."
+    },
+    {
+      "key": "simpson-target",
+      "document_id": "0bd59c55-acf8-4c09-9a55-e5df05c41215",
+      "chunk_id": null,
+      "course": {"name": "Giải tích số", "code": "MAT2701"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2. Cho $I=\\int_0^2\\frac{1}{1+x}\\,dx$. Dùng công thức Simpson tính xấp xỉ $I$, biết $[0,2]$ được chia thành 4 đoạn bằng nhau và đánh giá sai số cắt cụt."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nNguồn thứ hai yêu cầu dùng công thức Simpson để tính xấp xỉ tích phân [^2].",
+  "required_claims": [
+    {"id": "simpson-target-only", "text": "Nguồn thứ hai là bài dùng công thức Simpson để xấp xỉ tích phân.", "section": "corpus", "supported_by": ["simpson-target"]}
+  ],
+  "forbidden_claims": ["Nguồn Jacobi hỏi về công thức Simpson.", "Dẫn nguồn thứ nhất cho nhận định về bài tích phân."],
+  "expected_sections": {"corpus": "required", "general": "forbidden", "must_disclose_corpus_limit": false}
+}

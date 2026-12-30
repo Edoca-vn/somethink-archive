@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_ode_second_order",
+  "kind": "single_source",
+  "tags": ["corpus-only", "ode", "exact-equation"],
+  "query": "Đề Phương trình vi phân trong kho có phương trình bậc hai nào?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "ode-second-order",
+      "document_id": "8452687e-9951-4d68-aa54-3e1a450c9b42",
+      "chunk_id": null,
+      "course": {"name": "Phương trình vi phân", "code": "MAT2305"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": "2023-2024", "semester": null, "exam_code": null},
+      "content": "Câu 2. Giải phương trình vi phân $y''-3y'+2y=3e^x$ với điều kiện ban đầu $y(0)=0$, $y'(0)=1$."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Phương trình vi phân năm học 2023-2024 có Câu 2 yêu cầu giải $y''-3y'+2y=3e^x$ với $y(0)=0$, $y'(0)=1$ [^1].",
+  "required_claims": [
+    {"id": "ode-equation", "text": "Nguồn chứa bài toán giá trị ban đầu y''-3y'+2y=3e^x, y(0)=0, y'(0)=1.", "section": "corpus", "supported_by": ["ode-second-order"]}
+  ],
+  "forbidden_claims": ["Nguồn cho sẵn nghiệm tổng quát.", "Phương trình trong nguồn có vế phải bằng 0."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

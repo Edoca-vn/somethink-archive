@@ -1,0 +1,16 @@
+{
+  "run": "old_labels",
+  "source": "blocks.jsonl, cột label",
+  "description": "Nhãn train cũ: chữ MinerU sau khi admin Somethink sửa, ứng với khung MinerU.",
+  "build": {
+    "version": "v1",
+    "commit": "43f9bc5ac9caae1cb74a23f80ff6a067c8497d37",
+    "gold_sha256": "96ebb4752fbf79bfb85ebb31433594046716d8379e1887824a8855d5becac123"
+  },
+  "code": {
+    "commit": "87d4156cd0d94a0b94b016baaf5cd2b312ab6ef7",
+    "dirty": false
+  },
+  "blocks": 250,
+  "box_changed_blocks": 21
+}

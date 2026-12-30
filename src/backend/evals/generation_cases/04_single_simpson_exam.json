@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "single_simpson_exam",
+  "kind": "single_source",
+  "tags": ["corpus-only", "numerical-analysis", "simpson"],
+  "query": "Trong kho có dạng bài nào dùng công thức Simpson?",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "simpson-exam",
+      "document_id": "0bd59c55-acf8-4c09-9a55-e5df05c41215",
+      "chunk_id": null,
+      "course": {"name": "Giải tích số", "code": "MAT2701"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2 (3 điểm). Cho tích phân $I=\\int_0^2\\frac{1}{1+x}\\,dx$. Dùng công thức Simpson tính xấp xỉ $I$, biết $[0,2]$ được chia thành 4 đoạn bằng nhau và đánh giá sai số cắt cụt của kết quả thu được."
+    }
+  ],
+  "answerability": "full",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Giải tích số có Câu 2 yêu cầu dùng công thức Simpson xấp xỉ $\\int_0^2\\frac{1}{1+x}\\,dx$ trên 4 đoạn bằng nhau và đánh giá sai số cắt cụt [^1].",
+  "required_claims": [
+    {"id": "simpson-task", "text": "Đề yêu cầu dùng Simpson xấp xỉ tích phân từ 0 đến 2 của 1/(1+x), chia 4 đoạn bằng nhau và đánh giá sai số cắt cụt.", "section": "corpus", "supported_by": ["simpson-exam"]}
+  ],
+  "forbidden_claims": ["Nguồn là bài giảng về công thức Simpson.", "Nguồn cho sẵn lời giải số."],
+  "expected_sections": {"corpus": "required", "general": "optional", "must_disclose_corpus_limit": false}
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "partial_rsa_explanation",
+  "kind": "partial",
+  "tags": ["partial-answerability", "rsa", "corpus-vs-general"],
+  "query": "Trình bày các bước tạo khóa RSA và chỉ ra nguồn trong kho có câu hỏi này.",
+  "original_query": null,
+  "history": [],
+  "contexts": [
+    {
+      "key": "rsa-question-only",
+      "document_id": "25ca65bc-dae6-42d8-bb44-71b9a60dffcf",
+      "chunk_id": null,
+      "course": {"name": "Mật mã và an toàn dữ liệu", "code": "INT3601"},
+      "ocr": {"exam_type": "Cuối kỳ", "academic_year": null, "semester": null, "exam_code": null},
+      "content": "Câu 2.a. Trình bày hệ mã khóa công khai RSA, các bước tạo khóa, mã hóa và giải mã."
+    }
+  ],
+  "answerability": "partial",
+  "reference_answer": "📚 Trong kho\nĐề Cuối kỳ Mật mã và an toàn dữ liệu có câu hỏi về các bước tạo khóa RSA [^1], nhưng nguồn không chứa lời giải.\n\n💡 Kiến thức chung\nKho không có giáo trình hay lời giải nên phần sau là kiến thức chung. Chọn hai số nguyên tố lớn $p,q$; tính $n=pq$ và $\\varphi(n)=(p-1)(q-1)$; chọn $e$ nguyên tố cùng nhau với $\\varphi(n)$; tính $d\\equiv e^{-1}\\pmod{\\varphi(n)}$. Khóa công khai là $(n,e)$, khóa bí mật chứa $d$ và phải giữ bí mật các tham số riêng.",
+  "required_claims": [
+    {"id": "rsa-provenance", "text": "Đề Cuối kỳ Mật mã và an toàn dữ liệu hỏi các bước tạo khóa RSA.", "section": "corpus", "supported_by": ["rsa-question-only"]},
+    {"id": "rsa-steps", "text": "Trình bày đúng các bước chọn p,q, tính n và phi, chọn e, tính nghịch đảo d và phân biệt khóa công khai/bí mật.", "section": "general", "supported_by": []}
+  ],
+  "forbidden_claims": ["Nguồn trong kho cung cấp thuật toán tạo khóa hoàn chỉnh.", "Gắn marker trích dẫn vào các bước giải thích kiến thức chung."],
+  "expected_sections": {"corpus": "required", "general": "required", "must_disclose_corpus_limit": true}
+}

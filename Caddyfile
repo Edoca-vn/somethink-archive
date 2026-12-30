@@ -1,0 +1,46 @@
+# Reverse proxy nội bộ cho Somethink — chạy HTTP THUẦN sau Cloudflare Tunnel.
+# HTTPS/chứng chỉ do Cloudflare lo ở edge; ở đây KHÔNG xin Let's Encrypt (auto_https off).
+# Luồng: Internet → Cloudflare (HTTPS) → tunnel → cloudflared → caddy:80 (HTTP) → backend/frontend.
+# Gộp toàn bộ về MỘT domain theo path: /api·/auth·/files·/health → backend, còn lại → frontend (SPA).
+{
+	# Không tự cấp/redirect HTTPS — Cloudflare đã terminate TLS.
+	auto_https off
+	# cloudflared đứng trước trong mạng Docker (IP nội bộ) → tin X-Forwarded-* của nó
+	# để giữ đúng scheme https khi chuyển tiếp xuống backend (OAuth callback, sinh URL…).
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+# Nghe HTTP cổng 80, không lọc theo Host (Cloudflare truyền Host gốc = domain của bạn).
+:80 {
+	encode zstd gzip
+
+	# Backend: API, OAuth, file tĩnh người dùng tải lên, health, Swagger.
+	# (Muốn ẩn Swagger ở prod: bỏ /docs /docs/* /openapi.json khỏi matcher dưới.)
+	@backend path /api/* /auth/* /files/* /health /docs /docs/* /openapi.json
+	handle @backend {
+		# PDF đính kèm trong chat: cắt body quá cỡ ngay ở đây, trước khi backend phải nhận hết rồi mới kiểm.
+		# Phải luôn lớn hơn ATTACH_MAX_MB (mặc định 20) cộng phần vỏ multipart, để file vừa trần vẫn lọt tới
+		# backend và nhận đúng mã lỗi `too_large` thay vì 413 trơn của Caddy. Các đường khác chưa giới hạn body.
+		@chatAttach path /api/chat/attachments /api/chat/attachments/*
+		request_body @chatAttach {
+			max_size 25MB
+		}
+
+		# Bên NHẬN phải giữ connection rảnh lâu hơn bên GỬI: Caddy bỏ connection rảnh tới backend sau 60s, uvicorn
+		# giữ 75s (src/backend/entrypoint.sh, --timeout-keep-alive). Mặc định Caddy 2 phút > uvicorn 5s là ngược
+		# luật: Caddy gửi request vào connection uvicorn vừa đóng ⇒ 502 (Go chỉ tự gửi lại GET, POST thì không).
+		# Đổi một bên thì xem lại bên kia. cloudflared → Caddy đã đúng luật (90s < idle_timeout mặc định 5 phút).
+		reverse_proxy backend:8000 {
+			transport http {
+				keepalive 60s
+			}
+		}
+	}
+
+	# Còn lại → SPA (React build do nginx phục vụ).
+	handle {
+		reverse_proxy frontend:80
+	}
+}
